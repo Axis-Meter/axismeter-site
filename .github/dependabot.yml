@@ -1,5 +1,7 @@
 # Opens PRs for vulnerable and outdated dependencies so alerts don't pile up.
 # Security fixes are grouped into one PR per ecosystem; routine updates run weekly.
+# npm routine updates are minor/patch only (security fixes still apply at any level);
+# Do major upgrades as deliberate migrations.
 version: 2
 updates:
   - package-ecosystem: npm
@@ -7,6 +9,11 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
+    # allow (not ignore) so security updates still open for major bumps;
+    # allow's update-types only filters version updates.
+    allow:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-minor", "version-update:semver-patch"]
     groups:
       security:
         applies-to: security-updates
