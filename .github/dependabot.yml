@@ -1,6 +1,6 @@
 # Opens PRs for vulnerable and outdated dependencies so alerts don't pile up.
 # Security fixes are grouped into one PR per ecosystem; routine updates run weekly.
-# npm routine updates are minor/patch only (security fixes still apply at any level);
+# npm routine updates are direct deps, minor/patch only (security fixes still apply at any level);
 # Do major upgrades as deliberate migrations.
 version: 2
 updates:
@@ -9,10 +9,14 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
-    # allow (not ignore) so security updates still open for major bumps;
-    # allow's update-types only filters version updates.
+    # allow (not ignore) so security updates still open for major bumps.
+    # Docs: allow's update-types only filters version updates. dependency-type: direct
+    # matches the version-update default; docs don't say it limits security updates
+    # (which by default cover every lockfile dep). If an indirect dep's alert ever
+    # gets no PR, drop dependency-type.
     allow:
       - dependency-name: "*"
+        dependency-type: direct
         update-types: ["version-update:semver-minor", "version-update:semver-patch"]
     groups:
       security:
