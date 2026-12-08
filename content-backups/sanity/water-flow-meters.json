@@ -1,0 +1,3399 @@
+{
+  "_createdAt": "2026-12-08T09:10:41Z",
+  "_id": "outrank-1bd5e7f7-fa12-4a09-bba2-d711c1052d56",
+  "_rev": "BsjGDIoFB7ohxCpiiusxvP",
+  "_type": "blogPost",
+  "_updatedAt": "2026-12-08T09:10:41Z",
+  "author": "Axis Meter Solutions",
+  "body": [
+    {
+      "_key": "448af7947b51",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "eb1029394efa",
+          "_type": "span",
+          "marks": [],
+          "text": "You have the water bill for a 60-unit building in front of you, and it's higher than last winter. Nobody has reported a burst pipe. The laundry schedule hasn't changed. All you have is one number from the master meter and a suspicion that something in the building is running when it shouldn't be."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "327401dcb919",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7d8935472877",
+          "_type": "span",
+          "marks": [],
+          "text": "That gap between a number and an answer is where most water flow meter conversations start. A meter measures movement through a pipe with real precision. What it can't do on its own is tell you where the water went, whether the reading is trustworthy, or whether the trickle it failed to register was a leaking toilet in one suite on the fourth floor."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "04cb556841a6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "bd223ba73dea",
+          "_type": "span",
+          "marks": [],
+          "text": "This guide treats the meter as one part of a measurement system. The plumbing boundary you draw, the accuracy at low flow, and the discipline of reconciling reads against each other decide whether the numbers can carry billing and leak detection. Get those three right and the hardware mostly behaves."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a8518d115e10",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5663e0a825c9",
+          "_type": "span",
+          "marks": [],
+          "text": "Table of Contents"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "a27e5d3e8b3b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "38713e25cf1b",
+          "_type": "span",
+          "marks": [
+            "13a6ae1fe1fa"
+          ],
+          "text": "Water Flow Meter Types Compared at a Glance"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "13a6ae1fe1fa",
+          "_type": "link",
+          "href": "#water-flow-meter-types-compared-at-a-glance"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "e97d9eaa5fea",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "121ce0623025",
+          "_type": "span",
+          "marks": [
+            "2952c001cb8b"
+          ],
+          "text": "How Water Flow Meters Measure Flow"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "2952c001cb8b",
+          "_type": "link",
+          "href": "#how-water-flow-meters-measure-flow"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "7f948bde7f25",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0e25c9d1ea36",
+          "_type": "span",
+          "marks": [
+            "0797f8fbdec9"
+          ],
+          "text": "Flow rate is speed, volume is the total"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "0797f8fbdec9",
+          "_type": "link",
+          "href": "#flow-rate-is-speed-volume-is-the-total"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "0d396f0baa6d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "380af0fb943f",
+          "_type": "span",
+          "marks": [
+            "f3df490ff7bd"
+          ],
+          "text": "The chain from moving water to a number"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "f3df490ff7bd",
+          "_type": "link",
+          "href": "#the-chain-from-moving-water-to-a-number"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "2e34fc6d6a86",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d5980e6f280d",
+          "_type": "span",
+          "marks": [
+            "194a95d48147"
+          ],
+          "text": "Units you will meet on a datasheet"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "194a95d48147",
+          "_type": "link",
+          "href": "#units-you-will-meet-on-a-datasheet"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "74f88909aa65",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aedfb1f70ece",
+          "_type": "span",
+          "marks": [
+            "60539df6846f"
+          ],
+          "text": "Pressure is not flow"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "60539df6846f",
+          "_type": "link",
+          "href": "#pressure-is-not-flow"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "fbc27e121935",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7e510f4ea44b",
+          "_type": "span",
+          "marks": [
+            "5f498010688c"
+          ],
+          "text": "Where Water Flow Meters Are Used"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "5f498010688c",
+          "_type": "link",
+          "href": "#where-water-flow-meters-are-used"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "30fb7e25b587",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "90ae81abbe65",
+          "_type": "span",
+          "marks": [
+            "2dc3d20421a6"
+          ],
+          "text": "Sizing a Meter for Low and Variable Flows"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "2dc3d20421a6",
+          "_type": "link",
+          "href": "#sizing-a-meter-for-low-and-variable-flows"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "9361346ec34e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "23ef94a3f33a",
+          "_type": "span",
+          "marks": [
+            "c8c0dbfc4418"
+          ],
+          "text": "A worked example with real numbers"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "c8c0dbfc4418",
+          "_type": "link",
+          "href": "#a-worked-example-with-real-numbers"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "1b240e92f6ed",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "734ef1e4c077",
+          "_type": "span",
+          "marks": [
+            "00d0335d146e"
+          ],
+          "text": "How Submetering Tracks Suite and Common-Area Water Use"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "00d0335d146e",
+          "_type": "link",
+          "href": "#how-submetering-tracks-suite-and-common-area-water-use"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "114f7d95d196",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "dfba1b4a2f24",
+          "_type": "span",
+          "marks": [
+            "df7d0364c9bc"
+          ],
+          "text": "Fixing Submetering Data Problems Before Tenants See Them"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "df7d0364c9bc",
+          "_type": "link",
+          "href": "#fixing-submetering-data-problems-before-tenants-see-them"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "bbb0506115c2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "940649df80f3",
+          "_type": "span",
+          "marks": [
+            "76d585c007bc"
+          ],
+          "text": "Build the checklist before the first invoice"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "76d585c007bc",
+          "_type": "link",
+          "href": "#build-the-checklist-before-the-first-invoice"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "ca67315e9934",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "06841f656d0c",
+          "_type": "span",
+          "marks": [
+            "1090b11f40fa"
+          ],
+          "text": "Using Smart Meters to Catch Leaks Early"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "1090b11f40fa",
+          "_type": "link",
+          "href": "#using-smart-meters-to-catch-leaks-early"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "b66101d4f9f5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9459cdf2c566",
+          "_type": "span",
+          "marks": [
+            "579642e2c034"
+          ],
+          "text": "Where to watch, and what to watch for"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "579642e2c034",
+          "_type": "link",
+          "href": "#where-to-watch-and-what-to-watch-for"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "740e0d3cb0f5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6e2236f43bfe",
+          "_type": "span",
+          "marks": [
+            "8ac88f79677e"
+          ],
+          "text": "Set the rule on duration, not spikes"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "8ac88f79677e",
+          "_type": "link",
+          "href": "#set-the-rule-on-duration-not-spikes"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "a95859512550",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "31f082ea0e28",
+          "_type": "span",
+          "marks": [
+            "6fce3d9ff2c7"
+          ],
+          "text": "Confirm Your Submetering Design Before You Buy"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "6fce3d9ff2c7",
+          "_type": "link",
+          "href": "#confirm-your-submetering-design-before-you-buy"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "7b7bf59c4ace",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ed59432c0430",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "84b2124a591c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ce94ba8889ae",
+          "_type": "span",
+          "marks": [],
+          "text": "Water Flow Meter Types Compared at a Glance"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "d6df3a4186e2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d21d2a66c696",
+          "_type": "span",
+          "marks": [],
+          "text": "Six meter designs cover almost every water line you'll meet, and the differences that matter are how each one senses movement and what it does at a trickle. The table below answers the which-type question before any explanation begins."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "26a65f7e45c1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "36fe045c4d31",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Table: Water flow meter types by mechanism, application and low-flow behaviour"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "4ed8b88b1d3f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "63533458712f",
+          "_type": "span",
+          "marks": [],
+          "text": "Meter type"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9b86d6fd1f59",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d3170b6f66e2",
+          "_type": "span",
+          "marks": [],
+          "text": "How it measures"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2bf9731c316a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5f1dc2fbb4d6",
+          "_type": "span",
+          "marks": [],
+          "text": "Best for"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "80817fcb22a7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "66b03dd3b932",
+          "_type": "span",
+          "marks": [],
+          "text": "Low-flow behaviour"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b2ff6a615a11",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c24b06634f62",
+          "_type": "span",
+          "marks": [],
+          "text": "Main limitation"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "14028ec354c5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ea372e5a9280",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Positive displacement"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "197faa5586cf",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f6bd4d65d81b",
+          "_type": "span",
+          "marks": [],
+          "text": "Fixed chambers fill and empty once per cycle"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3d7c74be9b23",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "00a5c4c12c5c",
+          "_type": "span",
+          "marks": [],
+          "text": "Suite-level cold water"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "4df4325e1198",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "dc36e7e5728b",
+          "_type": "span",
+          "marks": [],
+          "text": "Strong when new, drifts as parts wear"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "36a327419951",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a35db600fe17",
+          "_type": "span",
+          "marks": [],
+          "text": "Moving parts wear over time"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ff4c2ab19ab9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e5b76e5b89fb",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Multi-jet"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a49c1d4af7c0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "022380e888b2",
+          "_type": "span",
+          "marks": [],
+          "text": "Jets of water spin a register"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b284fbc51a4b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "fa21112037d1",
+          "_type": "span",
+          "marks": [],
+          "text": "Small residential lines"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a494e2d5f00f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d9d68b29267e",
+          "_type": "span",
+          "marks": [],
+          "text": "Moderate"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c44400b0da21",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "370285f54266",
+          "_type": "span",
+          "marks": [],
+          "text": "Less suited to large flows"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b860c4e9b895",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "73879730c9f4",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Turbine (Woltman)"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "69d079e08daf",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b3ac5bfd8206",
+          "_type": "span",
+          "marks": [],
+          "text": "Water spins a rotor; rotor speed indicates flow"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "4753e5aeb102",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4ff8d52ffda5",
+          "_type": "span",
+          "marks": [],
+          "text": "Larger service lines, commercial"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a311d459f6d3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a4a934b0b96b",
+          "_type": "span",
+          "marks": [],
+          "text": "Weak at very low flow"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5746aef56a5c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7d53466da044",
+          "_type": "span",
+          "marks": [],
+          "text": "Needs straight pipe runs"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a8329b04ae73",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4bcd936680c4",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Electromagnetic"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "83b85e5ae451",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "52d3c1993c66",
+          "_type": "span",
+          "marks": [],
+          "text": "Voltage induced in conductive water passing a magnetic field"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "89136e7b7da4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0b071e546bc7",
+          "_type": "span",
+          "marks": [],
+          "text": "Large mains, dirty or abrasive water"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "83987d770b3a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e6908e17f6e7",
+          "_type": "span",
+          "marks": [],
+          "text": "Good across the range"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6a76d4140c5a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "029c6062f28a",
+          "_type": "span",
+          "marks": [],
+          "text": "Needs conductive water; higher cost"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2a793e397075",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6e097ca6e04e",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Ultrasonic"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e2aaf57f906a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "685c2d8d999d",
+          "_type": "span",
+          "marks": [],
+          "text": "Transit-time or Doppler sound signals"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f255e259a098",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6ad434fe26bd",
+          "_type": "span",
+          "marks": [],
+          "text": "Low flow, leak detection, remote interval data"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0086fa1cba8a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "df55c9af4ef5",
+          "_type": "span",
+          "marks": [],
+          "text": "Strong, with no moving measuring element"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6bcb582a5a11",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "480824ccc338",
+          "_type": "span",
+          "marks": [],
+          "text": "Sensitive to air and installation"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ce73459c3ed7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "19bc52a57537",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Differential pressure (orifice, venturi)"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7ef538c93115",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5693f419d429",
+          "_type": "span",
+          "marks": [],
+          "text": "Pressure drop across a restriction"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5c1bdace08c4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ab353ead7693",
+          "_type": "span",
+          "marks": [],
+          "text": "Process lines, large flows"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "08ade7549af7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "03491d9ea0bf",
+          "_type": "span",
+          "marks": [],
+          "text": "Limited at low flow"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "291a4249cf95",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3a14e654fe64",
+          "_type": "span",
+          "marks": [],
+          "text": "Permanent pressure loss"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2585123f172b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "be5767d4cf02",
+          "_type": "span",
+          "marks": [],
+          "text": "Read the low-flow column as behaviour, not a guarantee. A positive displacement meter is excellent at small flows when it's new, and that's why it dominated suite-level metering for decades. Its accuracy at a trickle declines as the chamber and piston wear, which is a maintenance question rather than a design flaw."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "74155971d99b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a8318479ae58",
+          "_type": "span",
+          "marks": [],
+          "text": "Three questions narrow the shortlist quickly:"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "bdd9577712d0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d601e5be8fc5",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "What pipe size are you metering?"
+        },
+        {
+          "_key": "801f1aa23f07",
+          "_type": "span",
+          "marks": [],
+          "text": " Below about two inches, multi-jet and positive displacement dominate. Above four inches, the turbine, electromagnetic and ultrasonic options start to make sense on cost and range."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1883439c3d98",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9193c490e70f",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Is the water clean?"
+        },
+        {
+          "_key": "539236eb778a",
+          "_type": "span",
+          "marks": [],
+          "text": " Grit, sediment and air pockets punish mechanical meters and ultrasonic meters in different ways. Electromagnetic meters tolerate dirty water well but need the water to conduct electricity."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "88f2c900d8a0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0730af8c82a0",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Do you need remote or interval data?"
+        },
+        {
+          "_key": "93255b1c165b",
+          "_type": "span",
+          "marks": [],
+          "text": " If readings must arrive hourly without anyone walking a route, an ultrasonic or electromagnetic meter with a pulse or digital output is the practical starting point."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f9d88a1c13c5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "35bd2d146085",
+          "_type": "span",
+          "marks": [],
+          "text": "Small dedicated lines deserve their own check. If you're metering the feed to "
+        },
+        {
+          "_key": "3de3121e39b0",
+          "_type": "span",
+          "marks": [
+            "20b7d298f8bf"
+          ],
+          "text": "under-sink drinking water systems"
+        },
+        {
+          "_key": "7730584ea936",
+          "_type": "span",
+          "marks": [],
+          "text": ", the flow is a fraction of a fixture's and the low-flow threshold matters far more than pipe diameter. Two candidate types is the right number to carry into sizing."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "20b7d298f8bf",
+          "_type": "link",
+          "href": "https://www.alderstonewater.com/products/"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "f32e95f33a53",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b48d0eb23569",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "19d07c593c9e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "12d46fb895ff",
+          "_type": "span",
+          "marks": [],
+          "text": "How Water Flow Meters Measure Flow"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "91bd4945b73e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e3b26a4c5804",
+          "_type": "span",
+          "marks": [],
+          "text": "Fill a bucket for exactly one minute, then measure what you caught. You've just built a flow meter with a stopwatch and a jug, and the logic of every commercial device on the market follows the same idea."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "37bbe3368a70",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d0ce75211f6e",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "536936be2899",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "dd7644673093",
+          "_type": "span",
+          "marks": [],
+          "text": "Flow rate is speed, volume is the total"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "7846a9dec912",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "32683a22d1f2",
+          "_type": "span",
+          "marks": [],
+          "text": "Flow rate tells you how fast water moves right now, in litres per minute. Volume tells you how much has passed since the meter was installed, in litres or cubic metres. A meter has to produce both: it senses movement, converts that into a rate, and accumulates the increments into a total that sits on the register."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3f127165e843",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "fffa356bebc4",
+          "_type": "span",
+          "marks": [],
+          "text": "That accumulation is what you pay for. A tap running at six litres per minute for ten minutes adds sixty litres to the total, and the register keeps counting whether or not anyone reads it that day."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "cd42f35e0abf",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3cbd8b6951a1",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "39c9d6e5383a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "759a08a0ce21",
+          "_type": "span",
+          "marks": [],
+          "text": "The chain from moving water to a number"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "5f06368ae655",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c4220af07563",
+          "_type": "span",
+          "marks": [],
+          "text": "Four stages sit inside the housing, and each one can fail independently."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "fb0f2f2b1271",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "841c516e85d9",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "The sensing element"
+        },
+        {
+          "_key": "7234b1a5003c",
+          "_type": "span",
+          "marks": [],
+          "text": " responds to water movement, whether that's a spinning rotor, a moving piston, a magnetic field or a sound pulse crossing the pipe."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9dd1a6394aad",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "40c290ce2ae5",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "The conversion electronics"
+        },
+        {
+          "_key": "7d5047aed777",
+          "_type": "span",
+          "marks": [],
+          "text": " translate that response into volume per unit of time."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "721fed42adfe",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1765314ee776",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "The totaliser"
+        },
+        {
+          "_key": "c8b7afd64915",
+          "_type": "span",
+          "marks": [],
+          "text": " adds each increment to a running count that only goes up."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a0c1760fadea",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "71e9f21dd440",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "The output stage"
+        },
+        {
+          "_key": "6e349714eb57",
+          "_type": "span",
+          "marks": [],
+          "text": " sends that count onward, either as a pulse for a data logger or as a digital reading for a network."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "467201400633",
+      "_type": "externalImage",
+      "alt": "An educational graphic explaining how water flow meters measure both flow rate and water volume.",
+      "url": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/eb1f6d8d-07a9-4c81-853b-4444cff2612b/water-flow-meters-meter-explanation.jpg"
+    },
+    {
+      "_key": "7f99ac978044",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4840e9287737",
+          "_type": "span",
+          "marks": [],
+          "text": "When a reading looks wrong, work back along that chain rather than replacing the meter. A register that stops while water still flows points to the sensing element. A reading that jumps between two values points to the output stage or the communications link."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "058a53ea9095",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "69395dcfa281",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "fcf6d1fd44e8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "01ff77ce5157",
+          "_type": "span",
+          "marks": [],
+          "text": "Units you will meet on a datasheet"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "c7beeaa5009b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "955728252d60",
+          "_type": "span",
+          "marks": [],
+          "text": "Cubic metres per hour, litres per minute and US gallons per minute all appear in the same product literature. "
+        },
+        {
+          "_key": "f38a54e7bb98",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "One cubic metre per hour is about 16.7 litres per minute"
+        },
+        {
+          "_key": "45f88d4a3887",
+          "_type": "span",
+          "marks": [],
+          "text": ", and "
+        },
+        {
+          "_key": "c87c4103f7f9",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "one US gallon per minute is about 3.8 litres per minute"
+        },
+        {
+          "_key": "50daceea7454",
+          "_type": "span",
+          "marks": [],
+          "text": ". Converting before you compare saves you from ordering a meter that's an order of magnitude off."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2fc7e661c0b0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "981878ae3e80",
+          "_type": "span",
+          "marks": [],
+          "text": "The "
+        },
+        {
+          "_key": "91caae5034de",
+          "_type": "span",
+          "marks": [
+            "183b31f27c5d"
+          ],
+          "text": "water flow measurement unit guide"
+        },
+        {
+          "_key": "aeb8ecade6c3",
+          "_type": "span",
+          "marks": [],
+          "text": " from Axis Meter Solutions walks through the rest of the conversions, including the difference between a rate unit and a totalised volume unit, which is where most spreadsheet errors begin."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "183b31f27c5d",
+          "_type": "link",
+          "href": "https://www.axismeter.com/blog/water-flow-measurement-unit"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "78a4dc4b32d5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0e258be0431e",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0228de535bac",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b28fd1aa5c9c",
+          "_type": "span",
+          "marks": [],
+          "text": "Pressure is not flow"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "c350b5ac37fb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "96414350e642",
+          "_type": "span",
+          "marks": [],
+          "text": "A garden hose makes the distinction obvious. Pressure is how hard the water pushes against the inside of the hose. Flow is how much comes out the end. Squeeze the nozzle and pressure rises while flow falls, because the restriction, not the supply, now controls the number."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d2a39b095148",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "34f31d0f5521",
+          "_type": "span",
+          "marks": [],
+          "text": "A meter measures only the second quantity. This trips people up constantly: a building with excellent pressure can still have a starved upper floor, and a meter reading low doesn't tell you whether the cause is pressure or a blockage."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "dc1b2da1870f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4892e479aa49",
+          "_type": "span",
+          "marks": [],
+          "text": "Nominal pipe size is also not the meter's flow range. A half-inch meter might handle a quarter of a gallon per minute or twenty-five, depending on its internals, and the datasheet, not the thread size, tells you which."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e271b3c323da",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "48dc250fe894",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "270a4c96d005",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "150a00461bbc",
+          "_type": "span",
+          "marks": [],
+          "text": "Where Water Flow Meters Are Used"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "e9876d519999",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0db07cf1be61",
+          "_type": "span",
+          "marks": [],
+          "text": "Water utilities meter bulk supply and district areas to account for losses and bill customers. Industrial plants meter cooling water, process lines and batch dosing, and a large electromagnetic meter on a cooling make-up line is a routine sight. Irrigation operations meter pumped lines so growers know what reached a field rather than what they intended to apply."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "565231d14521",
+      "_type": "externalImage",
+      "alt": "Industrial and residential water flow meters displayed in three different settings, showcasing accurate liquid measurement equipment.",
+      "url": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/86e8b304-532a-4540-aff1-dcf00be8094f/water-flow-meters-flow-meter.jpg"
+    },
+    {
+      "_key": "34aa8736b77f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "36831e876a5d",
+          "_type": "span",
+          "marks": [],
+          "text": "Building services meter cold and hot supply, heating and cooling loops, and dedicated fire lines, where a meter reveals an unexplained draw long before a leak surfaces. Wastewater plants measure flow in and out for treatment accounting. When a project is priced before any meter is ordered, those pipe sizes and counts feed straight into the estimate, and "
+        },
+        {
+          "_key": "559f73c36cef",
+          "_type": "span",
+          "marks": [
+            "19a9f17946ab"
+          ],
+          "text": "Exayard plumbing estimating software"
+        },
+        {
+          "_key": "b4c747c9e73b",
+          "_type": "span",
+          "marks": [],
+          "text": " is one way contractors keep the quantities consistent across a large building."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "19a9f17946ab",
+          "_type": "link",
+          "href": "https://exayard.com/plumbing-estimating-software"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "362e834b9126",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "daaadac52e8d",
+          "_type": "span",
+          "marks": [],
+          "text": "Every sector applies the same measuring principles but asks a different question. Utilities ask how much water is lost. Plants ask how much a process consumes. Buildings ask who should pay and whether something is going wrong."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "4535c16bb0a9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "df9b76beb19e",
+          "_type": "span",
+          "marks": [],
+          "text": "Canada's residential numbers show why building-level measurement beats regional averages. "
+        },
+        {
+          "_key": "b8ef7d952a18",
+          "_type": "span",
+          "marks": [
+            "72c30fa522ee"
+          ],
+          "text": "Statistics Canada"
+        },
+        {
+          "_key": "5577e7fe4f25",
+          "_type": "span",
+          "marks": [],
+          "text": " reports residential use averaging "
+        },
+        {
+          "_key": "5abde37a887b",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "223 litres per person per day in 2021"
+        },
+        {
+          "_key": "61e220f5774d",
+          "_type": "span",
+          "marks": [],
+          "text": ", ranging from "
+        },
+        {
+          "_key": "4e25e5627165",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "187 litres in Ontario"
+        },
+        {
+          "_key": "98d30b614b42",
+          "_type": "span",
+          "marks": [],
+          "text": " to "
+        },
+        {
+          "_key": "812c9d3faf6e",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "402 in Newfoundland and Labrador"
+        },
+        {
+          "_key": "aafdc3192528",
+          "_type": "span",
+          "marks": [],
+          "text": ". A provincial average can't tell a property manager which suite has a running toilet."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "72c30fa522ee",
+          "_type": "link",
+          "href": "https://www150.statcan.gc.ca/n1/daily-quotidien/231114/cg-d002-eng.htm"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "f1813f37f9d4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "410254d25fae",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7bd9e18fdcd2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a8ff4dfb8aba",
+          "_type": "span",
+          "marks": [],
+          "text": "Sizing a Meter for Low and Variable Flows"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "c9ad45fbc6b2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "68ad37cbc57a",
+          "_type": "span",
+          "marks": [],
+          "text": "The question that decides meter selection is simple: will this device record the smallest flow that matters? Nominal pipe size answers a different question, about connection threads, and following it alone is how buildings end up with meters that miss constant seepage."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "40d07ca7283b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ebbda86edd7b",
+          "_type": "span",
+          "marks": [],
+          "text": "Work through five steps in order."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6c6f1313de42",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "adfcdc6c8d10",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "List the expected flows in each suite"
+        },
+        {
+          "_key": "881e4de2a185",
+          "_type": "span",
+          "marks": [],
+          "text": ", covering peak demand, normal daytime use and the smallest persistent flow you'd expect. A single occupant with a low-flow shower and a modern toilet might peak at a few gallons per minute and sit near zero the rest of the day."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "44eb8d53e929",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "abd72d64d0e5",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Compare the smallest persistent flow with the meter's low-flow threshold."
+        },
+        {
+          "_key": "11f023565e25",
+          "_type": "span",
+          "marks": [],
+          "text": " A meter that only starts counting above that threshold will miss a trickle that runs twenty-four hours a day, and that trickle is precisely the leak you're trying to find."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9f47c1a4a28e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b98cf154b2aa",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Confirm the normal operating range covers peak demand"
+        },
+        {
+          "_key": "78d6eabd17ec",
+          "_type": "span",
+          "marks": [],
+          "text": " without running the meter near its upper limit. Sustained operation at the top of the range accelerates wear and degrades accuracy."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "27ad8b1a3f1e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "86c048acc0b7",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Check straight-run, orientation and installation requirements"
+        },
+        {
+          "_key": "f7b610e0089d",
+          "_type": "span",
+          "marks": [],
+          "text": " against the pipe layout you have, not the one on the drawing. A meter that needs ten diameters of straight pipe upstream won't fit behind a tight bulkhead."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "623681e40794",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6626f98b9e02",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Plan a commissioning test"
+        },
+        {
+          "_key": "acdb5b40396e",
+          "_type": "span",
+          "marks": [],
+          "text": " with zero-flow checks and an overnight trend comparison, so you know the meter reads zero when nothing is running and climbs when something is."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8cdd907a7db5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "212bb893cf63",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "80eb97ee14a5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b7e346505e75",
+          "_type": "span",
+          "marks": [],
+          "text": "A worked example with real numbers"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "6e7ecd409491",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7d2591ec70aa",
+          "_type": "span",
+          "marks": [],
+          "text": "Take a 5/8-inch ultrasonic meter. Its specification shows a "
+        },
+        {
+          "_key": "9a64b22d4c47",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "normal operating range of 0.10 to 25 US gallons per minute at plus or minus 1.5 percent accuracy"
+        },
+        {
+          "_key": "31c80a9f7d00",
+          "_type": "span",
+          "marks": [],
+          "text": ", and an "
+        },
+        {
+          "_key": "888715964101",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "extended low-flow threshold down to 0.05 US gallons per minute at 97 percent accuracy"
+        },
+        {
+          "_key": "9b4e3cdb0b95",
+          "_type": "span",
+          "marks": [],
+          "text": ", as listed in the "
+        },
+        {
+          "_key": "1013e3ffdc04",
+          "_type": "span",
+          "marks": [
+            "c8c21ffce3bc"
+          ],
+          "text": "Neptune meter product sheet"
+        },
+        {
+          "_key": "3ea5e437b508",
+          "_type": "span",
+          "marks": [],
+          "text": ". That lower threshold is half a tenth of a gallon per minute, roughly the seepage from a failing toilet flapper."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "c8c21ffce3bc",
+          "_type": "link",
+          "href": "https://www.ci.benicia.ca.us/vertical/sites/%7BF991A639-AAED-4E1A-9735-86EA195E2C8D%7D/uploads/Neptune_Meter_Product_Sheet.pdf"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "8b739c4c41cc",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b21a1b72a90d",
+          "_type": "span",
+          "marks": [],
+          "text": "Suite-level demand is full of flows in that band: toilet seepage, dripping fixtures, appliance standby fill, a humidifier topping up. Mechanical meters may under-register them, which creates two linked problems at once. The owner recovers less cost than the water cost, and the leak stays invisible until it damages something."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c5746be89363",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "34f87a575e48",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Practical rule:"
+        },
+        {
+          "_key": "a5f1fc286078",
+          "_type": "span",
+          "marks": [],
+          "text": " compare the meter's low-flow threshold with the smallest persistent flow you expect in each suite, not with the pipe size. If the threshold is above that flow, the meter will be silent about your most expensive problem."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "ae1029f31e5d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "18f1b15bd9fd",
+          "_type": "span",
+          "marks": [],
+          "text": "Ultrasonic meters suit this work because there's no moving measuring element to wear, which matters when readings drive both billing and leak alarms. That advantage doesn't remove the need to commission carefully. Validate zero-flow behaviour, check for air effects, confirm orientation, and prove the communications path works before you trust a single reading."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2461337b9c7a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "02d49f722687",
+          "_type": "span",
+          "marks": [],
+          "text": "Here's a test you can run on a datasheet this week. Find the low-flow threshold, convert it to litres per minute, then compare it with the flow from a dripping tap you've timed with a measuring cup. If the drip is below the threshold, the meter won't see it, and no amount of reporting will fix that."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b0b008196d30",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ecbfdbc7bda9",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a62defd42b68",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "89e91bd862f1",
+          "_type": "span",
+          "marks": [],
+          "text": "How Submetering Tracks Suite and Common-Area Water Use"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "ba49fc98c352",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9613b8c24689",
+          "_type": "span",
+          "marks": [],
+          "text": "Think about splitting a restaurant bill across eight people. One total for the table is easy to pay and almost impossible to split fairly, because nobody knows who ordered the steak. Submetering is the itemised receipt: each diner sees what they consumed."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "807de1528bd8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "245d88f02aeb",
+          "_type": "span",
+          "marks": [],
+          "text": "A building has three layers, and they're worth sketching on paper before anything is ordered."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5f163477f4a7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9e6fa3ed487e",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "The master meter"
+        },
+        {
+          "_key": "680b3aabdf4e",
+          "_type": "span",
+          "marks": [],
+          "text": " sits at the service entrance and records everything entering the building. "
+        },
+        {
+          "_key": "c6db805361ca",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Suite meters"
+        },
+        {
+          "_key": "d1f945b9a428",
+          "_type": "span",
+          "marks": [],
+          "text": " sit on each unit's branch and record what that household used. "
+        },
+        {
+          "_key": "de2ada541654",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Common-area meters"
+        },
+        {
+          "_key": "884d53540d22",
+          "_type": "span",
+          "marks": [],
+          "text": " separate laundry rooms, pools, landscaping and mechanical loads so those costs aren't folded into tenant charges."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "efb44360c800",
+      "_type": "externalImage",
+      "alt": "A diagram illustrating how submetering tracks water usage for suites, common areas, and irrigation systems in buildings.",
+      "url": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/4c5d598b-acd5-470f-b534-b2c5fb160b56/water-flow-meters-submetering-diagram.jpg"
+    },
+    {
+      "_key": "6ce0f1d16ad5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ce81d567911e",
+          "_type": "span",
+          "marks": [],
+          "text": "The three layers only mean something together, which is why the reconciliation rule matters more than any single device:"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b2c5b1e6372d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "eccb46c5ee0f",
+          "_type": "span",
+          "marks": [],
+          "text": "Suite reads plus common-area reads should match the master meter within an agreed tolerance. A gap is not a rounding error. It points to a plumbing path or a data path you haven't accounted for."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "700222352bd0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5bc8cd79d152",
+          "_type": "span",
+          "marks": [],
+          "text": "Compare that with the alternative. Allocating water by floor area or occupant count is an estimate dressed up as a charge, and residents notice. Submeters bill measured use, which is defensible in a dispute and far easier to explain."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "38bc554e5020",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "30a0aa36255e",
+          "_type": "span",
+          "marks": [],
+          "text": "Adoption is uneven. "
+        },
+        {
+          "_key": "cd7bb14473ba",
+          "_type": "span",
+          "marks": [
+            "ad4f9e6d097a"
+          ],
+          "text": "Statistics Canada"
+        },
+        {
+          "_key": "ce31f78bbc59",
+          "_type": "span",
+          "marks": [],
+          "text": " reported that in "
+        },
+        {
+          "_key": "b2c11753b53d",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "2021, 40% of Canadian households supplied by municipal water systems had a water meter"
+        },
+        {
+          "_key": "e5a50132d431",
+          "_type": "span",
+          "marks": [],
+          "text": ", which leaves plenty of multi-unit buildings without suite-level data today. Metering is what connects consumption to a specific dwelling, suite or account, and that connection is what makes monitoring, billing and investigation possible."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "ad4f9e6d097a",
+          "_type": "link",
+          "href": "https://www150.statcan.gc.ca/n1/daily-quotidien/231114/dq231114d-eng.htm"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "d9a46742cb78",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "efa82e6210c0",
+          "_type": "span",
+          "marks": [],
+          "text": "The "
+        },
+        {
+          "_key": "d3eeb05d67d2",
+          "_type": "span",
+          "marks": [
+            "d997792b3a01"
+          ],
+          "text": "guide to water submetering for apartments"
+        },
+        {
+          "_key": "ea445c5a2e27",
+          "_type": "span",
+          "marks": [],
+          "text": " from Axis Meter Solutions covers how the three tiers get wired and read in practice. Draw your own building's layout first; the gaps in your sketch are usually the gaps in your data."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "d997792b3a01",
+          "_type": "link",
+          "href": "https://www.axismeter.com/blog/submetering-water-apartments"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "b9f3e064893d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "af82b97a0bb2",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1803ba3ad457",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "955680c124b3",
+          "_type": "span",
+          "marks": [],
+          "text": "Fixing Submetering Data Problems Before Tenants See Them"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "f2a5d2414e9f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "beddca8e251f",
+          "_type": "span",
+          "marks": [],
+          "text": "A bad reading almost never starts with a broken meter. It usually traces to a plumbing boundary drawn wrong or a data step handled carelessly, and the telltale symptoms repeat across buildings."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9cbc2208f6de",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "631daa372c3d",
+          "_type": "span",
+          "marks": [],
+          "text": "The most damaging one is a suite total that exceeds the master meter. When the parts add up to more than the whole, water is crossing a boundary somewhere, either through an unmetered branch or cross-connected piping between units. Fixing the billing formula won't help. The hydraulic map has to be corrected."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "876b99a160d5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a6430afe2776",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Table: Submetering symptoms, likely causes and fixes"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3294aeddaacb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "01dea7fd4cc4",
+          "_type": "span",
+          "marks": [],
+          "text": "Symptom"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "fa7524e3632e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "91ae68af88de",
+          "_type": "span",
+          "marks": [],
+          "text": "Likely cause"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f75b5ff26659",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "90057c7aab0b",
+          "_type": "span",
+          "marks": [],
+          "text": "Fix"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8b0b89dfdc6d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9102334a1f7d",
+          "_type": "span",
+          "marks": [],
+          "text": "Suite totals exceed the master meter"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "443360b613d8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "86996fb6b814",
+          "_type": "span",
+          "marks": [],
+          "text": "Unmetered branch or cross-connected piping"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2b138cfa0d89",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2992a4087815",
+          "_type": "span",
+          "marks": [],
+          "text": "Map each branch and re-verify the hydraulic boundary"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1b79c3d3d633",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a86f38f358b6",
+          "_type": "span",
+          "marks": [],
+          "text": "Common-area read is missing"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e88ee9796ab3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "692b1969ea60",
+          "_type": "span",
+          "marks": [],
+          "text": "Failed communication or depleted module battery"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "455ea1f57ff4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "fb8332355706",
+          "_type": "span",
+          "marks": [],
+          "text": "Check signal coverage, replace the module, and flag the estimated read"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7ef55b62cbec",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d7c2e6b5dc02",
+          "_type": "span",
+          "marks": [],
+          "text": "Zero reads in an occupied suite"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a11fec4361f4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "48a5511e3925",
+          "_type": "span",
+          "marks": [],
+          "text": "Reversed installation, stopped register or air in line"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "109ebef47889",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4f9f2324879a",
+          "_type": "span",
+          "marks": [],
+          "text": "Verify orientation, check the register, and run a field flow test"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5bfae3653d84",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "72059204bad4",
+          "_type": "span",
+          "marks": [],
+          "text": "Overnight flow when suites are vacant"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3caa6d067d20",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2bb56634a7c6",
+          "_type": "span",
+          "marks": [],
+          "text": "Leak, running toilet, irrigation or recirculation"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e2ec36d670c9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "60b3be3a11c0",
+          "_type": "span",
+          "marks": [],
+          "text": "Check the alarm schedule, isolate the branch, and dispatch a technician"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "983391e0ae6e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "29265f301f11",
+          "_type": "span",
+          "marks": [],
+          "text": "Tenant disputes a bill"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c2384e19bb64",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6814c5aec966",
+          "_type": "span",
+          "marks": [],
+          "text": "Estimated read or wrong unit assignment"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8fceb4fd8808",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "587330d408b4",
+          "_type": "span",
+          "marks": [],
+          "text": "Confirm the unit mapping, show read history, and apply the dispute process"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "047ac8ed7aec",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "653e560f1725",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7a4641c4c6db",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "734f43cfd198",
+          "_type": "span",
+          "marks": [],
+          "text": "Build the checklist before the first invoice"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "7333f1860456",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b212d60dafeb",
+          "_type": "span",
+          "marks": [],
+          "text": "Five practices catch most problems early. Map every branch and record what it feeds. Meter common areas separately so shared loads never land on a tenant. Test low-flow performance at commissioning rather than assuming the datasheet applies. Reconcile suite and common-area reads against the master on a fixed schedule, using the tolerance you set when the system was designed. And define an exception process for missing or implausible reads, so an estimate never becomes permanent by default."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e7832307c2de",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f8196cf05b85",
+          "_type": "span",
+          "marks": [],
+          "text": "Incomplete coverage is a normal operating condition, not an edge case. British Columbia research covering "
+        },
+        {
+          "_key": "fdbc87227819",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "94 local jurisdictions found that only 55% of household water connections were metered"
+        },
+        {
+          "_key": "ee983eb11ecc",
+          "_type": "span",
+          "marks": [],
+          "text": ", while 54 jurisdictions reported metering multifamily units, according to the "
+        },
+        {
+          "_key": "a7ed8113fcf9",
+          "_type": "span",
+          "marks": [
+            "156593884c66"
+          ],
+          "text": "study of water demand progress"
+        },
+        {
+          "_key": "377d64993e5f",
+          "_type": "span",
+          "marks": [],
+          "text": ". Older condominiums and mixed-use buildings are most exposed, because a technically accurate meter still can't support fair allocation if the boundary is drawn in the wrong place."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "156593884c66",
+          "_type": "link",
+          "href": "https://ddd.uab.cat/pub/artpub/2026/336089/Measuring_up_Assessing_the_Progress_in_Water_Demand.pdf"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "ea7614b42c8f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6b1911081803",
+          "_type": "span",
+          "marks": [],
+          "text": "A tenant dispute is usually a record problem wearing a plumbing costume. Start by confirming the unit mapping and the read history, then work outward to the pipework."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "51a81a31dd9f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "99ba2fe6ee29",
+          "_type": "span",
+          "marks": [],
+          "text": "Keep a one-page exception log with a named owner against every open item: the missing common-area read, the suite reading zero, the disputed invoice. An issue with a name and a date gets closed. An issue in a shared inbox doesn't."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d21173bab540",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7e1f04b5b2b0",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "66f1e243a3d7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a4bd77473afd",
+          "_type": "span",
+          "marks": [],
+          "text": "Using Smart Meters to Catch Leaks Early"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "ca17e556fa3b",
+      "_type": "externalImage",
+      "alt": "A technician repairs a water pipe while a nearby smartphone displays a leak alert notification.",
+      "url": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/87ed38fe-a175-4773-966e-9ff424ad9864/water-flow-meters-leak-repair.jpg"
+    },
+    {
+      "_key": "ff5280349ef7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "84f1e106ddd8",
+          "_type": "span",
+          "marks": [],
+          "text": "A meter doesn't stop a leak. It reports one, and the value of that report depends entirely on how fast someone verifies and isolates the problem. That's the part most purchasing decisions skip."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f5705dd8dc0d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "73328645d2a4",
+          "_type": "span",
+          "marks": [],
+          "text": "The method that works at building scale is borrowed from utility leakage practice. Ontario research used accurate in-line flow measurement alongside pressure data to collect minimum night flow in temporarily configured district-metered areas, treating that overnight baseline as a practical indicator of background leakage, as described in the "
+        },
+        {
+          "_key": "174a0c0ffc34",
+          "_type": "span",
+          "marks": [
+            "b25a89149bc4"
+          ],
+          "text": "mobile DMA leakage assessment study"
+        },
+        {
+          "_key": "19644494e994",
+          "_type": "span",
+          "marks": [],
+          "text": ". The same logic applies to a condo: meter the incoming supply, the common areas and representative suites separately, then compare aggregate overnight flow with what occupancy alone would explain."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "b25a89149bc4",
+          "_type": "link",
+          "href": "https://iwaponline.com/ws/article/23/5/1843/94504/Mobile-DMA-testing-for-leakage-assessment"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "2c2ef23bed5f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0b284e22853e",
+          "_type": "span",
+          "marks": [],
+          "text": "Think of the overnight baseline as the building's resting heartbeat. Almost nobody is showering at 3 a.m., so any sustained flow at that hour is either a legitimate constant load, like recirculation, or water escaping somewhere it shouldn't. The measurement system only works if those legitimate loads are metered or documented, which is why the plumbing boundary matters as much as the sensor."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8d28edfcbc60",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f7d8e3aa0d56",
+          "_type": "span",
+          "marks": [],
+          "text": "A persistent baseline when suites are vacant is evidence for investigation, not automatic proof of a leak. Alarms have to account for occupancy, temperature, irrigation, recirculation loops and commercial-use schedules, or they'll cry wolf until people stop reading them."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2db9c64e76b9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "762a57ef3b77",
+          "_type": "span",
+          "marks": [],
+          "text": "Scale is part of the argument. Small utilities and large municipalities alike have adopted automated meter reading precisely because continuous data turns leaks that once ran for months into events measured in hours, and rural pilot programs have extended that capability to communities that could never justify manual reading rounds. The economics follow the same shape everywhere: the smaller the building's unmetered overnight flow, the faster the savings cover the metering cost."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d2646d5fe939",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e3042c660314",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "268a4c19721a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "328d0c00606d",
+          "_type": "span",
+          "marks": [],
+          "text": "Where to watch, and what to watch for"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "1264d5e5fd59",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0c176cdd487a",
+          "_type": "span",
+          "marks": [],
+          "text": "Meter data narrows the search, but point sensors close the loop by confirming water where it shouldn't be. Place them around the spots that fail most often:"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f81a98c64b8a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6f9ce76ded33",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Near water heaters"
+        },
+        {
+          "_key": "871e9e89fbe9",
+          "_type": "span",
+          "marks": [],
+          "text": ", where a slow tank or fitting leak runs continuously."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2d82788cc749",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b78366c65bbf",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Under sinks"
+        },
+        {
+          "_key": "4e3d3e949da4",
+          "_type": "span",
+          "marks": [],
+          "text": ", especially in suites that are vacant for weeks at a time."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f8e674c6ea04",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "13ce83937bf6",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "In laundry rooms"
+        },
+        {
+          "_key": "ba56d85d88ef",
+          "_type": "span",
+          "marks": [],
+          "text": ", where supply hoses fail under pressure."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d4d761916f26",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "80862a518729",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "In mechanical rooms"
+        },
+        {
+          "_key": "e9047a401e8a",
+          "_type": "span",
+          "marks": [],
+          "text": ", where pumps, recirculation lines and valves concentrate the plumbing."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "aa8416d5c71c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "54fac17a2d22",
+          "_type": "span",
+          "marks": [],
+          "text": "Axis Meter Solutions follows this combined logic in its own installations, where water meters flag units with unusually high consumption while dedicated sensors monitor those same high-risk locations around the clock and send an immediate notification when water is detected. Neither layer covers everything alone: a submeter can't see a fitting weeping inside a wall between reads, and a point sensor can't catch a running toilet three floors away. Together they cover both failure modes."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "cf65fefa1e1e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b932be62f337",
+          "_type": "span",
+          "marks": [],
+          "text": "Fixtures themselves are getting smarter. The "
+        },
+        {
+          "_key": "b2cfaccd591b",
+          "_type": "span",
+          "marks": [
+            "71223f1657f1"
+          ],
+          "text": "Yasu Trading smart plumbing guide"
+        },
+        {
+          "_key": "1c63f8f0198b",
+          "_type": "span",
+          "marks": [],
+          "text": " covers leak-detecting pipes and connected faucets that can shut off supply at the source, which complements meter data rather than replacing it."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "71223f1657f1",
+          "_type": "link",
+          "href": "https://yasutrading.com/blog/smart-plumbing-2025-leak-detecting-pipes-and-connected-faucets"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "3a1748d1001f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3c04353130f7",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "370238bec4d4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ed95917a13c0",
+          "_type": "span",
+          "marks": [],
+          "text": "Set the rule on duration, not spikes"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "7c7cf31c713e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f9827c5e6a70",
+          "_type": "span",
+          "marks": [],
+          "text": "A single instantaneous spike is noise, usually a toilet refilling or a tap opened for a second. An alarm built on a spike will fire constantly. Build the rule on sustained flow instead: a flow above a set rate that persists for a set number of minutes during hours when the building should be quiet."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5e14f093e471",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "83b8b133cb70",
+          "_type": "span",
+          "marks": [],
+          "text": "Then answer the operational question. How fast can someone verify and isolate a leak? Multiply the leak flow rate by the hours that pass before isolation, then by your water and sewer cost per litre. A pinhole leak at a litre per minute costs almost nothing in water over a weekend, but the same leak inside a finished wall means damaged drywall, flooring and mould remediation. If a building can't respond within a few hours, the flood damage, not the water charge, becomes the primary cost, and the payback math shifts toward faster alerting rather than cheaper hardware."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5dd9f724fb2f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "49836965686d",
+          "_type": "span",
+          "marks": [],
+          "text": "The "
+        },
+        {
+          "_key": "e416f5610a7e",
+          "_type": "span",
+          "marks": [
+            "6628347adecd"
+          ],
+          "text": "water leak detection system overview"
+        },
+        {
+          "_key": "6dfb40b7eeb1",
+          "_type": "span",
+          "marks": [],
+          "text": " from Axis Meter Solutions sets out how alerting, escalation and shutoff procedures fit together into a workflow rather than a device list."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "6628347adecd",
+          "_type": "link",
+          "href": "https://www.axismeter.com/blog/water-leak-detection-system"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "39b4f5f7958a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4ea2b81fe4c3",
+          "_type": "span",
+          "marks": [],
+          "text": "A response sequence worth writing down and posting:"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "dd582e059677",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "30a65c373079",
+          "_type": "span",
+          "marks": [],
+          "text": "Confirm the alert against the suite reads and the master meter."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9e9063af96f0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "cdc35b5817a9",
+          "_type": "span",
+          "marks": [],
+          "text": "Isolate the affected branch at the nearest shutoff."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "196237d4214d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ac7b42475d24",
+          "_type": "span",
+          "marks": [],
+          "text": "Notify the tenant with the reading and the time."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "198638bf5234",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "182ef59c4067",
+          "_type": "span",
+          "marks": [],
+          "text": "Dispatch a technician to verify and repair."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "36bb1521139b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "98fcebd8ebd5",
+          "_type": "span",
+          "marks": [],
+          "text": "Speed at step two is what the whole system is really buying. Every minute saved there is a minute the leak isn't compounding."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3db50a7cb9e7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e3181a98da81",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "bf4be346cf20",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d08e4eb946dd",
+          "_type": "span",
+          "marks": [],
+          "text": "Confirm Your Submetering Design Before You Buy"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "716d7e801e3e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "73a002bff4fe",
+          "_type": "span",
+          "marks": [],
+          "text": "A manager orders a meter for every suite after one afternoon on site. Months later, two of those meters sit on a riser that also feeds the laundry, so each bill mixes a tenant's taps with a shared load. The meter counted litres. The plumbing boundary was never drawn, so the reading cannot be trusted for billing or for spotting a leak."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "65d06479a198",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3ef3a1d47d7c",
+          "_type": "span",
+          "marks": [],
+          "text": "Three checks decide whether the project should start. Comparing brands can wait."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2684d5c0930c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7c170a09ee0d",
+          "_type": "span",
+          "marks": [],
+          "text": "Retrofit feasibility comes first. Unit piping has to be separable. Pipe access and installation space have to exist. Shutoffs need coordinating. Expected flow has to be known, including the low end when only a toilet or a slow drip is moving. Communications must reach every meter location, and local plumbing and billing rules have to allow suite charges. Water submeters can often be installed in an existing apartment building, but only when those conditions line up. A meter on a pipe that still serves two suites will keep producing a number that belongs to neither occupant."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ec0f7e48d45c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "57b6ea0b6e25",
+          "_type": "span",
+          "marks": [],
+          "text": "Documentation comes second, and it should be written rather than remembered. The first step in an Axis Meter Solutions water submetering project is a site survey that records pipe sizes, branches, shared loads, unit count, access, existing meters, communications conditions, and the intended use of the data. Axis Meter works with the client's engineering teams, property managers, and electricians on the configuration that follows: meters selected for the expected flow range and water conditions, then the reading, network, leak-detection, and billing components. If a suite total later disagrees with the master meter, that boundary map and flow range are what the numbers get checked against."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "164b22519403",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9e3942a0be5f",
+          "_type": "span",
+          "marks": [],
+          "text": "Local rules come third. Axis's water submetering information is operational rather than legal advice, and local requirements should be confirmed before meters are purchased, installed, or used for occupant billing. In the United States, availability is reviewed by state, municipality, property type, equipment, and service scope."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1840c9e6b279",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "bf6a839a3657",
+          "_type": "span",
+          "marks": [],
+          "text": "Read the boundary map before the price. Request a site survey from "
+        },
+        {
+          "_key": "1de65ef57766",
+          "_type": "span",
+          "marks": [
+            "aa7f9942f701"
+          ],
+          "text": "Axis Meter Solutions"
+        },
+        {
+          "_key": "6d8173cc785e",
+          "_type": "span",
+          "marks": [],
+          "text": " before any meters are ordered."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "aa7f9942f701",
+          "_type": "link",
+          "href": "https://axismeter.com"
+        }
+      ],
+      "style": "normal"
+    }
+  ],
+  "category": "Water",
+  "excerpt": "Learn how water flow meters work, compare the main meter types, and see how submetering tracks suite and common-area water use.",
+  "featuredImageUrl": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/bcec94a8-28e2-4b7e-b521-27053ecfcac3/water-flow-meters-pipe-meter.jpg",
+  "noIndex": false,
+  "outrankId": "1bd5e7f7-fa12-4a09-bba2-d711c1052d56",
+  "publishedAt": "2026-12-08T09:10:39.078259+00:00",
+  "slug": {
+    "_type": "slug",
+    "current": "water-flow-meters"
+  },
+  "source": "outrank",
+  "sourceHtml": "<p>You have the water bill for a 60-unit building in front of you, and it&#39;s higher than last winter. Nobody has reported a burst pipe. The laundry schedule hasn&#39;t changed. All you have is one number from the master meter and a suspicion that something in the building is running when it shouldn&#39;t be.</p>\n<p>That gap between a number and an answer is where most water flow meter conversations start. A meter measures movement through a pipe with real precision. What it can&#39;t do on its own is tell you where the water went, whether the reading is trustworthy, or whether the trickle it failed to register was a leaking toilet in one suite on the fourth floor.</p>\n<p>This guide treats the meter as one part of a measurement system. The plumbing boundary you draw, the accuracy at low flow, and the discipline of reconciling reads against each other decide whether the numbers can carry billing and leak detection. Get those three right and the hardware mostly behaves.</p>\n<h2>Table of Contents</h2>\n<ul>\n<li><a href=\"#water-flow-meter-types-compared-at-a-glance\">Water Flow Meter Types Compared at a Glance</a></li>\n<li><a href=\"#how-water-flow-meters-measure-flow\">How Water Flow Meters Measure Flow</a><ul>\n<li><a href=\"#flow-rate-is-speed-volume-is-the-total\">Flow rate is speed, volume is the total</a></li>\n<li><a href=\"#the-chain-from-moving-water-to-a-number\">The chain from moving water to a number</a></li>\n<li><a href=\"#units-you-will-meet-on-a-datasheet\">Units you will meet on a datasheet</a></li>\n<li><a href=\"#pressure-is-not-flow\">Pressure is not flow</a></li>\n</ul>\n</li>\n<li><a href=\"#where-water-flow-meters-are-used\">Where Water Flow Meters Are Used</a></li>\n<li><a href=\"#sizing-a-meter-for-low-and-variable-flows\">Sizing a Meter for Low and Variable Flows</a><ul>\n<li><a href=\"#a-worked-example-with-real-numbers\">A worked example with real numbers</a></li>\n</ul>\n</li>\n<li><a href=\"#how-submetering-tracks-suite-and-common-area-water-use\">How Submetering Tracks Suite and Common-Area Water Use</a></li>\n<li><a href=\"#fixing-submetering-data-problems-before-tenants-see-them\">Fixing Submetering Data Problems Before Tenants See Them</a><ul>\n<li><a href=\"#build-the-checklist-before-the-first-invoice\">Build the checklist before the first invoice</a></li>\n</ul>\n</li>\n<li><a href=\"#using-smart-meters-to-catch-leaks-early\">Using Smart Meters to Catch Leaks Early</a><ul>\n<li><a href=\"#where-to-watch-and-what-to-watch-for\">Where to watch, and what to watch for</a></li>\n<li><a href=\"#set-the-rule-on-duration-not-spikes\">Set the rule on duration, not spikes</a></li>\n</ul>\n</li>\n<li><a href=\"#confirm-your-submetering-design-before-you-buy\">Confirm Your Submetering Design Before You Buy</a></li>\n</ul>\n<p><a id=\"water-flow-meter-types-compared-at-a-glance\"></a></p>\n<h2>Water Flow Meter Types Compared at a Glance</h2>\n<p>Six meter designs cover almost every water line you&#39;ll meet, and the differences that matter are how each one senses movement and what it does at a trickle. The table below answers the which-type question before any explanation begins.</p>\n<p><strong>Table: Water flow meter types by mechanism, application and low-flow behaviour</strong></p>\n<table>\n<thead>\n<tr>\n<th>Meter type</th>\n<th>How it measures</th>\n<th>Best for</th>\n<th>Low-flow behaviour</th>\n<th>Main limitation</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Positive displacement</strong></td>\n<td>Fixed chambers fill and empty once per cycle</td>\n<td>Suite-level cold water</td>\n<td>Strong when new, drifts as parts wear</td>\n<td>Moving parts wear over time</td>\n</tr>\n<tr>\n<td><strong>Multi-jet</strong></td>\n<td>Jets of water spin a register</td>\n<td>Small residential lines</td>\n<td>Moderate</td>\n<td>Less suited to large flows</td>\n</tr>\n<tr>\n<td><strong>Turbine (Woltman)</strong></td>\n<td>Water spins a rotor; rotor speed indicates flow</td>\n<td>Larger service lines, commercial</td>\n<td>Weak at very low flow</td>\n<td>Needs straight pipe runs</td>\n</tr>\n<tr>\n<td><strong>Electromagnetic</strong></td>\n<td>Voltage induced in conductive water passing a magnetic field</td>\n<td>Large mains, dirty or abrasive water</td>\n<td>Good across the range</td>\n<td>Needs conductive water; higher cost</td>\n</tr>\n<tr>\n<td><strong>Ultrasonic</strong></td>\n<td>Transit-time or Doppler sound signals</td>\n<td>Low flow, leak detection, remote interval data</td>\n<td>Strong, with no moving measuring element</td>\n<td>Sensitive to air and installation</td>\n</tr>\n<tr>\n<td><strong>Differential pressure (orifice, venturi)</strong></td>\n<td>Pressure drop across a restriction</td>\n<td>Process lines, large flows</td>\n<td>Limited at low flow</td>\n<td>Permanent pressure loss</td>\n</tr>\n</tbody></table>\n<p>Read the low-flow column as behaviour, not a guarantee. A positive displacement meter is excellent at small flows when it&#39;s new, and that&#39;s why it dominated suite-level metering for decades. Its accuracy at a trickle declines as the chamber and piston wear, which is a maintenance question rather than a design flaw.</p>\n<p>Three questions narrow the shortlist quickly:</p>\n<ul>\n<li><strong>What pipe size are you metering?</strong> Below about two inches, multi-jet and positive displacement dominate. Above four inches, the turbine, electromagnetic and ultrasonic options start to make sense on cost and range.</li>\n<li><strong>Is the water clean?</strong> Grit, sediment and air pockets punish mechanical meters and ultrasonic meters in different ways. Electromagnetic meters tolerate dirty water well but need the water to conduct electricity.</li>\n<li><strong>Do you need remote or interval data?</strong> If readings must arrive hourly without anyone walking a route, an ultrasonic or electromagnetic meter with a pulse or digital output is the practical starting point.</li>\n</ul>\n<p>Small dedicated lines deserve their own check. If you&#39;re metering the feed to <a href=\"https://www.alderstonewater.com/products/\">under-sink drinking water systems</a>, the flow is a fraction of a fixture&#39;s and the low-flow threshold matters far more than pipe diameter. Two candidate types is the right number to carry into sizing.</p>\n<p><a id=\"how-water-flow-meters-measure-flow\"></a></p>\n<h2>How Water Flow Meters Measure Flow</h2>\n<p>Fill a bucket for exactly one minute, then measure what you caught. You&#39;ve just built a flow meter with a stopwatch and a jug, and the logic of every commercial device on the market follows the same idea.</p>\n<p><a id=\"flow-rate-is-speed-volume-is-the-total\"></a></p>\n<h3>Flow rate is speed, volume is the total</h3>\n<p>Flow rate tells you how fast water moves right now, in litres per minute. Volume tells you how much has passed since the meter was installed, in litres or cubic metres. A meter has to produce both: it senses movement, converts that into a rate, and accumulates the increments into a total that sits on the register.</p>\n<p>That accumulation is what you pay for. A tap running at six litres per minute for ten minutes adds sixty litres to the total, and the register keeps counting whether or not anyone reads it that day.</p>\n<p><a id=\"the-chain-from-moving-water-to-a-number\"></a></p>\n<h3>The chain from moving water to a number</h3>\n<p>Four stages sit inside the housing, and each one can fail independently.</p>\n<ol>\n<li><strong>The sensing element</strong> responds to water movement, whether that&#39;s a spinning rotor, a moving piston, a magnetic field or a sound pulse crossing the pipe.</li>\n<li><strong>The conversion electronics</strong> translate that response into volume per unit of time.</li>\n<li><strong>The totaliser</strong> adds each increment to a running count that only goes up.</li>\n<li><strong>The output stage</strong> sends that count onward, either as a pulse for a data logger or as a digital reading for a network.</li>\n</ol>\n<p><img src=\"https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/eb1f6d8d-07a9-4c81-853b-4444cff2612b/water-flow-meters-meter-explanation.jpg\" alt=\"An educational graphic explaining how water flow meters measure both flow rate and water volume.\"></p>\n<p>When a reading looks wrong, work back along that chain rather than replacing the meter. A register that stops while water still flows points to the sensing element. A reading that jumps between two values points to the output stage or the communications link.</p>\n<p><a id=\"units-you-will-meet-on-a-datasheet\"></a></p>\n<h3>Units you will meet on a datasheet</h3>\n<p>Cubic metres per hour, litres per minute and US gallons per minute all appear in the same product literature. <strong>One cubic metre per hour is about 16.7 litres per minute</strong>, and <strong>one US gallon per minute is about 3.8 litres per minute</strong>. Converting before you compare saves you from ordering a meter that&#39;s an order of magnitude off.</p>\n<p>The <a href=\"https://www.axismeter.com/blog/water-flow-measurement-unit\">water flow measurement unit guide</a> from Axis Meter Solutions walks through the rest of the conversions, including the difference between a rate unit and a totalised volume unit, which is where most spreadsheet errors begin.</p>\n<p><a id=\"pressure-is-not-flow\"></a></p>\n<h3>Pressure is not flow</h3>\n<p>A garden hose makes the distinction obvious. Pressure is how hard the water pushes against the inside of the hose. Flow is how much comes out the end. Squeeze the nozzle and pressure rises while flow falls, because the restriction, not the supply, now controls the number.</p>\n<p>A meter measures only the second quantity. This trips people up constantly: a building with excellent pressure can still have a starved upper floor, and a meter reading low doesn&#39;t tell you whether the cause is pressure or a blockage.</p>\n<p>Nominal pipe size is also not the meter&#39;s flow range. A half-inch meter might handle a quarter of a gallon per minute or twenty-five, depending on its internals, and the datasheet, not the thread size, tells you which.</p>\n<p><a id=\"where-water-flow-meters-are-used\"></a></p>\n<h2>Where Water Flow Meters Are Used</h2>\n<p>Water utilities meter bulk supply and district areas to account for losses and bill customers. Industrial plants meter cooling water, process lines and batch dosing, and a large electromagnetic meter on a cooling make-up line is a routine sight. Irrigation operations meter pumped lines so growers know what reached a field rather than what they intended to apply.</p>\n<p><img src=\"https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/86e8b304-532a-4540-aff1-dcf00be8094f/water-flow-meters-flow-meter.jpg\" alt=\"Industrial and residential water flow meters displayed in three different settings, showcasing accurate liquid measurement equipment.\"></p>\n<p>Building services meter cold and hot supply, heating and cooling loops, and dedicated fire lines, where a meter reveals an unexplained draw long before a leak surfaces. Wastewater plants measure flow in and out for treatment accounting. When a project is priced before any meter is ordered, those pipe sizes and counts feed straight into the estimate, and <a href=\"https://exayard.com/plumbing-estimating-software\">Exayard plumbing estimating software</a> is one way contractors keep the quantities consistent across a large building.</p>\n<p>Every sector applies the same measuring principles but asks a different question. Utilities ask how much water is lost. Plants ask how much a process consumes. Buildings ask who should pay and whether something is going wrong.</p>\n<p>Canada&#39;s residential numbers show why building-level measurement beats regional averages. <a href=\"https://www150.statcan.gc.ca/n1/daily-quotidien/231114/cg-d002-eng.htm\">Statistics Canada</a> reports residential use averaging <strong>223 litres per person per day in 2021</strong>, ranging from <strong>187 litres in Ontario</strong> to <strong>402 in Newfoundland and Labrador</strong>. A provincial average can&#39;t tell a property manager which suite has a running toilet.</p>\n<p><a id=\"sizing-a-meter-for-low-and-variable-flows\"></a></p>\n<h2>Sizing a Meter for Low and Variable Flows</h2>\n<p>The question that decides meter selection is simple: will this device record the smallest flow that matters? Nominal pipe size answers a different question, about connection threads, and following it alone is how buildings end up with meters that miss constant seepage.</p>\n<p>Work through five steps in order.</p>\n<ol>\n<li><strong>List the expected flows in each suite</strong>, covering peak demand, normal daytime use and the smallest persistent flow you&#39;d expect. A single occupant with a low-flow shower and a modern toilet might peak at a few gallons per minute and sit near zero the rest of the day.</li>\n<li><strong>Compare the smallest persistent flow with the meter&#39;s low-flow threshold.</strong> A meter that only starts counting above that threshold will miss a trickle that runs twenty-four hours a day, and that trickle is precisely the leak you&#39;re trying to find.</li>\n<li><strong>Confirm the normal operating range covers peak demand</strong> without running the meter near its upper limit. Sustained operation at the top of the range accelerates wear and degrades accuracy.</li>\n<li><strong>Check straight-run, orientation and installation requirements</strong> against the pipe layout you have, not the one on the drawing. A meter that needs ten diameters of straight pipe upstream won&#39;t fit behind a tight bulkhead.</li>\n<li><strong>Plan a commissioning test</strong> with zero-flow checks and an overnight trend comparison, so you know the meter reads zero when nothing is running and climbs when something is.</li>\n</ol>\n<p><a id=\"a-worked-example-with-real-numbers\"></a></p>\n<h3>A worked example with real numbers</h3>\n<p>Take a 5/8-inch ultrasonic meter. Its specification shows a <strong>normal operating range of 0.10 to 25 US gallons per minute at plus or minus 1.5 percent accuracy</strong>, and an <strong>extended low-flow threshold down to 0.05 US gallons per minute at 97 percent accuracy</strong>, as listed in the <a href=\"https://www.ci.benicia.ca.us/vertical/sites/%7BF991A639-AAED-4E1A-9735-86EA195E2C8D%7D/uploads/Neptune_Meter_Product_Sheet.pdf\">Neptune meter product sheet</a>. That lower threshold is half a tenth of a gallon per minute, roughly the seepage from a failing toilet flapper.</p>\n<p>Suite-level demand is full of flows in that band: toilet seepage, dripping fixtures, appliance standby fill, a humidifier topping up. Mechanical meters may under-register them, which creates two linked problems at once. The owner recovers less cost than the water cost, and the leak stays invisible until it damages something.</p>\n<blockquote>\n<p><strong>Practical rule:</strong> compare the meter&#39;s low-flow threshold with the smallest persistent flow you expect in each suite, not with the pipe size. If the threshold is above that flow, the meter will be silent about your most expensive problem.</p>\n</blockquote>\n<p>Ultrasonic meters suit this work because there&#39;s no moving measuring element to wear, which matters when readings drive both billing and leak alarms. That advantage doesn&#39;t remove the need to commission carefully. Validate zero-flow behaviour, check for air effects, confirm orientation, and prove the communications path works before you trust a single reading.</p>\n<p>Here&#39;s a test you can run on a datasheet this week. Find the low-flow threshold, convert it to litres per minute, then compare it with the flow from a dripping tap you&#39;ve timed with a measuring cup. If the drip is below the threshold, the meter won&#39;t see it, and no amount of reporting will fix that.</p>\n<p><a id=\"how-submetering-tracks-suite-and-common-area-water-use\"></a></p>\n<h2>How Submetering Tracks Suite and Common-Area Water Use</h2>\n<p>Think about splitting a restaurant bill across eight people. One total for the table is easy to pay and almost impossible to split fairly, because nobody knows who ordered the steak. Submetering is the itemised receipt: each diner sees what they consumed.</p>\n<p>A building has three layers, and they&#39;re worth sketching on paper before anything is ordered.</p>\n<p><strong>The master meter</strong> sits at the service entrance and records everything entering the building. <strong>Suite meters</strong> sit on each unit&#39;s branch and record what that household used. <strong>Common-area meters</strong> separate laundry rooms, pools, landscaping and mechanical loads so those costs aren&#39;t folded into tenant charges.</p>\n<p><img src=\"https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/4c5d598b-acd5-470f-b534-b2c5fb160b56/water-flow-meters-submetering-diagram.jpg\" alt=\"A diagram illustrating how submetering tracks water usage for suites, common areas, and irrigation systems in buildings.\"></p>\n<p>The three layers only mean something together, which is why the reconciliation rule matters more than any single device:</p>\n<blockquote>\n<p>Suite reads plus common-area reads should match the master meter within an agreed tolerance. A gap is not a rounding error. It points to a plumbing path or a data path you haven&#39;t accounted for.</p>\n</blockquote>\n<p>Compare that with the alternative. Allocating water by floor area or occupant count is an estimate dressed up as a charge, and residents notice. Submeters bill measured use, which is defensible in a dispute and far easier to explain.</p>\n<p>Adoption is uneven. <a href=\"https://www150.statcan.gc.ca/n1/daily-quotidien/231114/dq231114d-eng.htm\">Statistics Canada</a> reported that in <strong>2021, 40% of Canadian households supplied by municipal water systems had a water meter</strong>, which leaves plenty of multi-unit buildings without suite-level data today. Metering is what connects consumption to a specific dwelling, suite or account, and that connection is what makes monitoring, billing and investigation possible.</p>\n<p>The <a href=\"https://www.axismeter.com/blog/submetering-water-apartments\">guide to water submetering for apartments</a> from Axis Meter Solutions covers how the three tiers get wired and read in practice. Draw your own building&#39;s layout first; the gaps in your sketch are usually the gaps in your data.</p>\n<p><a id=\"fixing-submetering-data-problems-before-tenants-see-them\"></a></p>\n<h2>Fixing Submetering Data Problems Before Tenants See Them</h2>\n<p>A bad reading almost never starts with a broken meter. It usually traces to a plumbing boundary drawn wrong or a data step handled carelessly, and the telltale symptoms repeat across buildings.</p>\n<p>The most damaging one is a suite total that exceeds the master meter. When the parts add up to more than the whole, water is crossing a boundary somewhere, either through an unmetered branch or cross-connected piping between units. Fixing the billing formula won&#39;t help. The hydraulic map has to be corrected.</p>\n<p><strong>Table: Submetering symptoms, likely causes and fixes</strong></p>\n<table>\n<thead>\n<tr>\n<th>Symptom</th>\n<th>Likely cause</th>\n<th>Fix</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Suite totals exceed the master meter</td>\n<td>Unmetered branch or cross-connected piping</td>\n<td>Map each branch and re-verify the hydraulic boundary</td>\n</tr>\n<tr>\n<td>Common-area read is missing</td>\n<td>Failed communication or depleted module battery</td>\n<td>Check signal coverage, replace the module, and flag the estimated read</td>\n</tr>\n<tr>\n<td>Zero reads in an occupied suite</td>\n<td>Reversed installation, stopped register or air in line</td>\n<td>Verify orientation, check the register, and run a field flow test</td>\n</tr>\n<tr>\n<td>Overnight flow when suites are vacant</td>\n<td>Leak, running toilet, irrigation or recirculation</td>\n<td>Check the alarm schedule, isolate the branch, and dispatch a technician</td>\n</tr>\n<tr>\n<td>Tenant disputes a bill</td>\n<td>Estimated read or wrong unit assignment</td>\n<td>Confirm the unit mapping, show read history, and apply the dispute process</td>\n</tr>\n</tbody></table>\n<p><a id=\"build-the-checklist-before-the-first-invoice\"></a></p>\n<h3>Build the checklist before the first invoice</h3>\n<p>Five practices catch most problems early. Map every branch and record what it feeds. Meter common areas separately so shared loads never land on a tenant. Test low-flow performance at commissioning rather than assuming the datasheet applies. Reconcile suite and common-area reads against the master on a fixed schedule, using the tolerance you set when the system was designed. And define an exception process for missing or implausible reads, so an estimate never becomes permanent by default.</p>\n<p>Incomplete coverage is a normal operating condition, not an edge case. British Columbia research covering <strong>94 local jurisdictions found that only 55% of household water connections were metered</strong>, while 54 jurisdictions reported metering multifamily units, according to the <a href=\"https://ddd.uab.cat/pub/artpub/2026/336089/Measuring_up_Assessing_the_Progress_in_Water_Demand.pdf\">study of water demand progress</a>. Older condominiums and mixed-use buildings are most exposed, because a technically accurate meter still can&#39;t support fair allocation if the boundary is drawn in the wrong place.</p>\n<blockquote>\n<p>A tenant dispute is usually a record problem wearing a plumbing costume. Start by confirming the unit mapping and the read history, then work outward to the pipework.</p>\n</blockquote>\n<p>Keep a one-page exception log with a named owner against every open item: the missing common-area read, the suite reading zero, the disputed invoice. An issue with a name and a date gets closed. An issue in a shared inbox doesn&#39;t.</p>\n<p><a id=\"using-smart-meters-to-catch-leaks-early\"></a></p>\n<h2>Using Smart Meters to Catch Leaks Early</h2>\n<p><img src=\"https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/87ed38fe-a175-4773-966e-9ff424ad9864/water-flow-meters-leak-repair.jpg\" alt=\"A technician repairs a water pipe while a nearby smartphone displays a leak alert notification.\"></p>\n<p>A meter doesn&#39;t stop a leak. It reports one, and the value of that report depends entirely on how fast someone verifies and isolates the problem. That&#39;s the part most purchasing decisions skip.</p>\n<p>The method that works at building scale is borrowed from utility leakage practice. Ontario research used accurate in-line flow measurement alongside pressure data to collect minimum night flow in temporarily configured district-metered areas, treating that overnight baseline as a practical indicator of background leakage, as described in the <a href=\"https://iwaponline.com/ws/article/23/5/1843/94504/Mobile-DMA-testing-for-leakage-assessment\">mobile DMA leakage assessment study</a>. The same logic applies to a condo: meter the incoming supply, the common areas and representative suites separately, then compare aggregate overnight flow with what occupancy alone would explain.</p>\n<p>Think of the overnight baseline as the building&#39;s resting heartbeat. Almost nobody is showering at 3 a.m., so any sustained flow at that hour is either a legitimate constant load, like recirculation, or water escaping somewhere it shouldn&#39;t. The measurement system only works if those legitimate loads are metered or documented, which is why the plumbing boundary matters as much as the sensor.</p>\n<p>A persistent baseline when suites are vacant is evidence for investigation, not automatic proof of a leak. Alarms have to account for occupancy, temperature, irrigation, recirculation loops and commercial-use schedules, or they&#39;ll cry wolf until people stop reading them.</p>\n<p>Scale is part of the argument. Small utilities and large municipalities alike have adopted automated meter reading precisely because continuous data turns leaks that once ran for months into events measured in hours, and rural pilot programs have extended that capability to communities that could never justify manual reading rounds. The economics follow the same shape everywhere: the smaller the building&#39;s unmetered overnight flow, the faster the savings cover the metering cost.</p>\n<p><a id=\"where-to-watch-and-what-to-watch-for\"></a></p>\n<h3>Where to watch, and what to watch for</h3>\n<p>Meter data narrows the search, but point sensors close the loop by confirming water where it shouldn&#39;t be. Place them around the spots that fail most often:</p>\n<ul>\n<li><strong>Near water heaters</strong>, where a slow tank or fitting leak runs continuously.</li>\n<li><strong>Under sinks</strong>, especially in suites that are vacant for weeks at a time.</li>\n<li><strong>In laundry rooms</strong>, where supply hoses fail under pressure.</li>\n<li><strong>In mechanical rooms</strong>, where pumps, recirculation lines and valves concentrate the plumbing.</li>\n</ul>\n<p>Axis Meter Solutions follows this combined logic in its own installations, where water meters flag units with unusually high consumption while dedicated sensors monitor those same high-risk locations around the clock and send an immediate notification when water is detected. Neither layer covers everything alone: a submeter can&#39;t see a fitting weeping inside a wall between reads, and a point sensor can&#39;t catch a running toilet three floors away. Together they cover both failure modes.</p>\n<p>Fixtures themselves are getting smarter. The <a href=\"https://yasutrading.com/blog/smart-plumbing-2025-leak-detecting-pipes-and-connected-faucets\">Yasu Trading smart plumbing guide</a> covers leak-detecting pipes and connected faucets that can shut off supply at the source, which complements meter data rather than replacing it.</p>\n<iframe width=\"100%\" style=\"aspect-ratio: 16 / 9;\" src=\"https://www.youtube.com/embed/FsQixqOD9Ac\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" allowfullscreen></iframe>\n\n<p><a id=\"set-the-rule-on-duration-not-spikes\"></a></p>\n<h3>Set the rule on duration, not spikes</h3>\n<p>A single instantaneous spike is noise, usually a toilet refilling or a tap opened for a second. An alarm built on a spike will fire constantly. Build the rule on sustained flow instead: a flow above a set rate that persists for a set number of minutes during hours when the building should be quiet.</p>\n<p>Then answer the operational question. How fast can someone verify and isolate a leak? Multiply the leak flow rate by the hours that pass before isolation, then by your water and sewer cost per litre. A pinhole leak at a litre per minute costs almost nothing in water over a weekend, but the same leak inside a finished wall means damaged drywall, flooring and mould remediation. If a building can&#39;t respond within a few hours, the flood damage, not the water charge, becomes the primary cost, and the payback math shifts toward faster alerting rather than cheaper hardware.</p>\n<p>The <a href=\"https://www.axismeter.com/blog/water-leak-detection-system\">water leak detection system overview</a> from Axis Meter Solutions sets out how alerting, escalation and shutoff procedures fit together into a workflow rather than a device list.</p>\n<p>A response sequence worth writing down and posting:</p>\n<ol>\n<li>Confirm the alert against the suite reads and the master meter.</li>\n<li>Isolate the affected branch at the nearest shutoff.</li>\n<li>Notify the tenant with the reading and the time.</li>\n<li>Dispatch a technician to verify and repair.</li>\n</ol>\n<p>Speed at step two is what the whole system is really buying. Every minute saved there is a minute the leak isn&#39;t compounding.</p>\n<p><a id=\"confirm-your-submetering-design-before-you-buy\"></a></p>\n<h2>Confirm Your Submetering Design Before You Buy</h2>\n<p>A manager orders a meter for every suite after one afternoon on site. Months later, two of those meters sit on a riser that also feeds the laundry, so each bill mixes a tenant&#39;s taps with a shared load. The meter counted litres. The plumbing boundary was never drawn, so the reading cannot be trusted for billing or for spotting a leak.</p>\n<p>Three checks decide whether the project should start. Comparing brands can wait.</p>\n<p>Retrofit feasibility comes first. Unit piping has to be separable. Pipe access and installation space have to exist. Shutoffs need coordinating. Expected flow has to be known, including the low end when only a toilet or a slow drip is moving. Communications must reach every meter location, and local plumbing and billing rules have to allow suite charges. Water submeters can often be installed in an existing apartment building, but only when those conditions line up. A meter on a pipe that still serves two suites will keep producing a number that belongs to neither occupant.</p>\n<p>Documentation comes second, and it should be written rather than remembered. The first step in an Axis Meter Solutions water submetering project is a site survey that records pipe sizes, branches, shared loads, unit count, access, existing meters, communications conditions, and the intended use of the data. Axis Meter works with the client&#39;s engineering teams, property managers, and electricians on the configuration that follows: meters selected for the expected flow range and water conditions, then the reading, network, leak-detection, and billing components. If a suite total later disagrees with the master meter, that boundary map and flow range are what the numbers get checked against.</p>\n<p>Local rules come third. Axis&#39;s water submetering information is operational rather than legal advice, and local requirements should be confirmed before meters are purchased, installed, or used for occupant billing. In the United States, availability is reviewed by state, municipality, property type, equipment, and service scope.</p>\n<p>Read the boundary map before the price. Request a site survey from <a href=\"https://axismeter.com\">Axis Meter Solutions</a> before any meters are ordered.</p>",
+  "tags": [
+    "water flow meters",
+    "flow meter types",
+    "water submetering",
+    "smart water meters",
+    "leak detection"
+  ],
+  "title": "Water Flow Meters Explained: Types, Uses and Submetering",
+  "updatedAt": "2026-12-08T09:10:41.380Z"
+}

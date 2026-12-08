@@ -1,0 +1,3639 @@
+{
+  "_createdAt": "2026-12-08T09:12:26Z",
+  "_id": "outrank-4a83003c-4377-467c-99db-ee12ae8d2cfb",
+  "_rev": "qvwzXrQaJQdimJggt810lc",
+  "_type": "blogPost",
+  "_updatedAt": "2026-12-08T09:12:26Z",
+  "author": "Axis Meter Solutions",
+  "body": [
+    {
+      "_key": "b16a15657b5c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2d1f532811f9",
+          "_type": "span",
+          "marks": [],
+          "text": "A tenant forwards a gas bill with a simple question: “How did you calculate this?” Your property manager can see a total in the billing portal, but not the meter reading, the missing-data adjustment or the common-area share behind it. A wireless meter won't resolve that dispute unless you can trace the charge back to a recorded measurement."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "58eadb3c3dfd",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "754bb186749e",
+          "_type": "span",
+          "marks": [],
+          "text": "For owners comparing smart meters, gas measurement needs a different conversation from electricity metering. The useful upgrade isn't just remote reading. It's a documented path from gas flowing through a pipe to the amount on a tenant's invoice, with clear rules about accuracy, allocation and who can access the records."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5f15c386b4c3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "21bf4bb77cf2",
+          "_type": "span",
+          "marks": [],
+          "text": "Table of Contents"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "f0f11a83437d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "08096adc23d6",
+          "_type": "span",
+          "marks": [
+            "f4f55e084218"
+          ],
+          "text": "How a Smart Gas Meter Works Step by Step"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "f4f55e084218",
+          "_type": "link",
+          "href": "#how-a-smart-gas-meter-works-step-by-step"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "8d0e1cc3ead6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1a488e71c76e",
+          "_type": "span",
+          "marks": [
+            "372663f2fed7"
+          ],
+          "text": "Trace a charge backwards"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "372663f2fed7",
+          "_type": "link",
+          "href": "#trace-a-charge-backwards"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "481ad9a8dbd5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5509985f266d",
+          "_type": "span",
+          "marks": [
+            "6c65eedfc656"
+          ],
+          "text": "Smart Gas Meters Versus Traditional Meters"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "6c65eedfc656",
+          "_type": "link",
+          "href": "#smart-gas-meters-versus-traditional-meters"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "eaf5ca15d6b3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aad586261d3c",
+          "_type": "span",
+          "marks": [
+            "2d30b587f1b4"
+          ],
+          "text": "What changes in the building"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "2d30b587f1b4",
+          "_type": "link",
+          "href": "#what-changes-in-the-building"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "ac652fdb2fbb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e87b2723d4ee",
+          "_type": "span",
+          "marks": [
+            "847e32d86692"
+          ],
+          "text": "Usage Data a Smart Gas Meter Delivers"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "847e32d86692",
+          "_type": "link",
+          "href": "#usage-data-a-smart-gas-meter-delivers"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "e3ffd65d00f0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7c6360f66ae3",
+          "_type": "span",
+          "marks": [
+            "96aecb772231"
+          ],
+          "text": "Ask for records, not just screenshots"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "96aecb772231",
+          "_type": "link",
+          "href": "#ask-for-records-not-just-screenshots"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "f348c596dbbd",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8b6ee78be5bc",
+          "_type": "span",
+          "marks": [
+            "e2b7cde2e45a"
+          ],
+          "text": "Canadian Measurement Rules That Govern Accuracy"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "e2b7cde2e45a",
+          "_type": "link",
+          "href": "#canadian-measurement-rules-that-govern-accuracy"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "64426ce875d2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e21eaf35b706",
+          "_type": "span",
+          "marks": [
+            "f565a7edf370"
+          ],
+          "text": "Commission the entire measurement chain"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "f565a7edf370",
+          "_type": "link",
+          "href": "#commission-the-entire-measurement-chain"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "ef0bd248c75a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ac755a256a5c",
+          "_type": "span",
+          "marks": [
+            "22adeec9fbef"
+          ],
+          "text": "Keep volume separate from energy"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "22adeec9fbef",
+          "_type": "link",
+          "href": "#keep-volume-separate-from-energy"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "31bb2edf9e05",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3228e1f399b8",
+          "_type": "span",
+          "marks": [
+            "fa9039eb6cea"
+          ],
+          "text": "How Gas Submetering Allocates Costs to Each Unit"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "fa9039eb6cea",
+          "_type": "link",
+          "href": "#how-gas-submetering-allocates-costs-to-each-unit"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "6667470f9843",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b9497fbf8699",
+          "_type": "span",
+          "marks": [
+            "cd358c917d6a"
+          ],
+          "text": "A hypothetical monthly reconciliation"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "cd358c917d6a",
+          "_type": "link",
+          "href": "#a-hypothetical-monthly-reconciliation"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "af8ebc068d70",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3f8371505a72",
+          "_type": "span",
+          "marks": [
+            "d23b45f260ed"
+          ],
+          "text": "Establish permission before installation"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "d23b45f260ed",
+          "_type": "link",
+          "href": "#establish-permission-before-installation"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "f52dc1d84844",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e9ed081fc883",
+          "_type": "span",
+          "marks": [
+            "264a4b580957"
+          ],
+          "text": "Cost and Privacy Risks to Weigh Before Committing"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "264a4b580957",
+          "_type": "link",
+          "href": "#cost-and-privacy-risks-to-weigh-before-committing"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "2e4552e16519",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f2b5dfb07431",
+          "_type": "span",
+          "marks": [
+            "6bd1d3230e51"
+          ],
+          "text": "Follow the money through the agreement"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "6bd1d3230e51",
+          "_type": "link",
+          "href": "#follow-the-money-through-the-agreement"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "58e1ba445766",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "205e30b13dcb",
+          "_type": "span",
+          "marks": [
+            "824915271093"
+          ],
+          "text": "Control access and secondary use"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "824915271093",
+          "_type": "link",
+          "href": "#control-access-and-secondary-use"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "1c35ffd1a099",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b32b140a6c8f",
+          "_type": "span",
+          "marks": [
+            "201f3318d5fc"
+          ],
+          "text": "Decide Whether Gas Submetering Fits Your Building"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "201f3318d5fc",
+          "_type": "link",
+          "href": "#decide-whether-gas-submetering-fits-your-building"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "4d370896eaf7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2f15659391cf",
+          "_type": "span",
+          "marks": [
+            "33b5dbee922c"
+          ],
+          "text": "Prepare for the assessment"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "33b5dbee922c",
+          "_type": "link",
+          "href": "#prepare-for-the-assessment"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "3d4f5135c046",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "fbaec986a4d1",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c471ad280cd4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e83bc8a26fe6",
+          "_type": "span",
+          "marks": [],
+          "text": "How a Smart Gas Meter Works Step by Step"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "9344245a0e97",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c6d1f92466df",
+          "_type": "span",
+          "marks": [],
+          "text": "A traditional gas meter is like a paper logbook someone must visit and copy. A "
+        },
+        {
+          "_key": "6878abc99767",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "smart gas meter"
+        },
+        {
+          "_key": "d2efc986244b",
+          "_type": "span",
+          "marks": [],
+          "text": " adds a digital logbook and a delivery system: it records measurements electronically and sends them to another system for review."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9dfba531d4fc",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4d5ec78187b1",
+          "_type": "span",
+          "marks": [],
+          "text": "The meter, communications network and billing platform do different jobs. A successful wireless transmission proves that a message arrived, not that every value on the eventual invoice is correct."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "bbabac6f1501",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "be8424ff40cf",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Measure the gas passing through the pipe."
+        },
+        {
+          "_key": "c3c06025d3d5",
+          "_type": "span",
+          "marks": [],
+          "text": " The measuring element tracks gas volume, generally displayed in cubic metres. In a separately piped suite, that meter can identify consumption attributable to the suite. A wrongly mapped meter, however, can produce an accurate reading charged to the wrong tenant."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3f59b8294536",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "165e41f4a06e",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Record and store the reading."
+        },
+        {
+          "_key": "73c6233fea97",
+          "_type": "span",
+          "marks": [],
+          "text": " An electronic register maintains the cumulative index, while configured equipment records consumption intervals and their time stamps. This makes it possible to distinguish when gas was used from when someone retrieved the reading. Incorrect clock settings can move consumption across a billing boundary."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "4348251985a1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f738df4c0569",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Transmit the stored information."
+        },
+        {
+          "_key": "b1a2469985ed",
+          "_type": "span",
+          "marks": [],
+          "text": " A radio, cellular or other communications module sends readings according to the system's configuration. Storage and transmission aren't the same operation: a missed transmission doesn't necessarily mean the meter stopped measuring. The failure point may be coverage rather than lost consumption."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "58984fcc24fd",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "76e1ca4f61e0",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Receive and check the records."
+        },
+        {
+          "_key": "7b49921ab2d1",
+          "_type": "span",
+          "marks": [],
+          "text": " A collector or "
+        },
+        {
+          "_key": "7eac4cda4782",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "head-end system"
+        },
+        {
+          "_key": "b5293877c27f",
+          "_type": "span",
+          "marks": [],
+          "text": ", the central receiving platform, checks incoming records for missing intervals, duplicates and device flags. An unchecked import can leave an apparent gap that billing software later fills with an estimate. Staff need to distinguish unavailable data from genuine zero use."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f5667835c73b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d469d42fa72d",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Prepare the billable quantity."
+        },
+        {
+          "_key": "4cff39c70e81",
+          "_type": "span",
+          "marks": [],
+          "text": " Billing software applies the approved measurement configuration, rate and account mapping. Where a pulse interface carries consumption information, its scale must agree with the register. A register and pulse output that fall out of step can create a persistent billing error even with perfect reception."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8ceaaae64e90",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "35cd3434708e",
+          "_type": "span",
+          "marks": [],
+          "text": "The diagram summarises the measurement and reporting path."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f0feb9854643",
+      "_type": "externalImage",
+      "alt": "A diagram illustrating the five-step process of how a smart gas meter records and transmits usage data.",
+      "url": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/7b9ca418-4a5d-404d-bff8-782754925ee4/smart-meters-gas-process-diagram.jpg"
+    },
+    {
+      "_key": "61cefe55994b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "702414dd7b31",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9d711e7a3602",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ccc7167eeef2",
+          "_type": "span",
+          "marks": [],
+          "text": "Trace a charge backwards"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "33dc71180dc0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0444e58d60c8",
+          "_type": "span",
+          "marks": [],
+          "text": "Start with the invoice quantity, then retrieve the billing calculation, accepted readings, transmission history and meter register values. Check that the account's meter identifier matches the physical installation. That sequence locates whether the disagreement starts with measurement, delivery or calculation."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1a78a8c2804d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f4e3dcf872e1",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Practical rule:"
+        },
+        {
+          "_key": "f7c09d8a8e99",
+          "_type": "span",
+          "marks": [],
+          "text": " A dashboard total isn't an audit trail. Keep the records needed to reproduce it."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "329beeabcfdc",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "28461f490ab3",
+          "_type": "span",
+          "marks": [],
+          "text": "Fuel supply is a separate question. For a property supplied by propane rather than a natural-gas utility, Horizon Propane's resource to "
+        },
+        {
+          "_key": "558992db58dd",
+          "_type": "span",
+          "marks": [
+            "8b78bc31b2dc"
+          ],
+          "text": "find propane suppliers near Tampa"
+        },
+        {
+          "_key": "b9ac2fbc24c4",
+          "_type": "span",
+          "marks": [],
+          "text": " can help with supplier enquiries, but it doesn't replace checking the property's metering and billing arrangements."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "8b78bc31b2dc",
+          "_type": "link",
+          "href": "https://horizonpropane.com/propane/"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "b49936a05c75",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aa296f093bd2",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "17b5d78a2445",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1b2b783b6ad2",
+          "_type": "span",
+          "marks": [],
+          "text": "Smart Gas Meters Versus Traditional Meters"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "e7633c271415",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "cad433ffc8d4",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Smart gas meter versus traditional gas meter"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ab4989297f31",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5848da37e082",
+          "_type": "span",
+          "marks": [],
+          "text": "Feature"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a0307ba08afa",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1d2e2afbf140",
+          "_type": "span",
+          "marks": [],
+          "text": "Traditional gas meter"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9e34a4766840",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e52bc64d6ad2",
+          "_type": "span",
+          "marks": [],
+          "text": "Smart gas meter"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d84905c8af57",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d56acb2b21df",
+          "_type": "span",
+          "marks": [],
+          "text": "Reading method"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6d9a40a9f647",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d925f823610e",
+          "_type": "span",
+          "marks": [],
+          "text": "Visit by a reader or tenant self-read"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "16dbed09869c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b7e307680044",
+          "_type": "span",
+          "marks": [],
+          "text": "Automated remote reading"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "fb76e8b6a68f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4ac3f77a25ce",
+          "_type": "span",
+          "marks": [],
+          "text": "Reading frequency"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "23d1cd8a5aa3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0c9643dedc0e",
+          "_type": "span",
+          "marks": [],
+          "text": "Scheduled manual billing-cycle reads"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5a83f63fd7cd",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "785f4515c590",
+          "_type": "span",
+          "marks": [],
+          "text": "Configured intervals, such as hourly or daily"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3f43d4bfad29",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6aa4161bc7d9",
+          "_type": "span",
+          "marks": [],
+          "text": "Billing basis"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "826c087ff34f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f62b326047b3",
+          "_type": "span",
+          "marks": [],
+          "text": "Estimated bill when access is missed"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b1d51418cf79",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a6405fd1e317",
+          "_type": "span",
+          "marks": [],
+          "text": "Recorded actual consumption when valid reads are available"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6f299ef47ba5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5c82be532ac7",
+          "_type": "span",
+          "marks": [],
+          "text": "Outage and fault detection"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2dab5d27b18e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6a8901c3643d",
+          "_type": "span",
+          "marks": [],
+          "text": "Often found during a visit or investigation"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "97d067a5194e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "176dc96c7abb",
+          "_type": "span",
+          "marks": [],
+          "text": "Power-failure logs and alerts, where equipped"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c70a26649e5c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "999218d9d91c",
+          "_type": "span",
+          "marks": [],
+          "text": "Tamper evidence"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d6ae4a8d3771",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d6c73e7516b5",
+          "_type": "span",
+          "marks": [],
+          "text": "Visual check during a visit"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e9d50709b2d9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "149700d2723d",
+          "_type": "span",
+          "marks": [],
+          "text": "Protected electronics and event records, where equipped"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1196fddd5de8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "65f3b90e142c",
+          "_type": "span",
+          "marks": [],
+          "text": "Infrastructure needed"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1e0229961aff",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7de782d46083",
+          "_type": "span",
+          "marks": [],
+          "text": "Existing meter and gas line"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ccac831e442c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a0b1620074bb",
+          "_type": "span",
+          "marks": [],
+          "text": "Suitable gas installation, communications network and head-end system"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d0051962bf1e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6ffc60fb6e6d",
+          "_type": "span",
+          "marks": [],
+          "text": "The main advantage is "
+        },
+        {
+          "_key": "418e49781292",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "less reliance on access for routine readings"
+        },
+        {
+          "_key": "b9f9068f4cc7",
+          "_type": "span",
+          "marks": [],
+          "text": ". It isn't a guarantee that every bill will use actual data. A communications fault, account setup error or failed validation can still trigger an estimated quantity."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "67d11efae202",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f6cdc91f3f13",
+          "_type": "span",
+          "marks": [],
+          "text": "Say a tenant's meter sits behind a locked service-room door. The reader can't enter, so the billing system estimates consumption during a cold period. When access resumes, the actual index produces a catch-up charge. The tenant may interpret that charge as new consumption rather than a correction to earlier estimates."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1d9e1442dd79",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1033f8167160",
+          "_type": "span",
+          "marks": [],
+          "text": "Automated readings can reduce that access problem. They don't eliminate the need for physical access for inspection, maintenance or replacement."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "fa646cf26326",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "75a6d7857b6b",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b3e553dd6ace",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d4f54f0e70f4",
+          "_type": "span",
+          "marks": [],
+          "text": "What changes in the building"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "1b437235273c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "339cb50c338d",
+          "_type": "span",
+          "marks": [],
+          "text": "The smart upgrade primarily changes the "
+        },
+        {
+          "_key": "5706c224e80e",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "reading and reporting layer"
+        },
+        {
+          "_key": "2ae51f22dc69",
+          "_type": "span",
+          "marks": [],
+          "text": ". Installers must still assess pipework, meter suitability, isolation arrangements and safe access. A compatible endpoint may work with existing infrastructure, while another installation may need more extensive changes."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3d6267e2c733",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "65675b1eeba3",
+          "_type": "span",
+          "marks": [],
+          "text": "Canadian deployment also isn't uniform. "
+        },
+        {
+          "_key": "33d688dae172",
+          "_type": "span",
+          "marks": [
+            "7f4a10ed381b"
+          ],
+          "text": "Technical Safety BC's FortisBC update"
+        },
+        {
+          "_key": "e1027046213d",
+          "_type": "span",
+          "marks": [],
+          "text": " says installations began in "
+        },
+        {
+          "_key": "3e5404846ce1",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "2023"
+        },
+        {
+          "_key": "58bcf7c985b0",
+          "_type": "span",
+          "marks": [],
+          "text": ", with nearly all residential and commercial meters anticipated to be replaced by "
+        },
+        {
+          "_key": "a75aa3340882",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "2028"
+        },
+        {
+          "_key": "863594e54c8a",
+          "_type": "span",
+          "marks": [],
+          "text": ". Those are utility programme milestones, not a promise that a particular building already has compatible equipment."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "7f4a10ed381b",
+          "_type": "link",
+          "href": "https://www.technicalsafetybc.ca/learn-about/technical-safety-bc/latest-news/fortisbc-upgrading-to-advanced-gas-meters"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "4d71f285fd84",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0355689116c6",
+          "_type": "span",
+          "marks": [],
+          "text": "Concrete service rooms, metal enclosures and basement locations warrant an on-site signal test. Test the proposed installation position, not merely reception outside the building."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ab9294d8b2d9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "733fecd5575a",
+          "_type": "span",
+          "marks": [],
+          "text": "Before committing, answer these questions:"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "504496f453a3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "78341d9ef2fc",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Access burden:"
+        },
+        {
+          "_key": "472ed5974750",
+          "_type": "span",
+          "marks": [],
+          "text": " Are missed reads and access appointments creating avoidable administrative work?"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e1c136059fd6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7c9a44d41758",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Billing benefit:"
+        },
+        {
+          "_key": "6a1c5f97e042",
+          "_type": "span",
+          "marks": [],
+          "text": " Will staff receive usable source readings, rather than only a portal total?"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "79bd1abe7795",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "50458be814c4",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Installation practicality:"
+        },
+        {
+          "_key": "b70fb230bfd5",
+          "_type": "span",
+          "marks": [],
+          "text": " Can the proposed equipment communicate reliably from its actual location?"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0a73cac9730b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e0657e188008",
+          "_type": "span",
+          "marks": [],
+          "text": "A building with dependable manual reads may have a different business case from one where staff repeatedly arrange entry and explain reconciliation charges."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "dd27f3cc1e0f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ae97f635f6c0",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "206ef9a16b85",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8cd2549d5d62",
+          "_type": "span",
+          "marks": [],
+          "text": "Usage Data a Smart Gas Meter Delivers"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "b5bfe2c11f7b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c9751bce69b0",
+          "_type": "span",
+          "marks": [],
+          "text": "A useful data export contains more than a consumption total. It includes the records needed to explain "
+        },
+        {
+          "_key": "a580f1d46741",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "what was measured, when it was measured and whether the system was operating normally"
+        },
+        {
+          "_key": "d1a5e45692ef",
+          "_type": "span",
+          "marks": [],
+          "text": "."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "850b524603c0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2177b5258d53",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Usage data a smart gas meter provides"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2422eca8cbca",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1ce6e431b0ab",
+          "_type": "span",
+          "marks": [],
+          "text": "Data point"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d9d5960e803b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "09494fab551d",
+          "_type": "span",
+          "marks": [],
+          "text": "Example"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a170bd9ac4c0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9b6b775f57ed",
+          "_type": "span",
+          "marks": [],
+          "text": "Used for"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "52acb73e223a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "16ac8eeed2d4",
+          "_type": "span",
+          "marks": [],
+          "text": "Interval consumption"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f87d867b9faa",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d7cf93380b40",
+          "_type": "span",
+          "marks": [],
+          "text": "Cubic metres used in each configured hour or day"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "478bbbc3ff41",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b6b17f21f672",
+          "_type": "span",
+          "marks": [],
+          "text": "Flagging possible leaks, peak demand and unusual overnight use"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c97202282a29",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1e9029fc47b8",
+          "_type": "span",
+          "marks": [],
+          "text": "Cumulative index"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "42033d12137e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b90fdecde2fd",
+          "_type": "span",
+          "marks": [],
+          "text": "Total volume on the register at a given time"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b1c5e0d06641",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d235dd8499f5",
+          "_type": "span",
+          "marks": [],
+          "text": "Calculating billing-period totals"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "23489452ba5e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f7170074eda6",
+          "_type": "span",
+          "marks": [],
+          "text": "Time stamp"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0380a8fc02ee",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9303a47a5bf2",
+          "_type": "span",
+          "marks": [],
+          "text": "Read time attached to each interval"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "da22341dd8bd",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "dfc517b7cbd7",
+          "_type": "span",
+          "marks": [],
+          "text": "Matching usage to the correct billing period and resolving disputes"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c2df602664a3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "17da53eae7ea",
+          "_type": "span",
+          "marks": [],
+          "text": "Power-failure log"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "004d2ed87538",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a189a8ebcd19",
+          "_type": "span",
+          "marks": [],
+          "text": "Recorded outage start and end events, where supported"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "49c29cfa3c19",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "efce8aec7a71",
+          "_type": "span",
+          "marks": [],
+          "text": "Investigating missing records alongside communication logs"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "de820f23917b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3469c882bc53",
+          "_type": "span",
+          "marks": [],
+          "text": "Configuration record"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "591be3f5e428",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "cb174959c998",
+          "_type": "span",
+          "marks": [],
+          "text": "Correction inputs and firmware version"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "89427c15f3ce",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5a236108d2af",
+          "_type": "span",
+          "marks": [],
+          "text": "Audit trail for allocation and billing reviews"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "77e55548cef3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c7de3a00d3ae",
+          "_type": "span",
+          "marks": [],
+          "text": "An overnight increase can justify checking a heater's controls or operating schedule. It doesn't prove a gas leak. Suspected gas leaks require the utility's emergency procedure, not a wait for another dashboard update."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b4ec839fe6d9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "87df1227df8c",
+          "_type": "span",
+          "marks": [],
+          "text": "The cumulative index provides a different check: subtract the opening register value from the closing value and compare that result with the billed consumption. Time stamps establish which readings belong to the billing period. Configuration records explain which settings applied when those measurements were taken."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "58c996d1477a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1fbfffa008c7",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "85be4cf3c94c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1c90aa9e066d",
+          "_type": "span",
+          "marks": [],
+          "text": "Ask for records, not just screenshots"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "bb05540f39e1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b9f0b48f1527",
+          "_type": "span",
+          "marks": [],
+          "text": "Use the table as an export checklist, with meter identifiers attached to every file. Obtain both power events and communication logs: a power-failure record alone can't establish why every transmission was missed. Our explanation of "
+        },
+        {
+          "_key": "92f22defa3dd",
+          "_type": "span",
+          "marks": [
+            "ecfbc2ce4361"
+          ],
+          "text": "advanced metering infrastructure"
+        },
+        {
+          "_key": "44a4237d5aa8",
+          "_type": "span",
+          "marks": [],
+          "text": " provides context for how these systems exchange records."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "ecfbc2ce4361",
+          "_type": "link",
+          "href": "https://www.axismeter.com/blog/advanced-metering-infrastructure"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "45051829f0d1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d9e9b930ae63",
+          "_type": "span",
+          "marks": [],
+          "text": "Granular information also needs careful handling. The "
+        },
+        {
+          "_key": "2be3d2876713",
+          "_type": "span",
+          "marks": [
+            "0311040bd5a1"
+          ],
+          "text": "California Energy Commission's Phase 3 energy-data material"
+        },
+        {
+          "_key": "3c61ef114087",
+          "_type": "span",
+          "marks": [],
+          "text": " describes adding smart-gas interval data alongside customer identifiers, service-account links, location and rate information, and raises concerns about address sharing and unwanted outreach. That's California-specific policy context, not a Canadian access rule."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "0311040bd5a1",
+          "_type": "link",
+          "href": "https://www.energy.ca.gov/sites/default/files/2026-10/20_RFP-26-501_Att_20_CCR_P4P_ada_0.docx"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "a83305ef99f4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8e501dba74ba",
+          "_type": "span",
+          "marks": [],
+          "text": "Consumption patterns can suggest occupancy, operating schedules or vacancy. Request interval data, index history, outage and communication logs, and configuration records for each meter, but limit access to people with a defined operational purpose."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b85e5025ec7d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "49f7253994cd",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d7f1c01d6bd3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2c2636b16afc",
+          "_type": "span",
+          "marks": [],
+          "text": "Canadian Measurement Rules That Govern Accuracy"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "bdfe8f2c7d0d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a23d650e0136",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Canadian measurement requirements for gas smart meters"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f46071d91b90",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4844bf7f4e1a",
+          "_type": "span",
+          "marks": [],
+          "text": "Requirement"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "bff4cca09ff0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c94d9b2bfca9",
+          "_type": "span",
+          "marks": [],
+          "text": "Reference value"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0090c4dbe6b6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7c45da0c1efa",
+          "_type": "span",
+          "marks": [],
+          "text": "What it means for a building"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d6e75d43e894",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "61f80f202acb",
+          "_type": "span",
+          "marks": [],
+          "text": "Pulse measurement error"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "10517a1256b2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "34a63b9ee700",
+          "_type": "span",
+          "marks": [],
+          "text": "Maximum permissible error of "
+        },
+        {
+          "_key": "a90800127636",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "±0.05%"
+        },
+        {
+          "_key": "31fc0fa8b3fa",
+          "_type": "span",
+          "marks": [],
+          "text": ", under "
+        },
+        {
+          "_key": "b0a9ed4d7668",
+          "_type": "span",
+          "marks": [
+            "2c17fbff627c"
+          ],
+          "text": "Measurement Canada's gas-meter approval specifications"
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "2c17fbff627c",
+          "_type": "link",
+          "href": "https://ised-isde.canada.ca/site/measurement-canada/en/s-g-03-specifications-approval-type-gas-metering-devices-introduction"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "64ebacc2bc84",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8ae3e92f1949",
+          "_type": "span",
+          "marks": [],
+          "text": "Reconcile register, pulses and billing quantity during commissioning"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "bfd18e2cb960",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "627aa3a3a774",
+          "_type": "span",
+          "marks": [],
+          "text": "Calorific-value devices"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6c51cdc110b0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "cbb9b4fdcb69",
+          "_type": "span",
+          "marks": [],
+          "text": "Maximum permissible error of "
+        },
+        {
+          "_key": "89dc64d384f4",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "±0.5% for applicable measurements"
+        },
+        {
+          "_key": "42e3537fdfbf",
+          "_type": "span",
+          "marks": [],
+          "text": ", under "
+        },
+        {
+          "_key": "02cf7e6699b6",
+          "_type": "span",
+          "marks": [
+            "ae90766deefd"
+          ],
+          "text": "Measurement Canada's ancillary-device specifications"
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "ae90766deefd",
+          "_type": "link",
+          "href": "https://www.ised-isde.canada.ca/site/measurement-canada/en/laws-and-requirements/s-g-03-specifications-approval-type-gas-meters-ancillary-devices-and-associated-measuring/part-21"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "c40e17024e24",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d9d18cdeb51e",
+          "_type": "span",
+          "marks": [],
+          "text": "Document the volume-to-energy conversion used for billing"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1ef19983b22e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "88a330c71f6b",
+          "_type": "span",
+          "marks": [],
+          "text": "Repeatability"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "df1e349b50ea",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "84dc6eea0bc6",
+          "_type": "span",
+          "marks": [],
+          "text": "No greater than one-fifth of the relevant maximum permissible error under those ancillary-device specifications"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "20a535f663eb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e8c5bc34482a",
+          "_type": "span",
+          "marks": [],
+          "text": "Include applicable repeatability testing in acceptance checks"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "75d3aa327845",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2ca0b1bef028",
+          "_type": "span",
+          "marks": [],
+          "text": "Sealing"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1838abf9cc3b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "28e0f1057154",
+          "_type": "span",
+          "marks": [],
+          "text": "Protected signal connections and primary or backup power sources"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d1f7d9d01d04",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e11ec0cee679",
+          "_type": "span",
+          "marks": [],
+          "text": "Specify suitable sealing and tamper-evident protection"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b6b92879e0ff",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2525f40730d0",
+          "_type": "span",
+          "marks": [],
+          "text": "Audit file"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b3271ac0a36e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4e636308cc19",
+          "_type": "span",
+          "marks": [],
+          "text": "Certificates, firmware and configuration records, seal status and test results"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "421a7c5d710a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "092f2069b60e",
+          "_type": "span",
+          "marks": [],
+          "text": "Keep a traceable file for each meter throughout the contract"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6da89f73258b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8d7c9c1ff414",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Billing accuracy is a legal measurement matter"
+        },
+        {
+          "_key": "ee5b04957359",
+          "_type": "span",
+          "marks": [],
+          "text": ", not a radio specification. Canada's approval framework addresses the measurement chain, including the meter, electronic register, applicable pulse interface, correction functions and associated software."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ca6aa0c4eefa",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8c5e1e9e4593",
+          "_type": "span",
+          "marks": [],
+          "text": "Start equipment selection with the approved type and intended service. A wireless feature doesn't establish that a device is suitable for the proposed billing application. The distinction between approval, certification and installation suitability matters when reviewing "
+        },
+        {
+          "_key": "c3bbfdaec487",
+          "_type": "span",
+          "marks": [
+            "b3798228f4c5"
+          ],
+          "text": "Measurement Canada-approved meters"
+        },
+        {
+          "_key": "5a15043082d4",
+          "_type": "span",
+          "marks": [],
+          "text": "."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "b3798228f4c5",
+          "_type": "link",
+          "href": "https://www.axismeter.com/blog/measurement-canada-approved-meters"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "a0e7bc816095",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5e74944e0ecd",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e60f92cfec5c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9b4e26f7967c",
+          "_type": "span",
+          "marks": [],
+          "text": "Commission the entire measurement chain"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "2733cdc990a0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "91eb19c3905c",
+          "_type": "span",
+          "marks": [],
+          "text": "During commissioning, the technician should compare the physical register, pulse count, transmitted interval records and calculated billing quantity at several controlled flow rates. Record the test conditions and results, rather than signing off solely because the endpoint appears online."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d443b8943918",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a4bc86c446f8",
+          "_type": "span",
+          "marks": [],
+          "text": "Pulse documentation should identify what each pulse represents, its resolution and its permitted operating frequency. An incorrectly entered pulse multiplier can scale every reading incorrectly. Staff may otherwise mistake the resulting consistent error for normal consumption."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8563e6b95053",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "454741b50aa7",
+          "_type": "span",
+          "marks": [],
+          "text": "Seals protect access points that could affect measurement integrity. Power-failure logging provides supporting evidence, but it doesn't replace the specified sealing arrangements."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f216f33cdc2b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2324e309ac19",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8f2f3ab9290a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "85d6e306311a",
+          "_type": "span",
+          "marks": [],
+          "text": "Keep volume separate from energy"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "0f716acfaadd",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "abd2211f2f3b",
+          "_type": "span",
+          "marks": [],
+          "text": "A cubic-metre reading measures "
+        },
+        {
+          "_key": "fc1dcf2de1eb",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "volume"
+        },
+        {
+          "_key": "5e2304ec85e2",
+          "_type": "span",
+          "marks": [],
+          "text": ". The quantity billed may instead reflect corrected volume or energy, using pressure, temperature, compressibility, base conditions and heating value as applicable."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ef0805b05304",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "80f828570a28",
+          "_type": "span",
+          "marks": [],
+          "text": "Define the output explicitly before configuring the billing platform. Preserve the conversion inputs and algorithm version for each billing period, and ensure required correction parameters are entered before measurement begins. Don't apply another conversion to data that has already been corrected."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9c0075c3dcd1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "284f4fc40010",
+          "_type": "span",
+          "marks": [],
+          "text": "A reliable wireless link can deliver an incorrectly configured quantity without showing any communications fault."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "0eb083c5e332",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c3b7243a4400",
+          "_type": "span",
+          "marks": [],
+          "text": "Maintain an audit file containing approval certificates, firmware and configuration history, seal status, installation records and test results. Include the link between the physical serial number and the billing account. When a tenant challenges a charge, that file lets staff test the calculation against the equipment and settings used."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f70a5d08dddc",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "80420a23cd94",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "96ebb7f16a6b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7da329eb973e",
+          "_type": "span",
+          "marks": [],
+          "text": "How Gas Submetering Allocates Costs to Each Unit"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "e2ea0db52f58",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "338362bdbb53",
+          "_type": "span",
+          "marks": [],
+          "text": "A building's main meter records gas entering the property. "
+        },
+        {
+          "_key": "b3730ed4db70",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Unit submeters"
+        },
+        {
+          "_key": "39972777ce10",
+          "_type": "span",
+          "marks": [],
+          "text": " measure gas passing through separately identified branches. The owner must then reconcile those measurements and apply a lawful allocation method."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0f43715573d9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f74d4b771c28",
+          "_type": "span",
+          "marks": [],
+          "text": "Individual meters need clear labels and an installation schedule that connects each meter to the correct suite or load."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "bba06350ec43",
+      "_type": "externalImage",
+      "alt": "A row of individual gas meters for apartments labeled Unit 101 through 106 next to a main meter.",
+      "url": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/e3264a24-b460-479e-bb29-81d4df23b2f7/smart-meters-gas-gas-meters.jpg"
+    },
+    {
+      "_key": "f5bfbb8c41b5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "efa28f3e1e32",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7ca3c0438e1d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "891419741d27",
+          "_type": "span",
+          "marks": [],
+          "text": "A hypothetical monthly reconciliation"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "98fdc07d6813",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "96eaf1295e8c",
+          "_type": "span",
+          "marks": [],
+          "text": "Suppose a "
+        },
+        {
+          "_key": "d8dedb10cc5c",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "40-unit building"
+        },
+        {
+          "_key": "12cf7437dfc3",
+          "_type": "span",
+          "marks": [],
+          "text": " records "
+        },
+        {
+          "_key": "19c819c8117b",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "12,000 cubic metres"
+        },
+        {
+          "_key": "41ddd689b1d7",
+          "_type": "span",
+          "marks": [],
+          "text": " at its main meter during a billing month, while the unit submeters total "
+        },
+        {
+          "_key": "36a0312602c8",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "10,200 cubic metres"
+        },
+        {
+          "_key": "2bd47dee53d2",
+          "_type": "span",
+          "marks": [],
+          "text": ". The calculated gap is "
+        },
+        {
+          "_key": "d4114f075590",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "1,800 cubic metres"
+        },
+        {
+          "_key": "a3b47564e4ee",
+          "_type": "span",
+          "marks": [],
+          "text": ". These are illustrative figures, not a benchmark for building performance."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "84cd076d32b6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4779450372e5",
+          "_type": "span",
+          "marks": [],
+          "text": "For this example, assume investigation establishes that the gap represents common-area heating, an amenity kitchen and distribution-related differences. In an actual building, don't label the entire remainder as losses without checking reading periods, measurement bases and unmetered equipment. A reconciliation gap isn't proof of leakage."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b23ae89e1e30",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "157a88d2da94",
+          "_type": "span",
+          "marks": [],
+          "text": "An equal allocation would assign "
+        },
+        {
+          "_key": "50da7f9c5ceb",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "45 cubic metres per unit"
+        },
+        {
+          "_key": "80b733c6b18e",
+          "_type": "span",
+          "marks": [],
+          "text": " from that hypothetical remainder. Another method might follow an authorised schedule in the condominium documents or tenancy arrangements. Neither method becomes permissible because software can calculate it."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9adc54366f3f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "55a74ae8f20a",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Worked gas allocation bill lines"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "48dc4dd373fc",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3bc1b18138cf",
+          "_type": "span",
+          "marks": [],
+          "text": "Line"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "98c4be44b8b3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "24fe42b3c940",
+          "_type": "span",
+          "marks": [],
+          "text": "Basis"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f2bd401f0076",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f3507c50660b",
+          "_type": "span",
+          "marks": [],
+          "text": "Main building meter total"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "dc5d9371a041",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "df3acaa8ef86",
+          "_type": "span",
+          "marks": [],
+          "text": "Utility meter for the whole building, using the hypothetical monthly total"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "41723fde3acd",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "612573890379",
+          "_type": "span",
+          "marks": [],
+          "text": "Sum of 40 unit submeters"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "344a7d62cedb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "642ed4e4d13e",
+          "_type": "span",
+          "marks": [],
+          "text": "Combined unit readings for the same period and measurement basis"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a86ddf37c070",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a8f5ac1436d5",
+          "_type": "span",
+          "marks": [],
+          "text": "Unassigned gap"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e13ff0afc4c7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "dc9410fcf8df",
+          "_type": "span",
+          "marks": [],
+          "text": "Investigated common-area heating, amenity kitchen and distribution-related differences"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "791fcc7e2fc7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5944a570f72e",
+          "_type": "span",
+          "marks": [],
+          "text": "Unit charge at approved rate"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6c992cd17e31",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5fcad55692fb",
+          "_type": "span",
+          "marks": [],
+          "text": "Unit submeter consumption multiplied by the applicable authorised rate"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5f0034021124",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "44a2add519ed",
+          "_type": "span",
+          "marks": [],
+          "text": "Agreed share of common amount"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f6ba4ca2fec2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a632772cbc23",
+          "_type": "span",
+          "marks": [],
+          "text": "Equal share or another expressly permitted allocation rule"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0d5724396035",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c628d04880ae",
+          "_type": "span",
+          "marks": [],
+          "text": "Taxes and fixed charges"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8f4a20d40a4e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "45e70ed01f86",
+          "_type": "span",
+          "marks": [],
+          "text": "Shown as separate lines"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "387f71fd44b5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8c1daddf06a0",
+          "_type": "span",
+          "marks": [],
+          "text": "For a particular tenant, show the opening and closing unit readings, the resulting consumption and the applicable rate. Present any authorised common share separately so the tenant doesn't mistake it for gas measured inside their suite. Keep taxes and fixed charges identifiable rather than embedding them in an unexplained blended rate."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8d3ab0f41784",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8b39081aded2",
+          "_type": "span",
+          "marks": [],
+          "text": "This video provides another way to approach the submetering concept."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3e5c81ba248a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1ac0abe2b708",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "cad5627a3211",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "827574f6714a",
+          "_type": "span",
+          "marks": [],
+          "text": "Establish permission before installation"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "3c8380ca88f1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7b5192763d37",
+          "_type": "span",
+          "marks": [],
+          "text": "The physical ability to meter a branch doesn't establish the right to recover its cost from a tenant. Confirm the jurisdictional requirements, utility tariff and governing tenancy or condominium documents before changing billing arrangements. An owner's preferred policy cannot override applicable restrictions."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5b899a757ae6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "11e6ef5c347a",
+          "_type": "span",
+          "marks": [],
+          "text": "Our guide to "
+        },
+        {
+          "_key": "d09b47ede3b7",
+          "_type": "span",
+          "marks": [
+            "0f3c76143024"
+          ],
+          "text": "how submetering works"
+        },
+        {
+          "_key": "9601c732adcf",
+          "_type": "span",
+          "marks": [],
+          "text": " explains the distinction between measuring individual use and administering the resulting charges. The practical test is whether staff can reproduce the unit bill and identify the authority for every allocated line."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "0f3c76143024",
+          "_type": "link",
+          "href": "https://www.axismeter.com/blog/how-does-submetering-work"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "6cb64c17ae83",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6dfb129e639b",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "65f797a7b475",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e693069385ff",
+          "_type": "span",
+          "marks": [],
+          "text": "Cost and Privacy Risks to Weigh Before Committing"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "7d2242442792",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1ce6b0681f05",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Does a smart gas meter reduce costs, or move some costs into a future replacement programme?"
+        },
+        {
+          "_key": "348ca82c3613",
+          "_type": "span",
+          "marks": [],
+          "text": " Automated readings can improve operations while the communications equipment still creates a substantial renewal obligation."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "73cdb91a0296",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "20e924f0f273",
+          "_type": "span",
+          "marks": [],
+          "text": "A "
+        },
+        {
+          "_key": "1027fead8a69",
+          "_type": "span",
+          "marks": [
+            "0228563b5fd1"
+          ],
+          "text": "California Public Utilities Commission filing"
+        },
+        {
+          "_key": "3a0ca69ae237",
+          "_type": "span",
+          "marks": [],
+          "text": " reports requests of approximately "
+        },
+        {
+          "_key": "beaedae18e44",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "$3.76 billion for SoCalGas AMI upgrades"
+        },
+        {
+          "_key": "9406e8d10a72",
+          "_type": "span",
+          "marks": [],
+          "text": " and "
+        },
+        {
+          "_key": "5599bb7dd077",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "$825 million for SDG&E's smart-meter upgrade"
+        },
+        {
+          "_key": "8ff9c2b8437f",
+          "_type": "span",
+          "marks": [],
+          "text": ". Those are California utility funding requests, not approved charges or price estimates for a Canadian building."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "0228563b5fd1",
+          "_type": "link",
+          "href": "https://docs.cpuc.ca.gov/PublishedDocs/Efile/G000/M611/K588/611588384.PDF"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "d0c05a229c1e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0302707b8db2",
+          "_type": "span",
+          "marks": [],
+          "text": "The distinction matters: fewer access visits and better consumption records are operational benefits. Equipment replacement, financing and potential rate recovery belong in a separate lifecycle calculation."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8d6229e6433e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a4c34d328c7d",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1af11051f4b0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4bc7f404a1c8",
+          "_type": "span",
+          "marks": [],
+          "text": "Follow the money through the agreement"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "adf570f6db11",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f7512e982dc4",
+          "_type": "span",
+          "marks": [],
+          "text": "Require a written commercial schedule that answers the following:"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a11ba10e69f8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b218ace67d11",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Bill impact:"
+        },
+        {
+          "_key": "9f781ed2cc0f",
+          "_type": "span",
+          "marks": [],
+          "text": " Identify charges payable by the owner and occupants, including any billing or service fees."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "44e2ab7dcc51",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f34be8b31362",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Replacement responsibility:"
+        },
+        {
+          "_key": "99e49a00313d",
+          "_type": "span",
+          "marks": [],
+          "text": " State who pays when endpoints, batteries, collectors or software require replacement."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b12c993d0a73",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1db57a723371",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Ownership and exit:"
+        },
+        {
+          "_key": "17631f280da2",
+          "_type": "span",
+          "marks": [],
+          "text": " Identify who owns the equipment and what happens when the agreement ends."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ab0d18a8aa1b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "939af4e36fb3",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Allocation authority:"
+        },
+        {
+          "_key": "47cce39ef3b2",
+          "_type": "span",
+          "marks": [],
+          "text": " Document whether the proposed unit-level charges are permitted."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "cc38682944d6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c9a589bf540b",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Record obligations:"
+        },
+        {
+          "_key": "899a6ad618a0",
+          "_type": "span",
+          "marks": [],
+          "text": " Specify export access, retention and transfer arrangements if service changes."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "15c4b78040d8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "99edaa8decd6",
+          "_type": "span",
+          "marks": [],
+          "text": "Don't treat a long agreement as a substitute for an equipment-renewal plan. Establish who funds replacement and how service continues during a transition."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6e47f7065489",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f93263ef16ca",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Budget check:"
+        },
+        {
+          "_key": "c21268f0b8d1",
+          "_type": "span",
+          "marks": [],
+          "text": " Compare the whole contractual obligation, not just the installation charge."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "c84490166366",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2c1759e6c599",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "16271f7e5a71",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1fe16d9a3c90",
+          "_type": "span",
+          "marks": [],
+          "text": "Control access and secondary use"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "4b3db87a8a65",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8f22035dcc50",
+          "_type": "span",
+          "marks": [],
+          "text": "Treat unit-level records as sensitive operational information. Give maintenance staff access to fault information needed for their work without automatically granting access to identifiable tenant histories."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a4a2688e1c4e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "72cf93ff1b3c",
+          "_type": "span",
+          "marks": [],
+          "text": "Set a retention period tied to billing, dispute handling and applicable obligations. Vendor terms should restrict secondary use, separate billing from optional analytics, and define breach reporting and response responsibilities. Where consent is needed, obtain it for the specific use rather than relying on a broad service notice."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "97de765b5a50",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2d857393a475",
+          "_type": "span",
+          "marks": [],
+          "text": "Tenants should receive a clear written explanation of what is recorded, who can see it and how to query a charge. If an upgrade changes their costs, explain the rate or fee change separately from consumption. The governing questions are straightforward: "
+        },
+        {
+          "_key": "bfc6c7ac45d8",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "who can access the records, how long are they kept, and can anyone use them beyond the agreed purpose?"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3c574820f5f5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "680e3e2f847b",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "483344fcf39f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "04ae0e13398b",
+          "_type": "span",
+          "marks": [],
+          "text": "Decide Whether Gas Submetering Fits Your Building"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "b6971f700da4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "57093c8f8721",
+          "_type": "span",
+          "marks": [],
+          "text": "Use the decision process to establish permission, installation feasibility and accountable billing before signing an agreement."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e9f99642a375",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "13bf587a2b5b",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Confirm the legal route."
+        },
+        {
+          "_key": "4369d22e5d9a",
+          "_type": "span",
+          "marks": [],
+          "text": " Check the utility tariff, local requirements and tenancy or condominium documents for the proposed allocation. Resolve restrictions before commissioning equipment or promising individual billing."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "87be5aedd041",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ead512779541",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Assess the actual distribution system."
+        },
+        {
+          "_key": "5b34874ff950",
+          "_type": "span",
+          "marks": [],
+          "text": " Our process starts with a site assessment of the building's gas distribution infrastructure, producing a metering plan matched to its configuration. Include a signal-coverage test at proposed endpoint locations and identify which shared loads need separate treatment."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8eb4afb42819",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "fd31f1e3af32",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Verify the equipment and acceptance records."
+        },
+        {
+          "_key": "bb671b3ce601",
+          "_type": "span",
+          "marks": [],
+          "text": " Our gas meters are Measurement Canada approved, certified and inspected, and comply with applicable regulatory requirements in Canada and the United States. Match the approval documentation to the selected equipment and retain the commissioning evidence for each installation."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "130b135da57b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "26e0a88e02b1",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Resolve contractual responsibilities."
+        },
+        {
+          "_key": "55352b8b3729",
+          "_type": "span",
+          "marks": [],
+          "text": " Record the expected billing impact, equipment ownership, replacement obligations and data-access terms. Assign responsibility for investigating missing readings and correcting invoices so a resident's enquiry doesn't bounce between organisations."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "10ab387402eb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1db9f981de73",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Plan approvals and resident communication."
+        },
+        {
+          "_key": "7a9c0673030a",
+          "_type": "span",
+          "marks": [],
+          "text": " We install gas meters on each unit's gas line and coordinate regulatory approvals and permits. Agree on access arrangements, notices and the point at which the new billing method can lawfully begin."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "68979549d1f1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "70e380941773",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d814a6baa4b4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f7acded16f71",
+          "_type": "span",
+          "marks": [],
+          "text": "Prepare for the assessment"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "f17d9fc4903b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e13bb0ab1c3d",
+          "_type": "span",
+          "marks": [],
+          "text": "Gather a full annual cycle of gas bills, the gas-line layout and the relevant tenancy or condominium documents. Include available equipment schedules and records identifying common-area appliances. These materials let the assessment team compare the proposed meter locations with the building's physical layout and authorised billing arrangements."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "35d3a1ca9eed",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d9a8fe034983",
+          "_type": "span",
+          "marks": [],
+          "text": "Axis Meter Solutions offers gas submetering with installation, automated data collection, tenant billing, maintenance and project-specific compliance coordination. Visit "
+        },
+        {
+          "_key": "ca010afbfe38",
+          "_type": "span",
+          "marks": [
+            "7bbc04674783"
+          ],
+          "text": "Axis Meter Solutions"
+        },
+        {
+          "_key": "12a7202ad5fe",
+          "_type": "span",
+          "marks": [],
+          "text": " to arrange a site assessment and discuss a metering plan that connects your building's gas infrastructure to traceable unit-level charges."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "7bbc04674783",
+          "_type": "link",
+          "href": "https://axismeter.com"
+        }
+      ],
+      "style": "normal"
+    }
+  ],
+  "category": "Gas",
+  "excerpt": "Smart meters gas explained: how gas smart meters record usage, what data they provide, and how submetering supports unit-level allocation where permitted.",
+  "featuredImageUrl": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/d5c013f3-38fc-4e03-8369-163ea3b1aec4/smart-meters-gas-meter-house.jpg",
+  "noIndex": false,
+  "outrankId": "4a83003c-4377-467c-99db-ee12ae8d2cfb",
+  "publishedAt": "2026-12-08T09:12:23.61528+00:00",
+  "slug": {
+    "_type": "slug",
+    "current": "smart-meters-gas"
+  },
+  "source": "outrank",
+  "sourceHtml": "<p>A tenant forwards a gas bill with a simple question: “How did you calculate this?” Your property manager can see a total in the billing portal, but not the meter reading, the missing-data adjustment or the common-area share behind it. A wireless meter won&#39;t resolve that dispute unless you can trace the charge back to a recorded measurement.</p>\n<p>For owners comparing smart meters, gas measurement needs a different conversation from electricity metering. The useful upgrade isn&#39;t just remote reading. It&#39;s a documented path from gas flowing through a pipe to the amount on a tenant&#39;s invoice, with clear rules about accuracy, allocation and who can access the records.</p>\n<h2>Table of Contents</h2>\n<ul>\n<li><a href=\"#how-a-smart-gas-meter-works-step-by-step\">How a Smart Gas Meter Works Step by Step</a><ul>\n<li><a href=\"#trace-a-charge-backwards\">Trace a charge backwards</a></li>\n</ul>\n</li>\n<li><a href=\"#smart-gas-meters-versus-traditional-meters\">Smart Gas Meters Versus Traditional Meters</a><ul>\n<li><a href=\"#what-changes-in-the-building\">What changes in the building</a></li>\n</ul>\n</li>\n<li><a href=\"#usage-data-a-smart-gas-meter-delivers\">Usage Data a Smart Gas Meter Delivers</a><ul>\n<li><a href=\"#ask-for-records-not-just-screenshots\">Ask for records, not just screenshots</a></li>\n</ul>\n</li>\n<li><a href=\"#canadian-measurement-rules-that-govern-accuracy\">Canadian Measurement Rules That Govern Accuracy</a><ul>\n<li><a href=\"#commission-the-entire-measurement-chain\">Commission the entire measurement chain</a></li>\n<li><a href=\"#keep-volume-separate-from-energy\">Keep volume separate from energy</a></li>\n</ul>\n</li>\n<li><a href=\"#how-gas-submetering-allocates-costs-to-each-unit\">How Gas Submetering Allocates Costs to Each Unit</a><ul>\n<li><a href=\"#a-hypothetical-monthly-reconciliation\">A hypothetical monthly reconciliation</a></li>\n<li><a href=\"#establish-permission-before-installation\">Establish permission before installation</a></li>\n</ul>\n</li>\n<li><a href=\"#cost-and-privacy-risks-to-weigh-before-committing\">Cost and Privacy Risks to Weigh Before Committing</a><ul>\n<li><a href=\"#follow-the-money-through-the-agreement\">Follow the money through the agreement</a></li>\n<li><a href=\"#control-access-and-secondary-use\">Control access and secondary use</a></li>\n</ul>\n</li>\n<li><a href=\"#decide-whether-gas-submetering-fits-your-building\">Decide Whether Gas Submetering Fits Your Building</a><ul>\n<li><a href=\"#prepare-for-the-assessment\">Prepare for the assessment</a></li>\n</ul>\n</li>\n</ul>\n<p><a id=\"how-a-smart-gas-meter-works-step-by-step\"></a></p>\n<h2>How a Smart Gas Meter Works Step by Step</h2>\n<p>A traditional gas meter is like a paper logbook someone must visit and copy. A <strong>smart gas meter</strong> adds a digital logbook and a delivery system: it records measurements electronically and sends them to another system for review.</p>\n<p>The meter, communications network and billing platform do different jobs. A successful wireless transmission proves that a message arrived, not that every value on the eventual invoice is correct.</p>\n<ol>\n<li><p><strong>Measure the gas passing through the pipe.</strong> The measuring element tracks gas volume, generally displayed in cubic metres. In a separately piped suite, that meter can identify consumption attributable to the suite. A wrongly mapped meter, however, can produce an accurate reading charged to the wrong tenant.</p>\n</li>\n<li><p><strong>Record and store the reading.</strong> An electronic register maintains the cumulative index, while configured equipment records consumption intervals and their time stamps. This makes it possible to distinguish when gas was used from when someone retrieved the reading. Incorrect clock settings can move consumption across a billing boundary.</p>\n</li>\n<li><p><strong>Transmit the stored information.</strong> A radio, cellular or other communications module sends readings according to the system&#39;s configuration. Storage and transmission aren&#39;t the same operation: a missed transmission doesn&#39;t necessarily mean the meter stopped measuring. The failure point may be coverage rather than lost consumption.</p>\n</li>\n<li><p><strong>Receive and check the records.</strong> A collector or <strong>head-end system</strong>, the central receiving platform, checks incoming records for missing intervals, duplicates and device flags. An unchecked import can leave an apparent gap that billing software later fills with an estimate. Staff need to distinguish unavailable data from genuine zero use.</p>\n</li>\n<li><p><strong>Prepare the billable quantity.</strong> Billing software applies the approved measurement configuration, rate and account mapping. Where a pulse interface carries consumption information, its scale must agree with the register. A register and pulse output that fall out of step can create a persistent billing error even with perfect reception.</p>\n</li>\n</ol>\n<p>The diagram summarises the measurement and reporting path.</p>\n<p><img src=\"https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/7b9ca418-4a5d-404d-bff8-782754925ee4/smart-meters-gas-process-diagram.jpg\" alt=\"A diagram illustrating the five-step process of how a smart gas meter records and transmits usage data.\"></p>\n<p><a id=\"trace-a-charge-backwards\"></a></p>\n<h3>Trace a charge backwards</h3>\n<p>Start with the invoice quantity, then retrieve the billing calculation, accepted readings, transmission history and meter register values. Check that the account&#39;s meter identifier matches the physical installation. That sequence locates whether the disagreement starts with measurement, delivery or calculation.</p>\n<blockquote>\n<p><strong>Practical rule:</strong> A dashboard total isn&#39;t an audit trail. Keep the records needed to reproduce it.</p>\n</blockquote>\n<p>Fuel supply is a separate question. For a property supplied by propane rather than a natural-gas utility, Horizon Propane&#39;s resource to <a href=\"https://horizonpropane.com/propane/\">find propane suppliers near Tampa</a> can help with supplier enquiries, but it doesn&#39;t replace checking the property&#39;s metering and billing arrangements.</p>\n<p><a id=\"smart-gas-meters-versus-traditional-meters\"></a></p>\n<h2>Smart Gas Meters Versus Traditional Meters</h2>\n<p><strong>Smart gas meter versus traditional gas meter</strong></p>\n<table>\n<thead>\n<tr>\n<th>Feature</th>\n<th>Traditional gas meter</th>\n<th>Smart gas meter</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Reading method</td>\n<td>Visit by a reader or tenant self-read</td>\n<td>Automated remote reading</td>\n</tr>\n<tr>\n<td>Reading frequency</td>\n<td>Scheduled manual billing-cycle reads</td>\n<td>Configured intervals, such as hourly or daily</td>\n</tr>\n<tr>\n<td>Billing basis</td>\n<td>Estimated bill when access is missed</td>\n<td>Recorded actual consumption when valid reads are available</td>\n</tr>\n<tr>\n<td>Outage and fault detection</td>\n<td>Often found during a visit or investigation</td>\n<td>Power-failure logs and alerts, where equipped</td>\n</tr>\n<tr>\n<td>Tamper evidence</td>\n<td>Visual check during a visit</td>\n<td>Protected electronics and event records, where equipped</td>\n</tr>\n<tr>\n<td>Infrastructure needed</td>\n<td>Existing meter and gas line</td>\n<td>Suitable gas installation, communications network and head-end system</td>\n</tr>\n</tbody></table>\n<p>The main advantage is <strong>less reliance on access for routine readings</strong>. It isn&#39;t a guarantee that every bill will use actual data. A communications fault, account setup error or failed validation can still trigger an estimated quantity.</p>\n<p>Say a tenant&#39;s meter sits behind a locked service-room door. The reader can&#39;t enter, so the billing system estimates consumption during a cold period. When access resumes, the actual index produces a catch-up charge. The tenant may interpret that charge as new consumption rather than a correction to earlier estimates.</p>\n<p>Automated readings can reduce that access problem. They don&#39;t eliminate the need for physical access for inspection, maintenance or replacement.</p>\n<p><a id=\"what-changes-in-the-building\"></a></p>\n<h3>What changes in the building</h3>\n<p>The smart upgrade primarily changes the <strong>reading and reporting layer</strong>. Installers must still assess pipework, meter suitability, isolation arrangements and safe access. A compatible endpoint may work with existing infrastructure, while another installation may need more extensive changes.</p>\n<p>Canadian deployment also isn&#39;t uniform. <a href=\"https://www.technicalsafetybc.ca/learn-about/technical-safety-bc/latest-news/fortisbc-upgrading-to-advanced-gas-meters\">Technical Safety BC&#39;s FortisBC update</a> says installations began in <strong>2023</strong>, with nearly all residential and commercial meters anticipated to be replaced by <strong>2028</strong>. Those are utility programme milestones, not a promise that a particular building already has compatible equipment.</p>\n<p>Concrete service rooms, metal enclosures and basement locations warrant an on-site signal test. Test the proposed installation position, not merely reception outside the building.</p>\n<p>Before committing, answer these questions:</p>\n<ul>\n<li><strong>Access burden:</strong> Are missed reads and access appointments creating avoidable administrative work?</li>\n<li><strong>Billing benefit:</strong> Will staff receive usable source readings, rather than only a portal total?</li>\n<li><strong>Installation practicality:</strong> Can the proposed equipment communicate reliably from its actual location?</li>\n</ul>\n<p>A building with dependable manual reads may have a different business case from one where staff repeatedly arrange entry and explain reconciliation charges.</p>\n<p><a id=\"usage-data-a-smart-gas-meter-delivers\"></a></p>\n<h2>Usage Data a Smart Gas Meter Delivers</h2>\n<p>A useful data export contains more than a consumption total. It includes the records needed to explain <strong>what was measured, when it was measured and whether the system was operating normally</strong>.</p>\n<p><strong>Usage data a smart gas meter provides</strong></p>\n<table>\n<thead>\n<tr>\n<th>Data point</th>\n<th>Example</th>\n<th>Used for</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Interval consumption</td>\n<td>Cubic metres used in each configured hour or day</td>\n<td>Flagging possible leaks, peak demand and unusual overnight use</td>\n</tr>\n<tr>\n<td>Cumulative index</td>\n<td>Total volume on the register at a given time</td>\n<td>Calculating billing-period totals</td>\n</tr>\n<tr>\n<td>Time stamp</td>\n<td>Read time attached to each interval</td>\n<td>Matching usage to the correct billing period and resolving disputes</td>\n</tr>\n<tr>\n<td>Power-failure log</td>\n<td>Recorded outage start and end events, where supported</td>\n<td>Investigating missing records alongside communication logs</td>\n</tr>\n<tr>\n<td>Configuration record</td>\n<td>Correction inputs and firmware version</td>\n<td>Audit trail for allocation and billing reviews</td>\n</tr>\n</tbody></table>\n<p>An overnight increase can justify checking a heater&#39;s controls or operating schedule. It doesn&#39;t prove a gas leak. Suspected gas leaks require the utility&#39;s emergency procedure, not a wait for another dashboard update.</p>\n<p>The cumulative index provides a different check: subtract the opening register value from the closing value and compare that result with the billed consumption. Time stamps establish which readings belong to the billing period. Configuration records explain which settings applied when those measurements were taken.</p>\n<p><a id=\"ask-for-records-not-just-screenshots\"></a></p>\n<h3>Ask for records, not just screenshots</h3>\n<p>Use the table as an export checklist, with meter identifiers attached to every file. Obtain both power events and communication logs: a power-failure record alone can&#39;t establish why every transmission was missed. Our explanation of <a href=\"https://www.axismeter.com/blog/advanced-metering-infrastructure\">advanced metering infrastructure</a> provides context for how these systems exchange records.</p>\n<p>Granular information also needs careful handling. The <a href=\"https://www.energy.ca.gov/sites/default/files/2026-10/20_RFP-26-501_Att_20_CCR_P4P_ada_0.docx\">California Energy Commission&#39;s Phase 3 energy-data material</a> describes adding smart-gas interval data alongside customer identifiers, service-account links, location and rate information, and raises concerns about address sharing and unwanted outreach. That&#39;s California-specific policy context, not a Canadian access rule.</p>\n<p>Consumption patterns can suggest occupancy, operating schedules or vacancy. Request interval data, index history, outage and communication logs, and configuration records for each meter, but limit access to people with a defined operational purpose.</p>\n<p><a id=\"canadian-measurement-rules-that-govern-accuracy\"></a></p>\n<h2>Canadian Measurement Rules That Govern Accuracy</h2>\n<p><strong>Canadian measurement requirements for gas smart meters</strong></p>\n<table>\n<thead>\n<tr>\n<th>Requirement</th>\n<th>Reference value</th>\n<th>What it means for a building</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Pulse measurement error</td>\n<td>Maximum permissible error of <strong>±0.05%</strong>, under <a href=\"https://ised-isde.canada.ca/site/measurement-canada/en/s-g-03-specifications-approval-type-gas-metering-devices-introduction\">Measurement Canada&#39;s gas-meter approval specifications</a></td>\n<td>Reconcile register, pulses and billing quantity during commissioning</td>\n</tr>\n<tr>\n<td>Calorific-value devices</td>\n<td>Maximum permissible error of <strong>±0.5% for applicable measurements</strong>, under <a href=\"https://www.ised-isde.canada.ca/site/measurement-canada/en/laws-and-requirements/s-g-03-specifications-approval-type-gas-meters-ancillary-devices-and-associated-measuring/part-21\">Measurement Canada&#39;s ancillary-device specifications</a></td>\n<td>Document the volume-to-energy conversion used for billing</td>\n</tr>\n<tr>\n<td>Repeatability</td>\n<td>No greater than one-fifth of the relevant maximum permissible error under those ancillary-device specifications</td>\n<td>Include applicable repeatability testing in acceptance checks</td>\n</tr>\n<tr>\n<td>Sealing</td>\n<td>Protected signal connections and primary or backup power sources</td>\n<td>Specify suitable sealing and tamper-evident protection</td>\n</tr>\n<tr>\n<td>Audit file</td>\n<td>Certificates, firmware and configuration records, seal status and test results</td>\n<td>Keep a traceable file for each meter throughout the contract</td>\n</tr>\n</tbody></table>\n<p><strong>Billing accuracy is a legal measurement matter</strong>, not a radio specification. Canada&#39;s approval framework addresses the measurement chain, including the meter, electronic register, applicable pulse interface, correction functions and associated software.</p>\n<p>Start equipment selection with the approved type and intended service. A wireless feature doesn&#39;t establish that a device is suitable for the proposed billing application. The distinction between approval, certification and installation suitability matters when reviewing <a href=\"https://www.axismeter.com/blog/measurement-canada-approved-meters\">Measurement Canada-approved meters</a>.</p>\n<p><a id=\"commission-the-entire-measurement-chain\"></a></p>\n<h3>Commission the entire measurement chain</h3>\n<p>During commissioning, the technician should compare the physical register, pulse count, transmitted interval records and calculated billing quantity at several controlled flow rates. Record the test conditions and results, rather than signing off solely because the endpoint appears online.</p>\n<p>Pulse documentation should identify what each pulse represents, its resolution and its permitted operating frequency. An incorrectly entered pulse multiplier can scale every reading incorrectly. Staff may otherwise mistake the resulting consistent error for normal consumption.</p>\n<p>Seals protect access points that could affect measurement integrity. Power-failure logging provides supporting evidence, but it doesn&#39;t replace the specified sealing arrangements.</p>\n<p><a id=\"keep-volume-separate-from-energy\"></a></p>\n<h3>Keep volume separate from energy</h3>\n<p>A cubic-metre reading measures <strong>volume</strong>. The quantity billed may instead reflect corrected volume or energy, using pressure, temperature, compressibility, base conditions and heating value as applicable.</p>\n<p>Define the output explicitly before configuring the billing platform. Preserve the conversion inputs and algorithm version for each billing period, and ensure required correction parameters are entered before measurement begins. Don&#39;t apply another conversion to data that has already been corrected.</p>\n<blockquote>\n<p>A reliable wireless link can deliver an incorrectly configured quantity without showing any communications fault.</p>\n</blockquote>\n<p>Maintain an audit file containing approval certificates, firmware and configuration history, seal status, installation records and test results. Include the link between the physical serial number and the billing account. When a tenant challenges a charge, that file lets staff test the calculation against the equipment and settings used.</p>\n<p><a id=\"how-gas-submetering-allocates-costs-to-each-unit\"></a></p>\n<h2>How Gas Submetering Allocates Costs to Each Unit</h2>\n<p>A building&#39;s main meter records gas entering the property. <strong>Unit submeters</strong> measure gas passing through separately identified branches. The owner must then reconcile those measurements and apply a lawful allocation method.</p>\n<p>Individual meters need clear labels and an installation schedule that connects each meter to the correct suite or load.</p>\n<p><img src=\"https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/e3264a24-b460-479e-bb29-81d4df23b2f7/smart-meters-gas-gas-meters.jpg\" alt=\"A row of individual gas meters for apartments labeled Unit 101 through 106 next to a main meter.\"></p>\n<p><a id=\"a-hypothetical-monthly-reconciliation\"></a></p>\n<h3>A hypothetical monthly reconciliation</h3>\n<p>Suppose a <strong>40-unit building</strong> records <strong>12,000 cubic metres</strong> at its main meter during a billing month, while the unit submeters total <strong>10,200 cubic metres</strong>. The calculated gap is <strong>1,800 cubic metres</strong>. These are illustrative figures, not a benchmark for building performance.</p>\n<p>For this example, assume investigation establishes that the gap represents common-area heating, an amenity kitchen and distribution-related differences. In an actual building, don&#39;t label the entire remainder as losses without checking reading periods, measurement bases and unmetered equipment. A reconciliation gap isn&#39;t proof of leakage.</p>\n<p>An equal allocation would assign <strong>45 cubic metres per unit</strong> from that hypothetical remainder. Another method might follow an authorised schedule in the condominium documents or tenancy arrangements. Neither method becomes permissible because software can calculate it.</p>\n<p><strong>Worked gas allocation bill lines</strong></p>\n<table>\n<thead>\n<tr>\n<th>Line</th>\n<th>Basis</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Main building meter total</td>\n<td>Utility meter for the whole building, using the hypothetical monthly total</td>\n</tr>\n<tr>\n<td>Sum of 40 unit submeters</td>\n<td>Combined unit readings for the same period and measurement basis</td>\n</tr>\n<tr>\n<td>Unassigned gap</td>\n<td>Investigated common-area heating, amenity kitchen and distribution-related differences</td>\n</tr>\n<tr>\n<td>Unit charge at approved rate</td>\n<td>Unit submeter consumption multiplied by the applicable authorised rate</td>\n</tr>\n<tr>\n<td>Agreed share of common amount</td>\n<td>Equal share or another expressly permitted allocation rule</td>\n</tr>\n<tr>\n<td>Taxes and fixed charges</td>\n<td>Shown as separate lines</td>\n</tr>\n</tbody></table>\n<p>For a particular tenant, show the opening and closing unit readings, the resulting consumption and the applicable rate. Present any authorised common share separately so the tenant doesn&#39;t mistake it for gas measured inside their suite. Keep taxes and fixed charges identifiable rather than embedding them in an unexplained blended rate.</p>\n<p>This video provides another way to approach the submetering concept.</p>\n<iframe width=\"100%\" style=\"aspect-ratio: 16 / 9;\" src=\"https://www.youtube.com/embed/eO4rZUKUgtQ\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" allowfullscreen></iframe>\n\n<p><a id=\"establish-permission-before-installation\"></a></p>\n<h3>Establish permission before installation</h3>\n<p>The physical ability to meter a branch doesn&#39;t establish the right to recover its cost from a tenant. Confirm the jurisdictional requirements, utility tariff and governing tenancy or condominium documents before changing billing arrangements. An owner&#39;s preferred policy cannot override applicable restrictions.</p>\n<p>Our guide to <a href=\"https://www.axismeter.com/blog/how-does-submetering-work\">how submetering works</a> explains the distinction between measuring individual use and administering the resulting charges. The practical test is whether staff can reproduce the unit bill and identify the authority for every allocated line.</p>\n<p><a id=\"cost-and-privacy-risks-to-weigh-before-committing\"></a></p>\n<h2>Cost and Privacy Risks to Weigh Before Committing</h2>\n<p><strong>Does a smart gas meter reduce costs, or move some costs into a future replacement programme?</strong> Automated readings can improve operations while the communications equipment still creates a substantial renewal obligation.</p>\n<p>A <a href=\"https://docs.cpuc.ca.gov/PublishedDocs/Efile/G000/M611/K588/611588384.PDF\">California Public Utilities Commission filing</a> reports requests of approximately <strong>$3.76 billion for SoCalGas AMI upgrades</strong> and <strong>$825 million for SDG&amp;E&#39;s smart-meter upgrade</strong>. Those are California utility funding requests, not approved charges or price estimates for a Canadian building.</p>\n<p>The distinction matters: fewer access visits and better consumption records are operational benefits. Equipment replacement, financing and potential rate recovery belong in a separate lifecycle calculation.</p>\n<p><a id=\"follow-the-money-through-the-agreement\"></a></p>\n<h3>Follow the money through the agreement</h3>\n<p>Require a written commercial schedule that answers the following:</p>\n<ul>\n<li><strong>Bill impact:</strong> Identify charges payable by the owner and occupants, including any billing or service fees.</li>\n<li><strong>Replacement responsibility:</strong> State who pays when endpoints, batteries, collectors or software require replacement.</li>\n<li><strong>Ownership and exit:</strong> Identify who owns the equipment and what happens when the agreement ends.</li>\n<li><strong>Allocation authority:</strong> Document whether the proposed unit-level charges are permitted.</li>\n<li><strong>Record obligations:</strong> Specify export access, retention and transfer arrangements if service changes.</li>\n</ul>\n<p>Don&#39;t treat a long agreement as a substitute for an equipment-renewal plan. Establish who funds replacement and how service continues during a transition.</p>\n<blockquote>\n<p><strong>Budget check:</strong> Compare the whole contractual obligation, not just the installation charge.</p>\n</blockquote>\n<p><a id=\"control-access-and-secondary-use\"></a></p>\n<h3>Control access and secondary use</h3>\n<p>Treat unit-level records as sensitive operational information. Give maintenance staff access to fault information needed for their work without automatically granting access to identifiable tenant histories.</p>\n<p>Set a retention period tied to billing, dispute handling and applicable obligations. Vendor terms should restrict secondary use, separate billing from optional analytics, and define breach reporting and response responsibilities. Where consent is needed, obtain it for the specific use rather than relying on a broad service notice.</p>\n<p>Tenants should receive a clear written explanation of what is recorded, who can see it and how to query a charge. If an upgrade changes their costs, explain the rate or fee change separately from consumption. The governing questions are straightforward: <strong>who can access the records, how long are they kept, and can anyone use them beyond the agreed purpose?</strong></p>\n<p><a id=\"decide-whether-gas-submetering-fits-your-building\"></a></p>\n<h2>Decide Whether Gas Submetering Fits Your Building</h2>\n<p>Use the decision process to establish permission, installation feasibility and accountable billing before signing an agreement.</p>\n<ol>\n<li><p><strong>Confirm the legal route.</strong> Check the utility tariff, local requirements and tenancy or condominium documents for the proposed allocation. Resolve restrictions before commissioning equipment or promising individual billing.</p>\n</li>\n<li><p><strong>Assess the actual distribution system.</strong> Our process starts with a site assessment of the building&#39;s gas distribution infrastructure, producing a metering plan matched to its configuration. Include a signal-coverage test at proposed endpoint locations and identify which shared loads need separate treatment.</p>\n</li>\n<li><p><strong>Verify the equipment and acceptance records.</strong> Our gas meters are Measurement Canada approved, certified and inspected, and comply with applicable regulatory requirements in Canada and the United States. Match the approval documentation to the selected equipment and retain the commissioning evidence for each installation.</p>\n</li>\n<li><p><strong>Resolve contractual responsibilities.</strong> Record the expected billing impact, equipment ownership, replacement obligations and data-access terms. Assign responsibility for investigating missing readings and correcting invoices so a resident&#39;s enquiry doesn&#39;t bounce between organisations.</p>\n</li>\n<li><p><strong>Plan approvals and resident communication.</strong> We install gas meters on each unit&#39;s gas line and coordinate regulatory approvals and permits. Agree on access arrangements, notices and the point at which the new billing method can lawfully begin.</p>\n</li>\n</ol>\n<p><a id=\"prepare-for-the-assessment\"></a></p>\n<h3>Prepare for the assessment</h3>\n<p>Gather a full annual cycle of gas bills, the gas-line layout and the relevant tenancy or condominium documents. Include available equipment schedules and records identifying common-area appliances. These materials let the assessment team compare the proposed meter locations with the building&#39;s physical layout and authorised billing arrangements.</p>\n<hr>\n<p>Axis Meter Solutions offers gas submetering with installation, automated data collection, tenant billing, maintenance and project-specific compliance coordination. Visit <a href=\"https://axismeter.com\">Axis Meter Solutions</a> to arrange a site assessment and discuss a metering plan that connects your building&#39;s gas infrastructure to traceable unit-level charges.</p>",
+  "tags": [
+    "smart meters gas",
+    "gas submetering",
+    "smart gas meter",
+    "gas AMI Canada",
+    "utility submetering"
+  ],
+  "title": "Smart Meters Gas Explained: How They Work and Track Usage",
+  "updatedAt": "2026-12-08T09:12:25.601Z"
+}

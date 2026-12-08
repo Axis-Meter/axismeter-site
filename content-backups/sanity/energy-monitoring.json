@@ -1,0 +1,3128 @@
+{
+  "_createdAt": "2026-12-08T09:11:53Z",
+  "_id": "outrank-7bf77692-f7f7-44ec-af80-5822376afe33",
+  "_rev": "qvwzXrQaJQdimJggt80sMi",
+  "_type": "blogPost",
+  "_updatedAt": "2026-12-08T09:11:53Z",
+  "author": "Axis Meter Solutions",
+  "body": [
+    {
+      "_key": "f1d0b6e51b25",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ab1691dfe999",
+          "_type": "span",
+          "marks": [],
+          "text": "You open the utility envelope for a 60-suite building and the water charge has climbed again. The summary page gives you a total, a due date and nothing else. It doesn't tell you whether a toilet has been running in one suite since the long weekend, whether the irrigation timer is stuck on, or whether the increase is just a dry summer."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "cd9b3c87f9b6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "dd2e54ab9c4a",
+          "_type": "span",
+          "marks": [],
+          "text": "That gap between a total and an explanation is exactly what energy monitoring closes. Not by adding another dashboard nobody opens, but by turning a bulk bill into something closer to an itemized receipt. Each suite, each shared load, each fuel, read at intervals, checked against the one above it, and tied to a person who acts when a number looks wrong."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "50315bf919dc",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "25f03f8d1aaf",
+          "_type": "span",
+          "marks": [],
+          "text": "Table of Contents"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "ebcc6b8bf520",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "04a5fb733d67",
+          "_type": "span",
+          "marks": [
+            "10fe111be38f"
+          ],
+          "text": "What Energy Monitoring Measures and Why It Matters"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "10fe111be38f",
+          "_type": "link",
+          "href": "#what-energy-monitoring-measures-and-why-it-matters"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "f2082d41b978",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b8b7ac8c08d4",
+          "_type": "span",
+          "marks": [
+            "ab9b4583aa89"
+          ],
+          "text": "Collection Hardware for Each Load"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "ab9b4583aa89",
+          "_type": "link",
+          "href": "#collection-hardware-for-each-load"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "70b7a60421d0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "92b79e541db3",
+          "_type": "span",
+          "marks": [
+            "27f768d1ab73"
+          ],
+          "text": "From Meter Read to Per-Suite Bill"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "27f768d1ab73",
+          "_type": "link",
+          "href": "#from-meter-read-to-per-suite-bill"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "e3d5e4d99518",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4c4798bb5ab9",
+          "_type": "span",
+          "marks": [
+            "59604e59eeb4"
+          ],
+          "text": "Six steps from meter read to invoice"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "59604e59eeb4",
+          "_type": "link",
+          "href": "#six-steps-from-meter-read-to-invoice"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "c036de97bafa",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4dba6406a013",
+          "_type": "span",
+          "marks": [
+            "3119d4f3f442"
+          ],
+          "text": "Why common areas come out first"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "3119d4f3f442",
+          "_type": "link",
+          "href": "#why-common-areas-come-out-first"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "cab06e9d13a3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "88cf8635e823",
+          "_type": "span",
+          "marks": [
+            "5fb0f00a4126"
+          ],
+          "text": "Where the pipeline breaks"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "5fb0f00a4126",
+          "_type": "link",
+          "href": "#where-the-pipeline-breaks"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "a036fa85549e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b27f2fb41b64",
+          "_type": "span",
+          "marks": [
+            "adb9fc27d7e6"
+          ],
+          "text": "Reading Consumption Data Without Being Misled"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "adb9fc27d7e6",
+          "_type": "link",
+          "href": "#reading-consumption-data-without-being-misled"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "057df07b7e01",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c234878a9577",
+          "_type": "span",
+          "marks": [
+            "6e06e768f219"
+          ],
+          "text": "Privacy Rules for Tenant and Building Data"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "6e06e768f219",
+          "_type": "link",
+          "href": "#privacy-rules-for-tenant-and-building-data"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "ee476ee9b897",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b6c926c9dc5c",
+          "_type": "span",
+          "marks": [
+            "6f8427cafd4b"
+          ],
+          "text": "Turning Alerts into Action Before Damage Spreads"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "6f8427cafd4b",
+          "_type": "link",
+          "href": "#turning-alerts-into-action-before-damage-spreads"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "a3024b50568c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d92041d06b5c",
+          "_type": "span",
+          "marks": [
+            "e7021ea3265b"
+          ],
+          "text": "Build the acknowledgement path"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "e7021ea3265b",
+          "_type": "link",
+          "href": "#build-the-acknowledgement-path"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "424bdf04bb89",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "065f5365ed87",
+          "_type": "span",
+          "marks": [
+            "97b137d67c04"
+          ],
+          "text": "Choosing a Monitoring Setup for Your Property"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "97b137d67c04",
+          "_type": "link",
+          "href": "#choosing-a-monitoring-setup-for-your-property"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "94b74dbec34e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4fa16595e2cf",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e898a8641452",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "fed95e07fe76",
+          "_type": "span",
+          "marks": [],
+          "text": "What Energy Monitoring Measures and Why It Matters"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "e1d7a9425237",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8d73503a0ce5",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Energy monitoring"
+        },
+        {
+          "_key": "2b313b6cb450",
+          "_type": "span",
+          "marks": [],
+          "text": " is the continuous measurement of how much electricity, gas, water and heat a building uses, recorded at intervals so you can see when consumption happens and which part of the property caused it. The word doing the work there is "
+        },
+        {
+          "_key": "82932587e3f0",
+          "_type": "span",
+          "marks": [
+            "em"
+          ],
+          "text": "intervals"
+        },
+        {
+          "_key": "0403966e0dc3",
+          "_type": "span",
+          "marks": [],
+          "text": ". A monthly total tells you what happened across 30 days; interval data tells you it happened at 3 a.m. every night, which points at a pump rather than a tenant."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "4b9fe8e9c27b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "19d329eb5eac",
+          "_type": "span",
+          "marks": [],
+          "text": "The receipt analogy holds up well. Your utility bill is the grocery total at the bottom of the till slip. Useful for paying, useless for understanding. Monitoring is the itemized receipt underneath: four litres of milk, two bags of flour, one item you didn't buy. Once you can see the lines, you can question them."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "454c596a2248",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "15c05ef23fcb",
+          "_type": "span",
+          "marks": [],
+          "text": "Natural Resources Canada's residential energy data shows why the lines matter so much in Canadian housing. In 2019, Canadian households consumed about "
+        },
+        {
+          "_key": "e3df440024f2",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "977.6 petajoules (PJ)"
+        },
+        {
+          "_key": "ed98e89e5a47",
+          "_type": "span",
+          "marks": [],
+          "text": " of energy, and space and water heating together accounted for "
+        },
+        {
+          "_key": "f6484dd63918",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "81%"
+        },
+        {
+          "_key": "0f0f58848adf",
+          "_type": "span",
+          "marks": [],
+          "text": " of it, according to the "
+        },
+        {
+          "_key": "1ab2cf9660c8",
+          "_type": "span",
+          "marks": [
+            "7302bd218e6f"
+          ],
+          "text": "Natural Resources Canada energy factbook"
+        },
+        {
+          "_key": "5f5d1a3534ba",
+          "_type": "span",
+          "marks": [],
+          "text": ". Natural gas supplied roughly "
+        },
+        {
+          "_key": "1582c72dfde3",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "538 PJ"
+        },
+        {
+          "_key": "ef869131f2b5",
+          "_type": "span",
+          "marks": [],
+          "text": ", or "
+        },
+        {
+          "_key": "b53ce8f34ac6",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "55%"
+        },
+        {
+          "_key": "0e11f6824c22",
+          "_type": "span",
+          "marks": [],
+          "text": " of residential use, while electricity accounted for about "
+        },
+        {
+          "_key": "520a1cc569b8",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "266 PJ"
+        },
+        {
+          "_key": "e56d0e17c9c0",
+          "_type": "span",
+          "marks": [],
+          "text": "."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "7302bd218e6f",
+          "_type": "link",
+          "href": "https://natural-resources.canada.ca/sites/nrcan/files/energy/energy_fact/2022-2023/PDF/Energy-factbook-2022-2023_EN.pdf"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "3f78ec0fb88a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "df17bd2bb2cc",
+          "_type": "span",
+          "marks": [],
+          "text": "Energy load"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "cba078147028",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "af65003a4997",
+          "_type": "span",
+          "marks": [],
+          "text": "Amount or share"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "86fe73bc4afb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3173d1d08856",
+          "_type": "span",
+          "marks": [],
+          "text": "What it means for monitoring"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5c6ebeb7f6d2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a6b382d44965",
+          "_type": "span",
+          "marks": [],
+          "text": "Space and water heating"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "348ad779a20a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ee720e3787e3",
+          "_type": "span",
+          "marks": [],
+          "text": "81% of residential energy"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "70a383fda8e4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ac99a8cdc267",
+          "_type": "span",
+          "marks": [],
+          "text": "Needs thermal and water visibility, not just electricity"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d4d64725419b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0bdd1585a47d",
+          "_type": "span",
+          "marks": [],
+          "text": "Natural gas"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c9f594f35c55",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f834f177f52b",
+          "_type": "span",
+          "marks": [],
+          "text": "About 538 PJ, 55% of use"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ec11f3c064dc",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "fa9a20cebde7",
+          "_type": "span",
+          "marks": [],
+          "text": "Track gas separately where permitted"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c99b7cf94d9c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "87ea66e224a4",
+          "_type": "span",
+          "marks": [],
+          "text": "Electricity"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b7213f4ae377",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8294a592afeb",
+          "_type": "span",
+          "marks": [],
+          "text": "About 266 PJ"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "615cab732dd2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "13e8f994dd48",
+          "_type": "span",
+          "marks": [],
+          "text": "Covers only part of total demand in gas-heated buildings"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3cdd8e9597fe",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d9f414d15d6c",
+          "_type": "span",
+          "marks": [],
+          "text": "Total household energy, Canada 2019"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "cd0e7c696abc",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ee24f814db6a",
+          "_type": "span",
+          "marks": [],
+          "text": "About 977.6 PJ"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9639ec8b03a0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "af2abd171a72",
+          "_type": "span",
+          "marks": [],
+          "text": "Baseline for comparing buildings"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ca3fead18085",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b66e80342b8f",
+          "_type": "span",
+          "marks": [],
+          "text": "Read that table as a warning. An electricity-only view of a gas-heated building sees roughly a quarter of the story and none of the biggest chapter. Owners who install a smart panel, watch kilowatt-hours fall in a mild March, and conclude the retrofit worked are usually measuring the weather."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "53085dd6971a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d97a94711cdb",
+          "_type": "span",
+          "marks": [],
+          "text": "Three practical reasons to separate every load:"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "07963e24dae9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "92d505e3b0a6",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Cost recovery."
+        },
+        {
+          "_key": "d20851a872f9",
+          "_type": "span",
+          "marks": [],
+          "text": " You can only bill a suite for what you can attribute to that suite. Shared boilers and corridor ventilation need their own measurement before anything is allocated."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "316ba176690b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "dfc0153ff341",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Unexplained spikes."
+        },
+        {
+          "_key": "ed5cbde63e92",
+          "_type": "span",
+          "marks": [],
+          "text": " A jump in one fuel with no change in occupancy is a lead. A jump in a blended total is a mystery."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "13a5eb616aab",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8f1bc07e3dcb",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Disputes."
+        },
+        {
+          "_key": "c60ab1bef3ab",
+          "_type": "span",
+          "marks": [],
+          "text": " When a tenant challenges a charge, a dated reading for their unit settles it faster than any explanation."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "231172e7f8c2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c0b7fdaf5fd7",
+          "_type": "span",
+          "marks": [],
+          "text": "Where on-site generation is part of the picture, "
+        },
+        {
+          "_key": "047c2290d8dd",
+          "_type": "span",
+          "marks": [
+            "2dcd2f97a6ce"
+          ],
+          "text": "real-time solar and battery data"
+        },
+        {
+          "_key": "929ff4b4cbb3",
+          "_type": "span",
+          "marks": [],
+          "text": " from HighFlow Energy shows how production and storage interact with the load you're already measuring, which keeps the two sides of the meter comparable."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "2dcd2f97a6ce",
+          "_type": "link",
+          "href": "https://www.highflowenergy.com.au/home-energy-monitoring/"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "2ddca89a27e4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "57c972136899",
+          "_type": "span",
+          "marks": [],
+          "text": "Before choosing any hardware, write down which loads your property carries. Electricity, gas, water, thermal, or all four. That list decides everything that follows."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e5b5e409ee7d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "be85857e2e3d",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "435d69c6cf51",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f01438666c04",
+          "_type": "span",
+          "marks": [],
+          "text": "Collection Hardware for Each Load"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "7a094ae32097",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6dd4bcb9dd40",
+          "_type": "span",
+          "marks": [],
+          "text": "Match the sensor to the load, then decide where it sits. Getting this order right is what makes later reconciliation possible instead of theoretical."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "974e23c78274",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ca180187db1d",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Electricity, whole building and suites."
+        },
+        {
+          "_key": "7fce3f236388",
+          "_type": "span",
+          "marks": [],
+          "text": " Interval meters on the main service and on each suite, plus current transformer clamps on individual circuits where you need to isolate a specific load such as corridor lighting or a shared booster pump. If you want a plain-language refresher on what the device is recording, this explanation of "
+        },
+        {
+          "_key": "785a0c616f8c",
+          "_type": "span",
+          "marks": [
+            "7d0300a8c500"
+          ],
+          "text": "how a utility meter works"
+        },
+        {
+          "_key": "7816079f7803",
+          "_type": "span",
+          "marks": [],
+          "text": " covers the display, the multiplier and the reading date."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [
+        {
+          "_key": "7d0300a8c500",
+          "_type": "link",
+          "href": "https://www.axismeter.com/blog/utility-meter"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "fb7d5b270bb8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "606a1c50cae7",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Gas."
+        },
+        {
+          "_key": "e01b48c28b7b",
+          "_type": "span",
+          "marks": [],
+          "text": " A meter with a pulse output or interval data feed, where the utility or local rules allow you to access it. Gas is often the largest single load in a Canadian building, so an estimate here undermines everything downstream."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "28492bc7f153",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ee7b2a4894a3",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Water."
+        },
+        {
+          "_key": "a9c8b6247ab7",
+          "_type": "span",
+          "marks": [],
+          "text": " Flow meters on both the cold and the hot supply lines. Measuring hot water separately is what lets you separate domestic hot water energy from cold water use, and it's the line that catches a running toilet."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "095be9134b5b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "63b5053a0ead",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Thermal."
+        },
+        {
+          "_key": "c31199865ee4",
+          "_type": "span",
+          "marks": [],
+          "text": " Heat meters on hydronic loops or at the central plant outlet. No electricity meter can see energy delivered by gas, district heat or a heat pump loop, so thermal needs its own device."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1a6a3fbb1dcf",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "58f66d1431e1",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Baseload sensors."
+        },
+        {
+          "_key": "c4b136a3002a",
+          "_type": "span",
+          "marks": [],
+          "text": " Ventilation fans, circulation pumps and domestic hot water recirculation. These run when the building is quiet, and that quiet period is where waste hides."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "79a7eb24898f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "26d9ef9531a2",
+          "_type": "span",
+          "marks": [],
+          "text": "Placement follows a simple rule: main meter first, then common-area meters, then suite meters. Each layer can then be checked against the one above it, which is the only way to prove a suite meter is telling the truth."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "542684128f18",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2495e41a1ead",
+          "_type": "span",
+          "marks": [],
+          "text": "Communications matter as much as the sensor. Ethernet where the building has structured cabling, cellular where it doesn't, wireless gateways where cabling is impractical. Whatever you choose must deliver the read interval your reporting plan needs, not the interval that happens to be cheapest."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7eb42c7357a4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "305e02fce8ba",
+          "_type": "span",
+          "marks": [],
+          "text": "Before you sign anything, run one test. Walk your load list and confirm that every item has a meter or sensor, a named data path to the platform, and a calibration or accuracy record you can produce later."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "cf4563d55c1a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ce969b9debc5",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "61f317b71943",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4b5083f75ead",
+          "_type": "span",
+          "marks": [],
+          "text": "From Meter Read to Per-Suite Bill"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "e4b594b8889f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1c19660455a3",
+          "_type": "span",
+          "marks": [],
+          "text": "A meter reading is raw material. A per-suite bill is a finished product, and the six steps between them are where most billing disputes are created or prevented."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "902f7d60346d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "cd282e33fcb7",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "239efff5ae4f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b17d5ec47dcb",
+          "_type": "span",
+          "marks": [],
+          "text": "Six steps from meter read to invoice"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "b57a0e705537",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "abfffa30974e",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Read at a set interval."
+        },
+        {
+          "_key": "f7c40720bab5",
+          "_type": "span",
+          "marks": [],
+          "text": " Interval data wherever the hardware supports it, monthly reads as the floor. Interval data shows "
+        },
+        {
+          "_key": "3f2a6ec8a208",
+          "_type": "span",
+          "marks": [
+            "em"
+          ],
+          "text": "when"
+        },
+        {
+          "_key": "fdba5467795e",
+          "_type": "span",
+          "marks": [],
+          "text": " a load ran, which is how you tell a baseboard heater from a dryer."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "259e2f6d0ab3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9a3ededfeaef",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Map every read to a place and a load."
+        },
+        {
+          "_key": "2289495165cd",
+          "_type": "span",
+          "marks": [],
+          "text": " Unit number, floor, common area, end use. An unmapped reading is a reading you can't bill and can't defend."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "29a72b6864bb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3bc97142c03b",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Check the data before you trust it."
+        },
+        {
+          "_key": "a3efc39b6414",
+          "_type": "span",
+          "marks": [],
+          "text": " Gaps, duplicate intervals, timestamp errors, unit conversions, meter rollovers. One missing week inside a monthly total is enough to shift a charge onto the wrong suite."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c88052d21167",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f49fafe2623c",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Reconcile submeters against the bulk bill."
+        },
+        {
+          "_key": "fcd3bd9b6ee9",
+          "_type": "span",
+          "marks": [],
+          "text": " Add every suite meter and every common-area meter, compare the total to the utility bill, and record the difference. A small, stable difference is normal. A growing one is a fault."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e186c046278f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f0310ab4562c",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Move validated data automatically"
+        },
+        {
+          "_key": "a19638051f96",
+          "_type": "span",
+          "marks": [],
+          "text": " into the reporting and billing platform. Manual transcription adds delay, drops intervals and creates reconciliation errors that nobody can trace six months later."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "dc18f5d8fe86",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "17ad04fc53f2",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Keep a dated, auditable record of every read."
+        },
+        {
+          "_key": "9b34056661c0",
+          "_type": "span",
+          "marks": [],
+          "text": " This is the file you open when a tenant disputes a charge, and it either settles the conversation in five minutes or doesn't settle it at all."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5876695df5e0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e3e2c404324d",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "4a6c850fcd90",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "64e3a9011574",
+          "_type": "span",
+          "marks": [],
+          "text": "Why common areas come out first"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "211d13b6d81d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "97131f63298f",
+          "_type": "span",
+          "marks": [],
+          "text": "Shared load has to be separated before anything is allocated. Corridor lighting, lobby HVAC, garage ventilation, laundry rooms and shared pumps belong to the building, not to whichever suite happens to sit nearest the equipment room."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c26d6285355c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "404075758598",
+          "_type": "span",
+          "marks": [],
+          "text": "Say a 40-suite building's common equipment draws 12 percent of the bulk bill. Bill every suite on a share of the bulk total and each tenant pays a slice of the lobby, the elevator machine room and the garage fan. Nobody notices until someone compares their charge to a neighbour in a different building."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "903b96096e45",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9084827ba00a",
+          "_type": "span",
+          "marks": [],
+          "text": "The failure points are consistent: a common-area meter that was never installed, suites mapped to the wrong unit number after a renovation renumbered the floors, and a shared circuit counted twice because it appears in both the common-area panel and a suite panel."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "68ab643b8590",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9f38903a3f9a",
+          "_type": "span",
+          "marks": [],
+          "text": "The same discipline applies once readings look wrong. This comparison shows why a written escalation path beats a granular system with no owner:"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "83c22ad497ac",
+      "_type": "externalImage",
+      "alt": "A comparison chart highlighting the benefits of a simple, clear escalation system over a granular, ineffective one.",
+      "url": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/f31dc40f-3724-4654-9011-2cbd022765df/energy-monitoring-alert-system.jpg"
+    },
+    {
+      "_key": "7f9d7806a2c7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1cf60dd71c51",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5e40640740b3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3a50afcf9107",
+          "_type": "span",
+          "marks": [],
+          "text": "Where the pipeline breaks"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "9b632b8e1efb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "233c684bfda8",
+          "_type": "span",
+          "marks": [],
+          "text": "A mapping error sends a bill to the wrong suite, and the tenant who receives it is right to complain. Skipped reconciliation lets a stuck or failed meter hide for months, under-reading while the bulk bill absorbs the difference. Both problems are boring, and both cost more to fix after a year of billing than on the day they appeared."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "4dabcb8bf716",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e5d080704f84",
+          "_type": "span",
+          "marks": [],
+          "text": "Automation is the control that keeps this honest. NRCan's "
+        },
+        {
+          "_key": "85b922bd624c",
+          "_type": "span",
+          "marks": [
+            "794a06008e5e"
+          ],
+          "text": "Canadian benchmarking data snapshots"
+        },
+        {
+          "_key": "65244ae6baf2",
+          "_type": "span",
+          "marks": [],
+          "text": " reported roughly "
+        },
+        {
+          "_key": "4b6ec8f89a1b",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "30,500 buildings"
+        },
+        {
+          "_key": "89426a906cea",
+          "_type": "span",
+          "marks": [],
+          "text": " tracked in ENERGY STAR Portfolio Manager in its 2022 snapshot, organised by building type, province or territory, city, energy-use distribution and consumption profile. That scale is what makes peer-group thresholds useful, but the same source is direct about the weak link: utilities and automated data exchange are critical to accurate benchmarking and compliance reporting, because manual transcription introduces delays, missing intervals and reconciliation errors."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "794a06008e5e",
+          "_type": "link",
+          "href": "https://natural-resources.canada.ca/energy-efficiency/energy-star/energy-benchmarking-data-snapshots"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "7db410ae066e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8463ad181616",
+          "_type": "span",
+          "marks": [],
+          "text": "Heating is where this discipline earns its keep. The federal government reports that building energy intensity fell "
+        },
+        {
+          "_key": "5dd745e563e1",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "24.7%"
+        },
+        {
+          "_key": "422fcf63cc4a",
+          "_type": "span",
+          "marks": [],
+          "text": " between 2005 and 2022, from "
+        },
+        {
+          "_key": "b995a441869a",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "0.85 GJ/m²"
+        },
+        {
+          "_key": "ae981a04c087",
+          "_type": "span",
+          "marks": [],
+          "text": " to "
+        },
+        {
+          "_key": "c38a17b7cef6",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "0.64 GJ/m²"
+        },
+        {
+          "_key": "c70bd8bccd20",
+          "_type": "span",
+          "marks": [],
+          "text": ", yet buildings still produced "
+        },
+        {
+          "_key": "8cf4831f1c3f",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "83 megatonnes"
+        },
+        {
+          "_key": "b8f10fbece94",
+          "_type": "span",
+          "marks": [],
+          "text": " of carbon-dioxide equivalent in 2023, equal to "
+        },
+        {
+          "_key": "7d2bdcd9574e",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "12%"
+        },
+        {
+          "_key": "0693b4e2abe7",
+          "_type": "span",
+          "marks": [],
+          "text": " of national greenhouse-gas emissions, with more than "
+        },
+        {
+          "_key": "f834613fef92",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "96%"
+        },
+        {
+          "_key": "da68cf2fe6a6",
+          "_type": "span",
+          "marks": [],
+          "text": " of operating emissions tied to space and water heating from fossil-fuel equipment, per the "
+        },
+        {
+          "_key": "664ba1b5fd6e",
+          "_type": "span",
+          "marks": [
+            "e0f8e9afeb3f"
+          ],
+          "text": "2030 emissions reduction progress report"
+        },
+        {
+          "_key": "fa035c35dbdb",
+          "_type": "span",
+          "marks": [],
+          "text": ". Aggregate improvement doesn't prove anything happened in your building. Metered data does."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "e0f8e9afeb3f",
+          "_type": "link",
+          "href": "https://www.canada.ca/en/services/environment/weather/climatechange/climate-plan/climate-plan-overview/emissions-reduction-2030/2025-progress-report.html"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "309c16f4bce3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "14da8b4fa7ae",
+          "_type": "span",
+          "marks": [],
+          "text": "Reading the physical meter correctly still matters at the very start of the chain, and this "
+        },
+        {
+          "_key": "c44dd4b77881",
+          "_type": "span",
+          "marks": [
+            "5cccf014cc99"
+          ],
+          "text": "guide from AdVoltage Electrical"
+        },
+        {
+          "_key": "3cb7bfc4bfbf",
+          "_type": "span",
+          "marks": [],
+          "text": " walks through dials, digital displays and the register multipliers that trip people up. If billing and allocation are your next step, this walkthrough on "
+        },
+        {
+          "_key": "633f54433eb1",
+          "_type": "span",
+          "marks": [
+            "286168b85a8a"
+          ],
+          "text": "how to bill tenants for utilities"
+        },
+        {
+          "_key": "9cf67874442a",
+          "_type": "span",
+          "marks": [],
+          "text": " covers the allocation decisions that sit on top of clean reads."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "5cccf014cc99",
+          "_type": "link",
+          "href": "https://advoltageelectrical.com.au/blog/how-to-read-an-electricity-meter/"
+        },
+        {
+          "_key": "286168b85a8a",
+          "_type": "link",
+          "href": "https://www.axismeter.com/blog/how-to-bill-tenants-for-utilities"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "af01b67e67c0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "620078a1544e",
+          "_type": "span",
+          "marks": [],
+          "text": "Here's the monthly check worth adopting. Add all suite meters and the common-area meter together and compare the total to the main utility bill. If the gap exceeds the tolerance your provider states, you have a mapping or metering fault to fix before the next billing cycle, not after."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3e807dfaf4d5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "69f45e205765",
+          "_type": "span",
+          "marks": [],
+          "text": "And if you want to see how a physical read becomes a number on a screen, this short walkthrough is a useful primer:"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "24e71f2337f0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "cf4df3fdd059",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1f2d136dc54c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "345a5e33dbab",
+          "_type": "span",
+          "marks": [],
+          "text": "Reading Consumption Data Without Being Misled"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "f8939efbd592",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b6893af04cd1",
+          "_type": "span",
+          "marks": [],
+          "text": "Here's the trap that catches experienced operators. Consumption falls year over year, everyone credits the new boiler, and nobody checks that the winter was mild or that two suites sat empty for four months. The number is real. The conclusion is wrong."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "07740ce61b22",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "80bea61f7948",
+          "_type": "span",
+          "marks": [],
+          "text": "Normalisation is the fix, and it has three parts. Divide use by floor area so buildings of different sizes compare. Adjust for weather so a cold February doesn't read as a fault. Account for occupancy and operating hours so a half-empty building doesn't look efficient."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0c9247ace768",
+      "_type": "externalImage",
+      "alt": "A technician points at an energy dashboard display showing building consumption data in an utility room.",
+      "url": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/b22e6de4-730f-4505-b452-abc2a6b9d4eb/energy-monitoring-energy-dashboard.jpg"
+    },
+    {
+      "_key": "ae78d6fba091",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0364797f0f86",
+          "_type": "span",
+          "marks": [],
+          "text": "Canada's ENERGY STAR Portfolio Manager is the standard framework for this work. It tracks whole-building energy and water consumption, accepts automated utility-data uploads, and compares performance against Canadian benchmarks. NRCan's Canadian adaptation uses Canadian weather data, postal codes, metric units and emissions factors, and it builds on actual building-energy data rather than static engineering assumptions, as described in the "
+        },
+        {
+          "_key": "6cc8e5656ff0",
+          "_type": "span",
+          "marks": [
+            "bfe4565352e4"
+          ],
+          "text": "Natural Resources Canada Portfolio Manager overview"
+        },
+        {
+          "_key": "d465ff4bfc7a",
+          "_type": "span",
+          "marks": [],
+          "text": ". It also provides Canadian "
+        },
+        {
+          "_key": "fbfe402cf595",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "1 to 100 ENERGY STAR scores"
+        },
+        {
+          "_key": "13fddeb80085",
+          "_type": "span",
+          "marks": [],
+          "text": " for eligible building types and median energy-use intensities for "
+        },
+        {
+          "_key": "480e9aeb2cb4",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "more than 80 building types"
+        },
+        {
+          "_key": "14e503e8a39c",
+          "_type": "span",
+          "marks": [],
+          "text": "."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "bfe4565352e4",
+          "_type": "link",
+          "href": "https://natural-resources.canada.ca/energy-efficiency/energy-star/energy-benchmarking-energy-starr-portfolio-managerr"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "415975559eda",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "01cdb07a6942",
+          "_type": "span",
+          "marks": [],
+          "text": "Metric"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "81133e5cd254",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "10195f17622e",
+          "_type": "span",
+          "marks": [],
+          "text": "What it tells you"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "bab27a23d935",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f955b82d305b",
+          "_type": "span",
+          "marks": [],
+          "text": "Common misreading"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "93d7abe4dd24",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0e76c6bb9181",
+          "_type": "span",
+          "marks": [],
+          "text": "Energy use intensity"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "18d2c83a7237",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e324e473243b",
+          "_type": "span",
+          "marks": [],
+          "text": "Use per unit of floor area"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "cbbc65cd4fe0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b3ecb5b3ae70",
+          "_type": "span",
+          "marks": [],
+          "text": "Ignores changes in occupancy"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f5622ede134a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a39b54b8a6ac",
+          "_type": "span",
+          "marks": [],
+          "text": "Weather-normalized change"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "40f636c677b7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9b328d5bf5a8",
+          "_type": "span",
+          "marks": [],
+          "text": "Efficiency change after climate adjustment"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0d7aa51fbec4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f690072e1d7d",
+          "_type": "span",
+          "marks": [],
+          "text": "Skipping normalization credits or blames the weather"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "cde744832a45",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c97d1995e98f",
+          "_type": "span",
+          "marks": [],
+          "text": "ENERGY STAR score (1 to 100)"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "49f8adee3621",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2ba07233f5f5",
+          "_type": "span",
+          "marks": [],
+          "text": "Rank among eligible building types"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "68ae21c6c812",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "78bdc2de2b9f",
+          "_type": "span",
+          "marks": [],
+          "text": "Only valid for matching building types"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8bb952c0c0d6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f594512a1179",
+          "_type": "span",
+          "marks": [],
+          "text": "Median energy-use intensity"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ce515a63e408",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "cee19508d0cf",
+          "_type": "span",
+          "marks": [],
+          "text": "Peer reference for 80+ building types"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "eb68008a47ec",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2a90d9686de8",
+          "_type": "span",
+          "marks": [],
+          "text": "A median is a benchmark, not a target"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2d5cf3c473a6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2bdc528f2e2b",
+          "_type": "span",
+          "marks": [],
+          "text": "Overnight baseload"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d09a83ae2bd5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3bbbf5f9bcac",
+          "_type": "span",
+          "marks": [],
+          "text": "Use when occupancy is low"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6e46c8b5fc4e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "20aeb0a995c2",
+          "_type": "span",
+          "marks": [],
+          "text": "Ignored, though it often reveals waste"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0b83f5be1a50",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6736aca1c25f",
+          "_type": "span",
+          "marks": [],
+          "text": "The distinction between a benchmark and a target matters more than it sounds. A median tells you where the middle of the peer group sits. It says nothing about what your building should achieve given its age, envelope and heating system. Treating the median as a goal produces either complacency in an old building or unrealistic budgets in a new one."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b99b662ddb38",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "08ee9c41d29a",
+          "_type": "span",
+          "marks": [],
+          "text": "Overnight baseload deserves its own attention. Consumption that stays flat between midnight and 5 a.m., when the building is nearly empty, usually traces back to ventilation running on a schedule nobody updated, domestic hot water recirculation, circulation pumps, or corridor lighting on a manual switch. These are the cheapest findings in monitoring, because they're persistent and they don't need a capital project."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "30d765738840",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0ea26a972daa",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Practical rule:"
+        },
+        {
+          "_key": "c2cbac18669d",
+          "_type": "span",
+          "marks": [],
+          "text": " Investigate a building when its normalized intensity sits well above its peers and stays there across two or more reporting periods. One bad month is weather. Three is a system."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "33b8ca3d7e1e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "da121fbdc95d",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "244a5400ef39",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a04489e4ebc4",
+          "_type": "span",
+          "marks": [],
+          "text": "Privacy Rules for Tenant and Building Data"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "3aaa42a48b71",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "71992ae17476",
+          "_type": "span",
+          "marks": [],
+          "text": "Most monitoring advice skips the awkward part. In many Canadian buildings, tenants hold their own utility accounts, which means the owner may not have resident-level data at all, and in some cases shouldn't."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "26a0dbf461db",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "26739bbdc8f6",
+          "_type": "span",
+          "marks": [],
+          "text": "Three datasets get confused constantly, and they carry different rules:"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ff571fba4e76",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5ab21f7b52eb",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Unit-level data."
+        },
+        {
+          "_key": "24a4fdca1c3e",
+          "_type": "span",
+          "marks": [],
+          "text": " Used for billing a specific suite and answering that tenant's questions. The most sensitive category, and the one with the narrowest legitimate use."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "90d3582cd68e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "693cfcbab62c",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Anonymized portfolio data."
+        },
+        {
+          "_key": "53c8cb90cc02",
+          "_type": "span",
+          "marks": [],
+          "text": " Used internally to compare buildings against each other. No individual unit is identifiable."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9c73c5fceaa0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aa8b504b18be",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Whole-building gross consumption."
+        },
+        {
+          "_key": "7c242b967ebd",
+          "_type": "span",
+          "marks": [],
+          "text": " The aggregate figure used for benchmarking and disclosure."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "215af456d0bd",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b2e8103c83ab",
+          "_type": "span",
+          "marks": [],
+          "text": "Federal guidance on building performance data recommends rolling all meters and service points into a complete gross-consumption figure and using tenant-count thresholds to protect confidentiality, with properties below the threshold potentially requiring written or electronic tenant consent before aggregate data is released, as set out in "
+        },
+        {
+          "_key": "b9375b7dfa74",
+          "_type": "span",
+          "marks": [
+            "501dc298f94f"
+          ],
+          "text": "Canada's guidance on data access for building performance standards"
+        },
+        {
+          "_key": "61fe37c952cc",
+          "_type": "span",
+          "marks": [],
+          "text": "."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "501dc298f94f",
+          "_type": "link",
+          "href": "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/building-energy-efficiency/existing-buildings/data-access-building-performance-standards.html"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "c977974300d2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f8c503e68f20",
+          "_type": "span",
+          "marks": [],
+          "text": "Ontario is where this is moving fastest. The OEB approved expanded third-party access to de-identified smart-meter data for Canadian-status non-governmental entities, with access requests charged at "
+        },
+        {
+          "_key": "402cbc06e46d",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "$145 per hour"
+        },
+        {
+          "_key": "c6c5fdcd233f",
+          "_type": "span",
+          "marks": [],
+          "text": ". Expanded access does not solve authorisation, data matching, meter roll-up or governance. Someone still has to decide what may be requested, by whom, and how submeter records get reconciled with utility records."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ab0e079acdee",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "86cd1b17d14a",
+          "_type": "span",
+          "marks": [],
+          "text": "More granular monitoring isn't automatically better. For benchmarking, a carefully governed aggregate dataset is often more useful and legally safer than resident-level visibility."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "7e0e304b4b12",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c439b2d1f0c6",
+          "_type": "span",
+          "marks": [],
+          "text": "Four steps, in order. Identify which of the three datasets the task needs. Check the tenant-count threshold that applies. Obtain consent where it's required. Aggregate before anything leaves the building. Ontario's smart-meter repository processes data from more than "
+        },
+        {
+          "_key": "467d4fc01857",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "5.4 million meters"
+        },
+        {
+          "_key": "f224b1d072a6",
+          "_type": "span",
+          "marks": [],
+          "text": " daily, but scale doesn't do the property-level governance work for you."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2d1b35840d59",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1ee5fe682309",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8305df2fd19b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c283c0e66e6e",
+          "_type": "span",
+          "marks": [],
+          "text": "Turning Alerts into Action Before Damage Spreads"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "32a80b2ba2a1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8a4613f03acc",
+          "_type": "span",
+          "marks": [],
+          "text": "A granular system with no responsible responder delivers less value than a simple system tied to maintenance staff and a written escalation path. That sentence is the whole section in miniature, and it's the part most monitoring projects skip."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6ffa67633f2b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ce47056afc04",
+          "_type": "span",
+          "marks": [],
+          "text": "Alert type"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "533b6717a1b6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d7786fc15eb4",
+          "_type": "span",
+          "marks": [],
+          "text": "Best for"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f6d88fdd4d88",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4cf959c0bd62",
+          "_type": "span",
+          "marks": [],
+          "text": "Main risk"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "710c722a2ea7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9cf26e3fd8b1",
+          "_type": "span",
+          "marks": [],
+          "text": "Who responds"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1c8d07963cbb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "812bd37b6d0a",
+          "_type": "span",
+          "marks": [],
+          "text": "Threshold alert"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "767a0e423f58",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a481942c6c44",
+          "_type": "span",
+          "marks": [],
+          "text": "Sudden high flow or load"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c6aa5ef562c9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5744b4c1eb1b",
+          "_type": "span",
+          "marks": [],
+          "text": "Overnight false alarms"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7d8b7ff26512",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "81e34056f2e5",
+          "_type": "span",
+          "marks": [],
+          "text": "Maintenance on call"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2fbd12678f3b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e020ab09e4d8",
+          "_type": "span",
+          "marks": [],
+          "text": "Anomaly detection"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2f6a414a788c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "77c4038c0779",
+          "_type": "span",
+          "marks": [],
+          "text": "Slow leaks and drift from baseline"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "70d96e6ceba1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "10ce06c5bb73",
+          "_type": "span",
+          "marks": [],
+          "text": "Needs a clean baseline first"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0ebf6291c5fa",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "baa9b30c35c7",
+          "_type": "span",
+          "marks": [],
+          "text": "Property manager reviews daily"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "65d32ff8de6e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3f9e820d904c",
+          "_type": "span",
+          "marks": [],
+          "text": "After-hours rule"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0f5916a782c6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4ac66ccca752",
+          "_type": "span",
+          "marks": [],
+          "text": "Continuous overnight flow"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8a8bdd709fc1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9718d66b21f0",
+          "_type": "span",
+          "marks": [],
+          "text": "Alert fatigue if set too broadly"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1d520fff38b4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5fa4d52aee93",
+          "_type": "span",
+          "marks": [],
+          "text": "Emergency contractor"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1a12ad991d0c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e2a92a007aba",
+          "_type": "span",
+          "marks": [],
+          "text": "Confirmed shutoff workflow"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "357daf8c7407",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "29060ea30f21",
+          "_type": "span",
+          "marks": [],
+          "text": "Active water leak"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7026807661c6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8b2236965842",
+          "_type": "span",
+          "marks": [],
+          "text": "Wrong shutoff disrupts tenants"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f683de708d95",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "efc4de57cadf",
+          "_type": "span",
+          "marks": [],
+          "text": "Trained staff with shutoff authority"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "092e24dda15e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f836c0f72680",
+          "_type": "span",
+          "marks": [],
+          "text": "Data availability is no longer the constraint. Ontario's smart-meter infrastructure achieved at least "
+        },
+        {
+          "_key": "10732ca62d4a",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "98.23% service-level performance"
+        },
+        {
+          "_key": "5f2c1cd1d16e",
+          "_type": "span",
+          "marks": [],
+          "text": " for meter reads in the first quarter of 2026, according to the "
+        },
+        {
+          "_key": "28da853f829b",
+          "_type": "span",
+          "marks": [
+            "6a303258db69"
+          ],
+          "text": "Ontario Energy Board's quarterly meter data report"
+        },
+        {
+          "_key": "cbd70f93cdf4",
+          "_type": "span",
+          "marks": [],
+          "text": ". The unresolved question is what owners do with the data once it arrives."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "6a303258db69",
+          "_type": "link",
+          "href": "https://oeb.ca/sites/default/files/Quarterly%20SME%20MDMR%20Report%20-%20Issue%2051.0%20-%20April%2030%202026_FINAL.pdf"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "b9703b712cda",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6f718fea9a2e",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7f4e3a51c4b5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b9b00bc24e61",
+          "_type": "span",
+          "marks": [],
+          "text": "Build the acknowledgement path"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "841d0ffbc390",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8656cf8a467b",
+          "_type": "span",
+          "marks": [],
+          "text": "Name the person who receives each alert class. Set the time allowed to acknowledge it. Define the step that happens if nobody does, which usually means escalating to a second name and then to a contractor."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "4ad58b456175",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "81508a658d71",
+          "_type": "span",
+          "marks": [],
+          "text": "Thresholds come from your building's own overnight baseline, not a generic number copied from a vendor template. A building that normally draws a steady trickle at 2 a.m. needs a threshold anchored to that figure, or every alert will be noise."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "fa5942a77c92",
+      "_type": "externalImage",
+      "alt": "A checklist infographic illustrating steps to take when receiving property alerts to prevent costly damage and disruption.",
+      "url": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/1e42468c-84f7-486b-8831-87b5a36df924/energy-monitoring-alert-checklist.jpg"
+    },
+    {
+      "_key": "12628935241a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0f481d480082",
+          "_type": "span",
+          "marks": [],
+          "text": "Review false positives monthly and tighten the rule that produced them. Four outcomes tell you whether any of this works: time to acknowledgement, false-positive rate, avoided consumption, and avoided damage. Monitoring frequency on its own is not a success metric."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "87933ac2078a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "da261a6b2be4",
+          "_type": "span",
+          "marks": [],
+          "text": "Ontario adds a compliance layer. Licensed unit-submeter providers must meet the OEB Unit Sub-Metering Code's minimum conditions and standards, and billing data has to stay accurate and auditable throughout. A dashboard that produces a confident-looking number nobody can defend is a liability, not a control."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c19a8fec192e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "01b982a9d30d",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Adopt this checklist:"
+        },
+        {
+          "_key": "44592afd682a",
+          "_type": "span",
+          "marks": [],
+          "text": " define your alert classes, name one responder per class, set the escalation timing, then measure those four outcomes for a quarter before judging the system."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "ad784346ce17",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f7f297014a08",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9aa2c35145bb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d3d80869a4e5",
+          "_type": "span",
+          "marks": [],
+          "text": "Choosing a Monitoring Setup for Your Property"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "dce27296e437",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1981d44e0f27",
+          "_type": "span",
+          "marks": [],
+          "text": "Start with an audit, not a purchase. Five items, and any provider can be scored against the same five."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9b3e23cfd583",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6a7de66fd6b1",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Every load is listed."
+        },
+        {
+          "_key": "e4d05f11c9f9",
+          "_type": "span",
+          "marks": [],
+          "text": " Electricity, gas, water and thermal, with the loads your building carries rather than the ones a brochure covers."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "dd7033acf9c9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "50b854b4f113",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Common areas are metered separately from suites."
+        },
+        {
+          "_key": "9b15d864d384",
+          "_type": "span",
+          "marks": [],
+          "text": " If this isn't confirmed in writing, allocation will be wrong from month one."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f4330cc7bf3f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4ceb84be3ffb",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Each alert class has a named person and an escalation time."
+        },
+        {
+          "_key": "1995f3e2fe5f",
+          "_type": "span",
+          "marks": [],
+          "text": " Include the second name, because the first one goes on holiday."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a242ba195ff2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "514519357a05",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "The provider's licence and jurisdiction are confirmed."
+        },
+        {
+          "_key": "c5bf3fa5ac7b",
+          "_type": "span",
+          "marks": [],
+          "text": " For Ontario electricity unit submetering, that means an Ontario Energy Board unit sub-meter provider licence and compliance with the OEB Unit Sub-Metering Code."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ec433c979d4e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e40641bfd883",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Billing accuracy, maintenance and meter replacement have an owner."
+        },
+        {
+          "_key": "515fde9498df",
+          "_type": "span",
+          "marks": [],
+          "text": " Ask who replaces a failed meter in year nine and who pays for it."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "95909a7fef68",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "670ad5aee1df",
+          "_type": "span",
+          "marks": [],
+          "text": "Item five is also where the destination of the data belongs. Confirm that the monitoring layer will feed your "
+        },
+        {
+          "_key": "f8649bcde09a",
+          "_type": "span",
+          "marks": [
+            "6c219e0959b8"
+          ],
+          "text": "building management system"
+        },
+        {
+          "_key": "2d4f41c5b73a",
+          "_type": "span",
+          "marks": [],
+          "text": " rather than sit in a separate dashboard nobody opens."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "6c219e0959b8",
+          "_type": "link",
+          "href": "https://www.axismeter.com/blog/building-management-system"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "7b882ab6e357",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4b68fd7dfb56",
+          "_type": "span",
+          "marks": [],
+          "text": "One option to compare against that list is Axis Meter Solutions, which provides end-to-end utility submetering across the US and Canada, from equipment and installation to billing and compliance, and handles monitoring and maintenance after the meters go live. Axis Meter Solutions Inc. holds Ontario Energy Board unit sub-meter provider licence "
+        },
+        {
+          "_key": "67876cae76e2",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "ES-2022-0268"
+        },
+        {
+          "_key": "bd21ed4134cd",
+          "_type": "span",
+          "marks": [],
+          "text": " for electricity unit submetering in Ontario. Score it against the same five items as everyone else."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c867984f74f3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "567a09cc4212",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "This week:"
+        },
+        {
+          "_key": "ac7ae9a90d24",
+          "_type": "span",
+          "marks": [],
+          "text": " finish the load list and the common-area check, then request proposals and score each one against the five items. The list is what turns a sales conversation into a specification."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "a4f330b519e5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "222bad89cf3c",
+          "_type": "span",
+          "marks": [],
+          "text": "When the load list is done and you want one provider to carry it from design through billing and ongoing service, Axis Meter Solutions delivers full-service utility submetering for multi-family, condominium, mixed-use and commercial properties across Canada and the United States, covering electricity, water, gas and thermal metering plus common-area separation and leak detection. Every program is built around mapped, validated reads and reporting you can put in front of an owner or a tenant. Visit "
+        },
+        {
+          "_key": "9bb33228cedb",
+          "_type": "span",
+          "marks": [
+            "09002f6c040d"
+          ],
+          "text": "Axis Meter Solutions"
+        },
+        {
+          "_key": "927d70ee06c2",
+          "_type": "span",
+          "marks": [],
+          "text": " to start with a metering plan for your property."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "09002f6c040d",
+          "_type": "link",
+          "href": "https://axismeter.com"
+        }
+      ],
+      "style": "normal"
+    }
+  ],
+  "category": "Submetering",
+  "excerpt": "See how energy monitoring collects meter data, reads consumption accurately, and helps property owners cut costs and settle billing disputes.",
+  "featuredImageUrl": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/027466df-54cd-42d9-a4ec-e0d952b40e3f/energy-monitoring-renewable-power.jpg",
+  "noIndex": false,
+  "outrankId": "7bf77692-f7f7-44ec-af80-5822376afe33",
+  "publishedAt": "2026-12-08T09:11:51.347207+00:00",
+  "slug": {
+    "_type": "slug",
+    "current": "energy-monitoring"
+  },
+  "source": "outrank",
+  "sourceHtml": "<p>You open the utility envelope for a 60-suite building and the water charge has climbed again. The summary page gives you a total, a due date and nothing else. It doesn&#39;t tell you whether a toilet has been running in one suite since the long weekend, whether the irrigation timer is stuck on, or whether the increase is just a dry summer.</p>\n<p>That gap between a total and an explanation is exactly what energy monitoring closes. Not by adding another dashboard nobody opens, but by turning a bulk bill into something closer to an itemized receipt. Each suite, each shared load, each fuel, read at intervals, checked against the one above it, and tied to a person who acts when a number looks wrong.</p>\n<h2>Table of Contents</h2>\n<ul>\n<li><a href=\"#what-energy-monitoring-measures-and-why-it-matters\">What Energy Monitoring Measures and Why It Matters</a></li>\n<li><a href=\"#collection-hardware-for-each-load\">Collection Hardware for Each Load</a></li>\n<li><a href=\"#from-meter-read-to-per-suite-bill\">From Meter Read to Per-Suite Bill</a><ul>\n<li><a href=\"#six-steps-from-meter-read-to-invoice\">Six steps from meter read to invoice</a></li>\n<li><a href=\"#why-common-areas-come-out-first\">Why common areas come out first</a></li>\n<li><a href=\"#where-the-pipeline-breaks\">Where the pipeline breaks</a></li>\n</ul>\n</li>\n<li><a href=\"#reading-consumption-data-without-being-misled\">Reading Consumption Data Without Being Misled</a></li>\n<li><a href=\"#privacy-rules-for-tenant-and-building-data\">Privacy Rules for Tenant and Building Data</a></li>\n<li><a href=\"#turning-alerts-into-action-before-damage-spreads\">Turning Alerts into Action Before Damage Spreads</a><ul>\n<li><a href=\"#build-the-acknowledgement-path\">Build the acknowledgement path</a></li>\n</ul>\n</li>\n<li><a href=\"#choosing-a-monitoring-setup-for-your-property\">Choosing a Monitoring Setup for Your Property</a></li>\n</ul>\n<p><a id=\"what-energy-monitoring-measures-and-why-it-matters\"></a></p>\n<h2>What Energy Monitoring Measures and Why It Matters</h2>\n<p><strong>Energy monitoring</strong> is the continuous measurement of how much electricity, gas, water and heat a building uses, recorded at intervals so you can see when consumption happens and which part of the property caused it. The word doing the work there is <em>intervals</em>. A monthly total tells you what happened across 30 days; interval data tells you it happened at 3 a.m. every night, which points at a pump rather than a tenant.</p>\n<p>The receipt analogy holds up well. Your utility bill is the grocery total at the bottom of the till slip. Useful for paying, useless for understanding. Monitoring is the itemized receipt underneath: four litres of milk, two bags of flour, one item you didn&#39;t buy. Once you can see the lines, you can question them.</p>\n<p>Natural Resources Canada&#39;s residential energy data shows why the lines matter so much in Canadian housing. In 2019, Canadian households consumed about <strong>977.6 petajoules (PJ)</strong> of energy, and space and water heating together accounted for <strong>81%</strong> of it, according to the <a href=\"https://natural-resources.canada.ca/sites/nrcan/files/energy/energy_fact/2022-2023/PDF/Energy-factbook-2022-2023_EN.pdf\">Natural Resources Canada energy factbook</a>. Natural gas supplied roughly <strong>538 PJ</strong>, or <strong>55%</strong> of residential use, while electricity accounted for about <strong>266 PJ</strong>.</p>\n<table>\n<thead>\n<tr>\n<th>Energy load</th>\n<th>Amount or share</th>\n<th>What it means for monitoring</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Space and water heating</td>\n<td>81% of residential energy</td>\n<td>Needs thermal and water visibility, not just electricity</td>\n</tr>\n<tr>\n<td>Natural gas</td>\n<td>About 538 PJ, 55% of use</td>\n<td>Track gas separately where permitted</td>\n</tr>\n<tr>\n<td>Electricity</td>\n<td>About 266 PJ</td>\n<td>Covers only part of total demand in gas-heated buildings</td>\n</tr>\n<tr>\n<td>Total household energy, Canada 2019</td>\n<td>About 977.6 PJ</td>\n<td>Baseline for comparing buildings</td>\n</tr>\n</tbody></table>\n<p>Read that table as a warning. An electricity-only view of a gas-heated building sees roughly a quarter of the story and none of the biggest chapter. Owners who install a smart panel, watch kilowatt-hours fall in a mild March, and conclude the retrofit worked are usually measuring the weather.</p>\n<p>Three practical reasons to separate every load:</p>\n<ul>\n<li><strong>Cost recovery.</strong> You can only bill a suite for what you can attribute to that suite. Shared boilers and corridor ventilation need their own measurement before anything is allocated.</li>\n<li><strong>Unexplained spikes.</strong> A jump in one fuel with no change in occupancy is a lead. A jump in a blended total is a mystery.</li>\n<li><strong>Disputes.</strong> When a tenant challenges a charge, a dated reading for their unit settles it faster than any explanation.</li>\n</ul>\n<p>Where on-site generation is part of the picture, <a href=\"https://www.highflowenergy.com.au/home-energy-monitoring/\">real-time solar and battery data</a> from HighFlow Energy shows how production and storage interact with the load you&#39;re already measuring, which keeps the two sides of the meter comparable.</p>\n<p>Before choosing any hardware, write down which loads your property carries. Electricity, gas, water, thermal, or all four. That list decides everything that follows.</p>\n<p><a id=\"collection-hardware-for-each-load\"></a></p>\n<h2>Collection Hardware for Each Load</h2>\n<p>Match the sensor to the load, then decide where it sits. Getting this order right is what makes later reconciliation possible instead of theoretical.</p>\n<ol>\n<li><strong>Electricity, whole building and suites.</strong> Interval meters on the main service and on each suite, plus current transformer clamps on individual circuits where you need to isolate a specific load such as corridor lighting or a shared booster pump. If you want a plain-language refresher on what the device is recording, this explanation of <a href=\"https://www.axismeter.com/blog/utility-meter\">how a utility meter works</a> covers the display, the multiplier and the reading date.</li>\n<li><strong>Gas.</strong> A meter with a pulse output or interval data feed, where the utility or local rules allow you to access it. Gas is often the largest single load in a Canadian building, so an estimate here undermines everything downstream.</li>\n<li><strong>Water.</strong> Flow meters on both the cold and the hot supply lines. Measuring hot water separately is what lets you separate domestic hot water energy from cold water use, and it&#39;s the line that catches a running toilet.</li>\n<li><strong>Thermal.</strong> Heat meters on hydronic loops or at the central plant outlet. No electricity meter can see energy delivered by gas, district heat or a heat pump loop, so thermal needs its own device.</li>\n<li><strong>Baseload sensors.</strong> Ventilation fans, circulation pumps and domestic hot water recirculation. These run when the building is quiet, and that quiet period is where waste hides.</li>\n</ol>\n<p>Placement follows a simple rule: main meter first, then common-area meters, then suite meters. Each layer can then be checked against the one above it, which is the only way to prove a suite meter is telling the truth.</p>\n<p>Communications matter as much as the sensor. Ethernet where the building has structured cabling, cellular where it doesn&#39;t, wireless gateways where cabling is impractical. Whatever you choose must deliver the read interval your reporting plan needs, not the interval that happens to be cheapest.</p>\n<p>Before you sign anything, run one test. Walk your load list and confirm that every item has a meter or sensor, a named data path to the platform, and a calibration or accuracy record you can produce later.</p>\n<p><a id=\"from-meter-read-to-per-suite-bill\"></a></p>\n<h2>From Meter Read to Per-Suite Bill</h2>\n<p>A meter reading is raw material. A per-suite bill is a finished product, and the six steps between them are where most billing disputes are created or prevented.</p>\n<p><a id=\"six-steps-from-meter-read-to-invoice\"></a></p>\n<h3>Six steps from meter read to invoice</h3>\n<ol>\n<li><strong>Read at a set interval.</strong> Interval data wherever the hardware supports it, monthly reads as the floor. Interval data shows <em>when</em> a load ran, which is how you tell a baseboard heater from a dryer.</li>\n<li><strong>Map every read to a place and a load.</strong> Unit number, floor, common area, end use. An unmapped reading is a reading you can&#39;t bill and can&#39;t defend.</li>\n<li><strong>Check the data before you trust it.</strong> Gaps, duplicate intervals, timestamp errors, unit conversions, meter rollovers. One missing week inside a monthly total is enough to shift a charge onto the wrong suite.</li>\n<li><strong>Reconcile submeters against the bulk bill.</strong> Add every suite meter and every common-area meter, compare the total to the utility bill, and record the difference. A small, stable difference is normal. A growing one is a fault.</li>\n<li><strong>Move validated data automatically</strong> into the reporting and billing platform. Manual transcription adds delay, drops intervals and creates reconciliation errors that nobody can trace six months later.</li>\n<li><strong>Keep a dated, auditable record of every read.</strong> This is the file you open when a tenant disputes a charge, and it either settles the conversation in five minutes or doesn&#39;t settle it at all.</li>\n</ol>\n<p><a id=\"why-common-areas-come-out-first\"></a></p>\n<h3>Why common areas come out first</h3>\n<p>Shared load has to be separated before anything is allocated. Corridor lighting, lobby HVAC, garage ventilation, laundry rooms and shared pumps belong to the building, not to whichever suite happens to sit nearest the equipment room.</p>\n<p>Say a 40-suite building&#39;s common equipment draws 12 percent of the bulk bill. Bill every suite on a share of the bulk total and each tenant pays a slice of the lobby, the elevator machine room and the garage fan. Nobody notices until someone compares their charge to a neighbour in a different building.</p>\n<p>The failure points are consistent: a common-area meter that was never installed, suites mapped to the wrong unit number after a renovation renumbered the floors, and a shared circuit counted twice because it appears in both the common-area panel and a suite panel.</p>\n<p>The same discipline applies once readings look wrong. This comparison shows why a written escalation path beats a granular system with no owner:</p>\n<p><img src=\"https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/f31dc40f-3724-4654-9011-2cbd022765df/energy-monitoring-alert-system.jpg\" alt=\"A comparison chart highlighting the benefits of a simple, clear escalation system over a granular, ineffective one.\"></p>\n<p><a id=\"where-the-pipeline-breaks\"></a></p>\n<h3>Where the pipeline breaks</h3>\n<p>A mapping error sends a bill to the wrong suite, and the tenant who receives it is right to complain. Skipped reconciliation lets a stuck or failed meter hide for months, under-reading while the bulk bill absorbs the difference. Both problems are boring, and both cost more to fix after a year of billing than on the day they appeared.</p>\n<p>Automation is the control that keeps this honest. NRCan&#39;s <a href=\"https://natural-resources.canada.ca/energy-efficiency/energy-star/energy-benchmarking-data-snapshots\">Canadian benchmarking data snapshots</a> reported roughly <strong>30,500 buildings</strong> tracked in ENERGY STAR Portfolio Manager in its 2022 snapshot, organised by building type, province or territory, city, energy-use distribution and consumption profile. That scale is what makes peer-group thresholds useful, but the same source is direct about the weak link: utilities and automated data exchange are critical to accurate benchmarking and compliance reporting, because manual transcription introduces delays, missing intervals and reconciliation errors.</p>\n<p>Heating is where this discipline earns its keep. The federal government reports that building energy intensity fell <strong>24.7%</strong> between 2005 and 2022, from <strong>0.85 GJ/m²</strong> to <strong>0.64 GJ/m²</strong>, yet buildings still produced <strong>83 megatonnes</strong> of carbon-dioxide equivalent in 2023, equal to <strong>12%</strong> of national greenhouse-gas emissions, with more than <strong>96%</strong> of operating emissions tied to space and water heating from fossil-fuel equipment, per the <a href=\"https://www.canada.ca/en/services/environment/weather/climatechange/climate-plan/climate-plan-overview/emissions-reduction-2030/2025-progress-report.html\">2030 emissions reduction progress report</a>. Aggregate improvement doesn&#39;t prove anything happened in your building. Metered data does.</p>\n<p>Reading the physical meter correctly still matters at the very start of the chain, and this <a href=\"https://advoltageelectrical.com.au/blog/how-to-read-an-electricity-meter/\">guide from AdVoltage Electrical</a> walks through dials, digital displays and the register multipliers that trip people up. If billing and allocation are your next step, this walkthrough on <a href=\"https://www.axismeter.com/blog/how-to-bill-tenants-for-utilities\">how to bill tenants for utilities</a> covers the allocation decisions that sit on top of clean reads.</p>\n<p>Here&#39;s the monthly check worth adopting. Add all suite meters and the common-area meter together and compare the total to the main utility bill. If the gap exceeds the tolerance your provider states, you have a mapping or metering fault to fix before the next billing cycle, not after.</p>\n<p>And if you want to see how a physical read becomes a number on a screen, this short walkthrough is a useful primer:</p>\n<iframe width=\"100%\" style=\"aspect-ratio: 16 / 9;\" src=\"https://www.youtube.com/embed/WQ5eXggsDp0\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" allowfullscreen></iframe>\n\n<p><a id=\"reading-consumption-data-without-being-misled\"></a></p>\n<h2>Reading Consumption Data Without Being Misled</h2>\n<p>Here&#39;s the trap that catches experienced operators. Consumption falls year over year, everyone credits the new boiler, and nobody checks that the winter was mild or that two suites sat empty for four months. The number is real. The conclusion is wrong.</p>\n<p>Normalisation is the fix, and it has three parts. Divide use by floor area so buildings of different sizes compare. Adjust for weather so a cold February doesn&#39;t read as a fault. Account for occupancy and operating hours so a half-empty building doesn&#39;t look efficient.</p>\n<p><img src=\"https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/b22e6de4-730f-4505-b452-abc2a6b9d4eb/energy-monitoring-energy-dashboard.jpg\" alt=\"A technician points at an energy dashboard display showing building consumption data in an utility room.\"></p>\n<p>Canada&#39;s ENERGY STAR Portfolio Manager is the standard framework for this work. It tracks whole-building energy and water consumption, accepts automated utility-data uploads, and compares performance against Canadian benchmarks. NRCan&#39;s Canadian adaptation uses Canadian weather data, postal codes, metric units and emissions factors, and it builds on actual building-energy data rather than static engineering assumptions, as described in the <a href=\"https://natural-resources.canada.ca/energy-efficiency/energy-star/energy-benchmarking-energy-starr-portfolio-managerr\">Natural Resources Canada Portfolio Manager overview</a>. It also provides Canadian <strong>1 to 100 ENERGY STAR scores</strong> for eligible building types and median energy-use intensities for <strong>more than 80 building types</strong>.</p>\n<table>\n<thead>\n<tr>\n<th>Metric</th>\n<th>What it tells you</th>\n<th>Common misreading</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Energy use intensity</td>\n<td>Use per unit of floor area</td>\n<td>Ignores changes in occupancy</td>\n</tr>\n<tr>\n<td>Weather-normalized change</td>\n<td>Efficiency change after climate adjustment</td>\n<td>Skipping normalization credits or blames the weather</td>\n</tr>\n<tr>\n<td>ENERGY STAR score (1 to 100)</td>\n<td>Rank among eligible building types</td>\n<td>Only valid for matching building types</td>\n</tr>\n<tr>\n<td>Median energy-use intensity</td>\n<td>Peer reference for 80+ building types</td>\n<td>A median is a benchmark, not a target</td>\n</tr>\n<tr>\n<td>Overnight baseload</td>\n<td>Use when occupancy is low</td>\n<td>Ignored, though it often reveals waste</td>\n</tr>\n</tbody></table>\n<p>The distinction between a benchmark and a target matters more than it sounds. A median tells you where the middle of the peer group sits. It says nothing about what your building should achieve given its age, envelope and heating system. Treating the median as a goal produces either complacency in an old building or unrealistic budgets in a new one.</p>\n<p>Overnight baseload deserves its own attention. Consumption that stays flat between midnight and 5 a.m., when the building is nearly empty, usually traces back to ventilation running on a schedule nobody updated, domestic hot water recirculation, circulation pumps, or corridor lighting on a manual switch. These are the cheapest findings in monitoring, because they&#39;re persistent and they don&#39;t need a capital project.</p>\n<blockquote>\n<p><strong>Practical rule:</strong> Investigate a building when its normalized intensity sits well above its peers and stays there across two or more reporting periods. One bad month is weather. Three is a system.</p>\n</blockquote>\n<p><a id=\"privacy-rules-for-tenant-and-building-data\"></a></p>\n<h2>Privacy Rules for Tenant and Building Data</h2>\n<p>Most monitoring advice skips the awkward part. In many Canadian buildings, tenants hold their own utility accounts, which means the owner may not have resident-level data at all, and in some cases shouldn&#39;t.</p>\n<p>Three datasets get confused constantly, and they carry different rules:</p>\n<ul>\n<li><strong>Unit-level data.</strong> Used for billing a specific suite and answering that tenant&#39;s questions. The most sensitive category, and the one with the narrowest legitimate use.</li>\n<li><strong>Anonymized portfolio data.</strong> Used internally to compare buildings against each other. No individual unit is identifiable.</li>\n<li><strong>Whole-building gross consumption.</strong> The aggregate figure used for benchmarking and disclosure.</li>\n</ul>\n<p>Federal guidance on building performance data recommends rolling all meters and service points into a complete gross-consumption figure and using tenant-count thresholds to protect confidentiality, with properties below the threshold potentially requiring written or electronic tenant consent before aggregate data is released, as set out in <a href=\"https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/building-energy-efficiency/existing-buildings/data-access-building-performance-standards.html\">Canada&#39;s guidance on data access for building performance standards</a>.</p>\n<p>Ontario is where this is moving fastest. The OEB approved expanded third-party access to de-identified smart-meter data for Canadian-status non-governmental entities, with access requests charged at <strong>$145 per hour</strong>. Expanded access does not solve authorisation, data matching, meter roll-up or governance. Someone still has to decide what may be requested, by whom, and how submeter records get reconciled with utility records.</p>\n<blockquote>\n<p>More granular monitoring isn&#39;t automatically better. For benchmarking, a carefully governed aggregate dataset is often more useful and legally safer than resident-level visibility.</p>\n</blockquote>\n<p>Four steps, in order. Identify which of the three datasets the task needs. Check the tenant-count threshold that applies. Obtain consent where it&#39;s required. Aggregate before anything leaves the building. Ontario&#39;s smart-meter repository processes data from more than <strong>5.4 million meters</strong> daily, but scale doesn&#39;t do the property-level governance work for you.</p>\n<p><a id=\"turning-alerts-into-action-before-damage-spreads\"></a></p>\n<h2>Turning Alerts into Action Before Damage Spreads</h2>\n<p>A granular system with no responsible responder delivers less value than a simple system tied to maintenance staff and a written escalation path. That sentence is the whole section in miniature, and it&#39;s the part most monitoring projects skip.</p>\n<table>\n<thead>\n<tr>\n<th>Alert type</th>\n<th>Best for</th>\n<th>Main risk</th>\n<th>Who responds</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Threshold alert</td>\n<td>Sudden high flow or load</td>\n<td>Overnight false alarms</td>\n<td>Maintenance on call</td>\n</tr>\n<tr>\n<td>Anomaly detection</td>\n<td>Slow leaks and drift from baseline</td>\n<td>Needs a clean baseline first</td>\n<td>Property manager reviews daily</td>\n</tr>\n<tr>\n<td>After-hours rule</td>\n<td>Continuous overnight flow</td>\n<td>Alert fatigue if set too broadly</td>\n<td>Emergency contractor</td>\n</tr>\n<tr>\n<td>Confirmed shutoff workflow</td>\n<td>Active water leak</td>\n<td>Wrong shutoff disrupts tenants</td>\n<td>Trained staff with shutoff authority</td>\n</tr>\n</tbody></table>\n<p>Data availability is no longer the constraint. Ontario&#39;s smart-meter infrastructure achieved at least <strong>98.23% service-level performance</strong> for meter reads in the first quarter of 2026, according to the <a href=\"https://oeb.ca/sites/default/files/Quarterly%20SME%20MDMR%20Report%20-%20Issue%2051.0%20-%20April%2030%202026_FINAL.pdf\">Ontario Energy Board&#39;s quarterly meter data report</a>. The unresolved question is what owners do with the data once it arrives.</p>\n<p><a id=\"build-the-acknowledgement-path\"></a></p>\n<h3>Build the acknowledgement path</h3>\n<p>Name the person who receives each alert class. Set the time allowed to acknowledge it. Define the step that happens if nobody does, which usually means escalating to a second name and then to a contractor.</p>\n<p>Thresholds come from your building&#39;s own overnight baseline, not a generic number copied from a vendor template. A building that normally draws a steady trickle at 2 a.m. needs a threshold anchored to that figure, or every alert will be noise.</p>\n<p><img src=\"https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/1e42468c-84f7-486b-8831-87b5a36df924/energy-monitoring-alert-checklist.jpg\" alt=\"A checklist infographic illustrating steps to take when receiving property alerts to prevent costly damage and disruption.\"></p>\n<p>Review false positives monthly and tighten the rule that produced them. Four outcomes tell you whether any of this works: time to acknowledgement, false-positive rate, avoided consumption, and avoided damage. Monitoring frequency on its own is not a success metric.</p>\n<p>Ontario adds a compliance layer. Licensed unit-submeter providers must meet the OEB Unit Sub-Metering Code&#39;s minimum conditions and standards, and billing data has to stay accurate and auditable throughout. A dashboard that produces a confident-looking number nobody can defend is a liability, not a control.</p>\n<blockquote>\n<p><strong>Adopt this checklist:</strong> define your alert classes, name one responder per class, set the escalation timing, then measure those four outcomes for a quarter before judging the system.</p>\n</blockquote>\n<p><a id=\"choosing-a-monitoring-setup-for-your-property\"></a></p>\n<h2>Choosing a Monitoring Setup for Your Property</h2>\n<p>Start with an audit, not a purchase. Five items, and any provider can be scored against the same five.</p>\n<ol>\n<li><strong>Every load is listed.</strong> Electricity, gas, water and thermal, with the loads your building carries rather than the ones a brochure covers.</li>\n<li><strong>Common areas are metered separately from suites.</strong> If this isn&#39;t confirmed in writing, allocation will be wrong from month one.</li>\n<li><strong>Each alert class has a named person and an escalation time.</strong> Include the second name, because the first one goes on holiday.</li>\n<li><strong>The provider&#39;s licence and jurisdiction are confirmed.</strong> For Ontario electricity unit submetering, that means an Ontario Energy Board unit sub-meter provider licence and compliance with the OEB Unit Sub-Metering Code.</li>\n<li><strong>Billing accuracy, maintenance and meter replacement have an owner.</strong> Ask who replaces a failed meter in year nine and who pays for it.</li>\n</ol>\n<p>Item five is also where the destination of the data belongs. Confirm that the monitoring layer will feed your <a href=\"https://www.axismeter.com/blog/building-management-system\">building management system</a> rather than sit in a separate dashboard nobody opens.</p>\n<p>One option to compare against that list is Axis Meter Solutions, which provides end-to-end utility submetering across the US and Canada, from equipment and installation to billing and compliance, and handles monitoring and maintenance after the meters go live. Axis Meter Solutions Inc. holds Ontario Energy Board unit sub-meter provider licence <strong>ES-2022-0268</strong> for electricity unit submetering in Ontario. Score it against the same five items as everyone else.</p>\n<blockquote>\n<p><strong>This week:</strong> finish the load list and the common-area check, then request proposals and score each one against the five items. The list is what turns a sales conversation into a specification.</p>\n</blockquote>\n<hr>\n<p>When the load list is done and you want one provider to carry it from design through billing and ongoing service, Axis Meter Solutions delivers full-service utility submetering for multi-family, condominium, mixed-use and commercial properties across Canada and the United States, covering electricity, water, gas and thermal metering plus common-area separation and leak detection. Every program is built around mapped, validated reads and reporting you can put in front of an owner or a tenant. Visit <a href=\"https://axismeter.com\">Axis Meter Solutions</a> to start with a metering plan for your property.</p>",
+  "tags": [
+    "energy monitoring",
+    "submetering",
+    "smart meter data",
+    "building energy management",
+    "utility cost tracking"
+  ],
+  "title": "Energy Monitoring Explained: Cut Costs, Settle Disputes",
+  "updatedAt": "2026-12-08T09:11:53.566Z"
+}

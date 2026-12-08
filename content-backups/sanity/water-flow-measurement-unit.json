@@ -1,0 +1,4048 @@
+{
+  "_createdAt": "2026-12-08T08:59:38Z",
+  "_id": "outrank-4685e175-0e6f-4c5a-aa2b-e4a88d3184d5",
+  "_rev": "prP2nxqajCfzoJW8FfPhBG",
+  "_type": "blogPost",
+  "_updatedAt": "2026-12-08T08:59:38Z",
+  "author": "Axis Meter Solutions",
+  "body": [
+    {
+      "_key": "11a1a2aceed0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "748b3efbe958",
+          "_type": "span",
+          "marks": [],
+          "text": "Read the specification sheet for a residential water meter and you'll find a figure like 4.0 m³/h. Read the bill for the same suite and you'll find a figure like 12 m³. Both numbers describe water passing through one pipe, and neither converts into the other without a period of time attached, which is where most confusion about a water flow measurement unit begins."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1ee92f881894",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "eefdab332e32",
+          "_type": "span",
+          "marks": [],
+          "text": "The usual unit charts answer half the question. They tell you that m³/h is a rate and m³ is a volume, then stop. They say nothing about the flow range over which a meter can register water, which is the part that decides whether a trickle from a failing toilet valve ever reaches a bill or a leak alert."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "fac89bb4161b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8523c5476523",
+          "_type": "span",
+          "marks": [],
+          "text": "So this walkthrough covers both halves. Units first, then the rating terms printed beside them, then the sizing decisions that connect the two."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5c4df3b4ca91",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d7b559f67fa5",
+          "_type": "span",
+          "marks": [],
+          "text": "Table of Contents"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "9f7c161020bb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4efab731902f",
+          "_type": "span",
+          "marks": [
+            "0cd4d7296453"
+          ],
+          "text": "Water Flow Units at a Glance"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "0cd4d7296453",
+          "_type": "link",
+          "href": "#water-flow-units-at-a-glance"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "8c30e476415f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "38b0d35270e0",
+          "_type": "span",
+          "marks": [
+            "df12ae9ec7ab"
+          ],
+          "text": "Why Flow Rate and Volume Are Different Measures"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "df12ae9ec7ab",
+          "_type": "link",
+          "href": "#why-flow-rate-and-volume-are-different-measures"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "54694dbfb9a8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0f03525cd673",
+          "_type": "span",
+          "marks": [
+            "3a4c4fcf3555"
+          ],
+          "text": "One Tap, Two Numbers"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "3a4c4fcf3555",
+          "_type": "link",
+          "href": "#one-tap-two-numbers"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "020fc9374e25",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ef660b8fc459",
+          "_type": "span",
+          "marks": [
+            "e1ee3c83a532"
+          ],
+          "text": "A Test You Can Apply at the Register"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "e1ee3c83a532",
+          "_type": "link",
+          "href": "#a-test-you-can-apply-at-the-register"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "239d973d3848",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "bea72953a0f8",
+          "_type": "span",
+          "marks": [
+            "5073eb5ca7b8"
+          ],
+          "text": "Converting Between Flow Units"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "5073eb5ca7b8",
+          "_type": "link",
+          "href": "#converting-between-flow-units"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "b24815c55684",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "954e7d4fa6ed",
+          "_type": "span",
+          "marks": [
+            "1e767dead629"
+          ],
+          "text": "Two Worked Examples"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "1e767dead629",
+          "_type": "link",
+          "href": "#two-worked-examples"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "d90ac47c3c11",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "702cb9246fc4",
+          "_type": "span",
+          "marks": [
+            "f0d6b20b5203"
+          ],
+          "text": "The factor people swap"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "f0d6b20b5203",
+          "_type": "link",
+          "href": "#the-factor-people-swap"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "b4eb5266291f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4facb3ee56f4",
+          "_type": "span",
+          "marks": [
+            "70b4544d7907"
+          ],
+          "text": "Common Unit Mix-Ups and How to Avoid Them"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "70b4544d7907",
+          "_type": "link",
+          "href": "#common-unit-mix-ups-and-how-to-avoid-them"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "959d6be62e04",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f85171b44959",
+          "_type": "span",
+          "marks": [
+            "1fd90d2d09df"
+          ],
+          "text": "Units Water Meters Use for Billing"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "1fd90d2d09df",
+          "_type": "link",
+          "href": "#units-water-meters-use-for-billing"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "9d4c14ed6936",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9235d4a33a22",
+          "_type": "span",
+          "marks": [
+            "f83b1715d180"
+          ],
+          "text": "How a Bill Is Calculated"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "f83b1715d180",
+          "_type": "link",
+          "href": "#how-a-bill-is-calculated"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "93016f72f989",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9dd885275f01",
+          "_type": "span",
+          "marks": [
+            "1da079f0585f"
+          ],
+          "text": "Flow Ratings and Low-Flow Sensitivity"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "1da079f0585f",
+          "_type": "link",
+          "href": "#flow-ratings-and-low-flow-sensitivity"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "2a707de2f09f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e6d1d860c351",
+          "_type": "span",
+          "marks": [
+            "6bd7967219cb"
+          ],
+          "text": "Why a Bigger Meter Isn't Better"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "6bd7967219cb",
+          "_type": "link",
+          "href": "#why-a-bigger-meter-isnt-better"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "d1666c8e5c61",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5d91d3abdfbb",
+          "_type": "span",
+          "marks": [
+            "b63712a20a08"
+          ],
+          "text": "Choosing a Meter Size for Your Flow Range"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "b63712a20a08",
+          "_type": "link",
+          "href": "#choosing-a-meter-size-for-your-flow-range"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "7151778d76d1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "457ca0d50762",
+          "_type": "span",
+          "marks": [
+            "da53f15753b6"
+          ],
+          "text": "Oversizing and Undersizing in Practice"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "da53f15753b6",
+          "_type": "link",
+          "href": "#oversizing-and-undersizing-in-practice"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "72d34ac00824",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e034169ced22",
+          "_type": "span",
+          "marks": [
+            "08afc097da4d"
+          ],
+          "text": "Local Rules and Site Survey Before Purchase"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "08afc097da4d",
+          "_type": "link",
+          "href": "#local-rules-and-site-survey-before-purchase"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "74038d258d9f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4ef7bd6a8ab1",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b14dbe1476df",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "90d7094b6468",
+          "_type": "span",
+          "marks": [],
+          "text": "Water Flow Units at a Glance"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "6c220e49ac27",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "513c3e0caf3a",
+          "_type": "span",
+          "marks": [],
+          "text": "The table below covers every unit you'll meet on a Canadian meter face, a pump curve, a fixture spec sheet or a utility bill. None of it is exotic. The confusion comes from reading across rows."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ea2f702ec41f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3d78335daf49",
+          "_type": "span",
+          "marks": [],
+          "text": "Unit"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "df15796407e1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0aa239555ed8",
+          "_type": "span",
+          "marks": [],
+          "text": "Symbol"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d182a30b9030",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3ab750d7d072",
+          "_type": "span",
+          "marks": [],
+          "text": "Measures"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c253e393dc8d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "667a2b4e8e24",
+          "_type": "span",
+          "marks": [],
+          "text": "Typical use"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6271df3fe94f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "09f3a3a14db5",
+          "_type": "span",
+          "marks": [],
+          "text": "Litres per second"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2a6cc9479c5f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0024eee5e530",
+          "_type": "span",
+          "marks": [],
+          "text": "L/s"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5c32a893b215",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7c6f49d273c0",
+          "_type": "span",
+          "marks": [],
+          "text": "Rate"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ee5afda76f33",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "29d6d12e3776",
+          "_type": "span",
+          "marks": [],
+          "text": "Pipe sizing and pump output"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f3f0319189b5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3991520b9d4e",
+          "_type": "span",
+          "marks": [],
+          "text": "Litres per minute"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "250e13129132",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "55a1d074572f",
+          "_type": "span",
+          "marks": [],
+          "text": "L/min"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "54198e1ae0cf",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d07b1e9e357a",
+          "_type": "span",
+          "marks": [],
+          "text": "Rate"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7b1861d708f7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9feeca9411fe",
+          "_type": "span",
+          "marks": [],
+          "text": "Fixtures, appliances and submeter flow"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8b69ccf89bc2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "02c2dca79dba",
+          "_type": "span",
+          "marks": [],
+          "text": "Cubic metres per hour"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "21e6f048fc88",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4ff54d731cd6",
+          "_type": "span",
+          "marks": [],
+          "text": "m³/h"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e03cf2f9bf08",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1de2e122ea59",
+          "_type": "span",
+          "marks": [],
+          "text": "Rate"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "74665b15e856",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "869d2903148c",
+          "_type": "span",
+          "marks": [],
+          "text": "Commercial and large water meters"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7764ca41fdd3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f2ec8986f8a9",
+          "_type": "span",
+          "marks": [],
+          "text": "Cubic metres per second"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d8e84a6017d8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c35830c1322d",
+          "_type": "span",
+          "marks": [],
+          "text": "m³/s"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "89b2060fbafe",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3bac31bd1a6e",
+          "_type": "span",
+          "marks": [],
+          "text": "Rate"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0ae3339d662b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1f949e64457b",
+          "_type": "span",
+          "marks": [],
+          "text": "Rivers, streams and watershed discharge"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ef3d106bfc76",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "65808d2e3102",
+          "_type": "span",
+          "marks": [],
+          "text": "US gallons per minute"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "87ae5aa28df6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1085c1ae06c7",
+          "_type": "span",
+          "marks": [],
+          "text": "gpm"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "dd1bbe92927c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "059edddd13af",
+          "_type": "span",
+          "marks": [],
+          "text": "Rate"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "599c8f57a0f4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "dc304b8e5150",
+          "_type": "span",
+          "marks": [],
+          "text": "North American pump and pipe specs"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "75c9ed6ab276",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "282630e6202f",
+          "_type": "span",
+          "marks": [],
+          "text": "Cubic feet per second"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "917da8f0559b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "212fb722b3cc",
+          "_type": "span",
+          "marks": [],
+          "text": "ft³/s"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0c584049f034",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e636f6985873",
+          "_type": "span",
+          "marks": [],
+          "text": "Rate"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "aaf90ff3f2c4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e4a61eca23eb",
+          "_type": "span",
+          "marks": [],
+          "text": "Open channels and river gauging"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b9949837c550",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "83a205ffa79d",
+          "_type": "span",
+          "marks": [],
+          "text": "Cubic metres"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "feaea0d5687b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3034586da1d3",
+          "_type": "span",
+          "marks": [],
+          "text": "m³"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "133eac2885a4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9ea076ffa96a",
+          "_type": "span",
+          "marks": [],
+          "text": "Volume"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1e4bc9e50191",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6da6fc4bc03b",
+          "_type": "span",
+          "marks": [],
+          "text": "Municipal and building billing"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "cbd3262b0876",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7011ee35dfa1",
+          "_type": "span",
+          "marks": [],
+          "text": "Litres"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a4d67c93f2ef",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "927c6e092f1c",
+          "_type": "span",
+          "marks": [],
+          "text": "L"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "476465507ff7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "486dcc889746",
+          "_type": "span",
+          "marks": [],
+          "text": "Volume"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5db090f4a854",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2cc1e7369575",
+          "_type": "span",
+          "marks": [],
+          "text": "Residential use and per-person consumption"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "79a100fc8e76",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "84f8668a870e",
+          "_type": "span",
+          "marks": [],
+          "text": "Two rules cover the whole table. A "
+        },
+        {
+          "_key": "4079a35b4ce3",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "rate"
+        },
+        {
+          "_key": "e7bd56d235a6",
+          "_type": "span",
+          "marks": [],
+          "text": " always carries a time unit, whether that's a second, a minute or an hour. A "
+        },
+        {
+          "_key": "c1a27f20c463",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "volume"
+        },
+        {
+          "_key": "ab1e378f3816",
+          "_type": "span",
+          "marks": [],
+          "text": " never does, because it's a quantity that has already accumulated and stopped."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6b4e3ae2d619",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e893fec667bc",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Litres per second"
+        },
+        {
+          "_key": "1ce137d1c557",
+          "_type": "span",
+          "marks": [],
+          "text": " and "
+        },
+        {
+          "_key": "f09f265455ab",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "cubic metres per hour"
+        },
+        {
+          "_key": "158fccd07d2f",
+          "_type": "span",
+          "marks": [],
+          "text": " describe the same kind of thing at different scales, and both suit pipework. L/s fits distribution mains, booster sets and fire-flow calculations, where values sit in the low single digits. m³/h fits larger building services and commercial meter faces, where the same flow reads as a number three point six times bigger. That factor of 3.6 is the single most useful relationship in the table, and it comes back later."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a89078a90c2a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "377c4b557de1",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Litres per minute"
+        },
+        {
+          "_key": "3f313eb4c0c6",
+          "_type": "span",
+          "marks": [],
+          "text": " belongs to the things inside a building. A showerhead, a kitchen tap, a dishwasher fill valve and a suite submeter all read comfortably in L/min, because the values land between about 2 and 30."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8c8b0bc49de1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4e20c9018bf3",
+          "_type": "span",
+          "marks": [],
+          "text": "Imperial units still appear on North American equipment. "
+        },
+        {
+          "_key": "f5632892aee7",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "US gallons per minute"
+        },
+        {
+          "_key": "4bb3f0dc8a03",
+          "_type": "span",
+          "marks": [],
+          "text": " shows up on pump curves and pipe specifications imported from the United States, and "
+        },
+        {
+          "_key": "f87ee9b4aa24",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "cubic feet per second"
+        },
+        {
+          "_key": "dfc5a6684352",
+          "_type": "span",
+          "marks": [],
+          "text": " remains the language of open-channel and river gauging. "
+        },
+        {
+          "_key": "b50d5234cc9d",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Cubic metres"
+        },
+        {
+          "_key": "12dd19649333",
+          "_type": "span",
+          "marks": [],
+          "text": " and "
+        },
+        {
+          "_key": "1b191f9d7755",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "litres"
+        },
+        {
+          "_key": "cf1880564e9d",
+          "_type": "span",
+          "marks": [],
+          "text": " are the volumes you'll see on a utility bill or a per-person consumption figure."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "659100904698",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e954ce111516",
+          "_type": "span",
+          "marks": [],
+          "text": "Here's how to use the table. Find the unit printed on the meter or the specification sheet, match it to a row, then decide whether the value is a rate or a volume before you compare it with anything else. Comparing a 4.0 m³/h rating against a 12 m³ bill isn't a comparison at all, and it's the most common mistake in the whole subject."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ccfc6014dd1a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2956c4e15a0d",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7a0fc1b77848",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4ad0009ea409",
+          "_type": "span",
+          "marks": [],
+          "text": "Why Flow Rate and Volume Are Different Measures"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "04a4fd9848bf",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9cb12537ea6f",
+          "_type": "span",
+          "marks": [],
+          "text": "The distinction is easier to see as a picture than as a definition."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "456a9e66c348",
+      "_type": "externalImage",
+      "alt": "A diagram illustrating how flow rate and time are integrated to calculate the accumulated total volume.",
+      "url": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/f9c7cf20-902a-43d8-b9c1-dd45e84e8602/water-flow-measurement-unit-flow-rate.jpg"
+    },
+    {
+      "_key": "2d397e4916db",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ec32682f521c",
+          "_type": "span",
+          "marks": [],
+          "text": "A "
+        },
+        {
+          "_key": "68c5e945f0dd",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "flow rate"
+        },
+        {
+          "_key": "cfd3cabe2bdb",
+          "_type": "span",
+          "marks": [],
+          "text": " is a quantity per unit of time. Six litres per minute, two cubic metres per hour, forty litres per second. It describes how fast water is moving at the moment you look."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "bd1e5719e52a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3f291044004b",
+          "_type": "span",
+          "marks": [],
+          "text": "A "
+        },
+        {
+          "_key": "0b396d123485",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "volume"
+        },
+        {
+          "_key": "9694011d513b",
+          "_type": "span",
+          "marks": [],
+          "text": " is an accumulated quantity. Sixty litres, twelve cubic metres, 2,196 million cubic metres. It describes how much water has already gone past."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f1e1d9ee9475",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "23ae908981a7",
+          "_type": "span",
+          "marks": [],
+          "text": "A water meter measures the first and reports the second. Inside the device, a rotor, a piston or an ultrasonic path produces pulses proportional to flow, and the register adds those pulses over time. That integration step is the whole reason a meter can sit on a pipe for a year and hand you a number you can invoice."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "885084f1850a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "593cb6f564b1",
+          "_type": "span",
+          "marks": [],
+          "text": "Environment and Climate Change Canada's "
+        },
+        {
+          "_key": "574867e43946",
+          "_type": "span",
+          "marks": [
+            "cfcd30e20041"
+          ],
+          "text": "Canada Water Act reporting on hydrometric monitoring"
+        },
+        {
+          "_key": "1fe1ac40445e",
+          "_type": "span",
+          "marks": [],
+          "text": " shows the split in practice, with cubic metres per second used for rivers, streams and national hydrometric monitoring, while cubic metres and litres per day carry municipal and residential consumption. The unit follows the application, and the application decides which one makes sense."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "cfcd30e20041",
+          "_type": "link",
+          "href": "https://www.canada.ca/en/environment-climate-change/services/water-overview/publications/canada-water-act-2023-2024.html"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "5d333b0612b9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a688dcb23736",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6fba4e9bdff2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a09a826ac229",
+          "_type": "span",
+          "marks": [],
+          "text": "One Tap, Two Numbers"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "ec1efa5aa2ad",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1814debc3ab0",
+          "_type": "span",
+          "marks": [],
+          "text": "Say a kitchen tap runs at 6 L/min for 10 minutes. Multiply rate by time and you get 6 × 10 = "
+        },
+        {
+          "_key": "8bb0c4eeac0a",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "60 litres"
+        },
+        {
+          "_key": "91d72311d9bb",
+          "_type": "span",
+          "marks": [],
+          "text": "."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "308d04ed1ec2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8bbcc75abf9a",
+          "_type": "span",
+          "marks": [],
+          "text": "Run the same tap for an hour a day and the register keeps climbing all month."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "90d363018f2d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5f1192b89344",
+          "_type": "span",
+          "marks": [],
+          "text": "Nothing changed about the tap. The rate stayed at 6 L/min the entire time. Only the time period grew, and the volume grew with it."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ef5afd0f37e7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "34daff2d67fc",
+          "_type": "span",
+          "marks": [],
+          "text": "This is why a display showing L/min and a bill showing m³ describe the same water at different time scales. A meter that scrolls through both isn't giving you two measurements. It's showing you the instantaneous rate on one screen and the integrated total on another."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7874b401d3ef",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "df4d389a9a0a",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3b387c3ce88f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1592a4d5d496",
+          "_type": "span",
+          "marks": [],
+          "text": "A Test You Can Apply at the Register"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "1ca61191c21d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f8c6736eb4b6",
+          "_type": "span",
+          "marks": [],
+          "text": "Look at the unit. If it contains a time term, second, minute or hour, it's a rate. If it doesn't, it's a volume."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6f839f8bcbb0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d426205dbff4",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Practical rule:"
+        },
+        {
+          "_key": "4315fe8bbbc0",
+          "_type": "span",
+          "marks": [],
+          "text": " a rate answers \"how fast right now\" and a volume answers \"how much so far.\" Never substitute one for the other in a billing dispute, a leak review or a sizing calculation, because the answer will be wrong by whatever time period you silently assumed."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "afbdb0803257",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0df43db592ac",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6a26909ea2e8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "059feab1fcd2",
+          "_type": "span",
+          "marks": [],
+          "text": "Converting Between Flow Units"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "8b59b0298a65",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "155745005d04",
+          "_type": "span",
+          "marks": [],
+          "text": "The unit tells you what a number measures. Q1 and Q3 tell you whether the meter will register the flows that matter for billing and leak detection. Convert first, then set the result beside those two ratings. A correct factor on the wrong rating still picks the wrong meter."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c5e9215d51c1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "40ef97737e10",
+          "_type": "span",
+          "marks": [],
+          "text": "Slips usually come from the time base, not the multiplication. The table holds the factors. The four steps keep each factor on the unit it was built for."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c5d2aa60c662",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "fb97d6ad507c",
+          "_type": "span",
+          "marks": [],
+          "text": "From"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "00c50f3214e9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b27e1d796f9b",
+          "_type": "span",
+          "marks": [],
+          "text": "To"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2d05508c1c3d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6dab1f750fa4",
+          "_type": "span",
+          "marks": [],
+          "text": "Multiply by"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f5a3fba2c0b0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4c0ad7b0cfc1",
+          "_type": "span",
+          "marks": [],
+          "text": "L/s"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "73aa8e196dc0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4057bc7a1518",
+          "_type": "span",
+          "marks": [],
+          "text": "L/min"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "644b1dee85b7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0048f737d497",
+          "_type": "span",
+          "marks": [],
+          "text": "60"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1ad6be110fb1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c46dd3ae1d52",
+          "_type": "span",
+          "marks": [],
+          "text": "L/s"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "138cfe0e6cfc",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "bd968616a448",
+          "_type": "span",
+          "marks": [],
+          "text": "m³/h"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a7b7bf38a48a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8586f06c9f3e",
+          "_type": "span",
+          "marks": [],
+          "text": "3.6"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2abc404603d8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "137434f1fe26",
+          "_type": "span",
+          "marks": [],
+          "text": "L/min"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ff61d813a5c4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "018d346c5e6c",
+          "_type": "span",
+          "marks": [],
+          "text": "m³/h"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2401c4fe178d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5634db29666a",
+          "_type": "span",
+          "marks": [],
+          "text": "0.06"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "dd3cca02faa5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "78c5e11ed14c",
+          "_type": "span",
+          "marks": [],
+          "text": "m³/h"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7418f66b52f1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "241bc1084b41",
+          "_type": "span",
+          "marks": [],
+          "text": "L/min"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1f3f5f43dfec",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ee341d1d495f",
+          "_type": "span",
+          "marks": [],
+          "text": "16.67"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2eb88fb2e852",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "bd116cb8c8d8",
+          "_type": "span",
+          "marks": [],
+          "text": "US gpm"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "88b324f10849",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e2d70dea3045",
+          "_type": "span",
+          "marks": [],
+          "text": "L/min"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b8b55d540bd7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2a5801da6176",
+          "_type": "span",
+          "marks": [],
+          "text": "3.785"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e1e33473e21f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1d81ce60525a",
+          "_type": "span",
+          "marks": [],
+          "text": "US gpm"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ca6f6f18a114",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aca6deaa98ee",
+          "_type": "span",
+          "marks": [],
+          "text": "m³/h"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7199a865b38f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "23b2a389b931",
+          "_type": "span",
+          "marks": [],
+          "text": "0.2271"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "60533d2710ac",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1ee38cf1842c",
+          "_type": "span",
+          "marks": [],
+          "text": "ft³/s"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "67090d5854b4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ef6800a078df",
+          "_type": "span",
+          "marks": [],
+          "text": "L/s"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "14d07c2027cf",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0cb463491a76",
+          "_type": "span",
+          "marks": [],
+          "text": "28.3168"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "cc5c7d2813bb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7a0eb2607357",
+          "_type": "span",
+          "marks": [],
+          "text": "m³/s"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d63f653fed33",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b13a60e01846",
+          "_type": "span",
+          "marks": [],
+          "text": "L/s"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1ba6fdf99a9f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4961872e6781",
+          "_type": "span",
+          "marks": [],
+          "text": "1,000"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5ff8f4668fce",
+      "_type": "externalImage",
+      "alt": "An educational infographic explaining the process of converting between different water flow units in a step-by-step format.",
+      "url": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/210dfb98-cd3b-4822-9f5a-94e0154af5d8/water-flow-measurement-unit-conversion-guide.jpg"
+    },
+    {
+      "_key": "2da62ce9f088",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "714048423bcb",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Name the source unit in full."
+        },
+        {
+          "_key": "0337343d00b4",
+          "_type": "span",
+          "marks": [],
+          "text": " Write the time base beside the number before you touch a factor. Two rates need one multiplication. A rate becomes a volume only after you state the seconds, minutes, or hours. No row in the table supplies that period."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e73898dceef6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ed3aa5ce2361",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Match the time base first."
+        },
+        {
+          "_key": "b2b5c14a387d",
+          "_type": "span",
+          "marks": [],
+          "text": " Divide litres per hour by 60 to reach litres per minute, or multiply to go the other way. Later factors then start from a unit you can sanity-check."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a2c5d0e250d1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "007cfaa13272",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Multiply, and leave the arithmetic visible."
+        },
+        {
+          "_key": "14d6d9cff60b",
+          "_type": "span",
+          "marks": [],
+          "text": " Write 45 × 0.2271 = 10.2195, not a bare 10.2. A shifted decimal is obvious only when the product is still on the page."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5c7026957601",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "756d06b4e80e",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Check the size against a familiar flow."
+        },
+        {
+          "_key": "ce9a1fca19e7",
+          "_type": "span",
+          "marks": [],
+          "text": " A household tap runs near 6 L/min, a garden hose near 15 to 20 L/min, and a small apartment building peaks in the low single digits of L/s. An answer a thousand times off means the time base moved."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9bddf3c255a1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "61212cc241a9",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "324f79b662c5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e3543188593b",
+          "_type": "span",
+          "marks": [],
+          "text": "Two Worked Examples"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "2589fb978263",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4c9559d6905f",
+          "_type": "span",
+          "marks": [],
+          "text": "A pump curve quoted at "
+        },
+        {
+          "_key": "0482d11de11e",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "45 gpm"
+        },
+        {
+          "_key": "1131f6e7ee23",
+          "_type": "span",
+          "marks": [],
+          "text": " has to sit beside a meter rated in m³/h."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "cb3c338afcb6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4257af139206",
+          "_type": "span",
+          "marks": [],
+          "text": "45 × 0.2271 = "
+        },
+        {
+          "_key": "892733be42f3",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "10.2195 m³/h"
+        },
+        {
+          "_key": "ae88a5f84101",
+          "_type": "span",
+          "marks": [],
+          "text": ", which rounds to "
+        },
+        {
+          "_key": "3f6ac835396e",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "10.22 m³/h"
+        },
+        {
+          "_key": "820e4e80560b",
+          "_type": "span",
+          "marks": [],
+          "text": "."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1c4568842d8a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "af7b861c0150",
+          "_type": "span",
+          "marks": [],
+          "text": "Use the other row as the check. One US gpm is 3.785 L/min, so 45 × 3.785 = "
+        },
+        {
+          "_key": "1622d8686c50",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "170.325 L/min"
+        },
+        {
+          "_key": "f04c74202f59",
+          "_type": "span",
+          "marks": [],
+          "text": ". Then 170.325 × 0.06 = "
+        },
+        {
+          "_key": "71fc00d95c5f",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "10.2195 m³/h"
+        },
+        {
+          "_key": "b7b002f0ef82",
+          "_type": "span",
+          "marks": [],
+          "text": ". Both routes give 10.22 m³/h. Calling that product 10.2 would match about 44.9 gpm, not the 45 gpm on the curve. Place 10.22 m³/h between Q1 and Q3: inside that band, the meter can register the flow; outside it, the rating, not the conversion, is the problem."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6516bf70e97e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a4a7dbf5a089",
+          "_type": "span",
+          "marks": [],
+          "text": "A valve that never quite seats can pass a steady "
+        },
+        {
+          "_key": "e5357e2e446e",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "3 L/h"
+        },
+        {
+          "_key": "53abf052ce69",
+          "_type": "span",
+          "marks": [],
+          "text": ". A year has 8,760 hours:"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6e542617c70c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f5f4b1d7cfda",
+          "_type": "span",
+          "marks": [],
+          "text": "3 × 8,760 = "
+        },
+        {
+          "_key": "2fe84bd721e9",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "26,280 litres"
+        },
+        {
+          "_key": "42febc5ac69f",
+          "_type": "span",
+          "marks": [],
+          "text": ", or "
+        },
+        {
+          "_key": "fa71cd0ed45c",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "26.28 m³"
+        },
+        {
+          "_key": "573a3358a32c",
+          "_type": "span",
+          "marks": [],
+          "text": "."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a2152cb55803",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6e2fcd59df9f",
+          "_type": "span",
+          "marks": [],
+          "text": "Divide by 60 and that trickle is 0.05 L/min. If Q1 is higher than 0.05 L/min, the register never moves, so the 26.28 m³ never reaches a bill or a leak review. The unit says what 0.05 measures. Q1 says whether the meter can see it."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7dd841983b13",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3963fe3ddc61",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "40a0f5af1ee6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d3a15909b02d",
+          "_type": "span",
+          "marks": [],
+          "text": "The factor people swap"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "6c077a4dcb3d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "27901edadd9f",
+          "_type": "span",
+          "marks": [],
+          "text": "One cubic metre is 1,000 litres. Across 60 minutes, 1 m³/h is 1,000 ÷ 60 = "
+        },
+        {
+          "_key": "fe1ca11720ab",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "16.67 L/min"
+        },
+        {
+          "_key": "79e2aee1ab8b",
+          "_type": "span",
+          "marks": [],
+          "text": ". The 60 counts the minutes only after the 1,000 litres are included. Using 60 alone, as if 1 m³/h were 60 L/min, overstates the flow by 60 ÷ 16.67, about 3.6 times."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ef281d1ce0c4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "71807404e381",
+          "_type": "span",
+          "marks": [],
+          "text": "A fast check: L/s multiplied by 3.6 should equal the same flow in m³/h. If it does not, the time base moved."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "e699127534f9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2760b9a89d99",
+          "_type": "span",
+          "marks": [],
+          "text": "Write the unit beside every number before you compare two meters, two spec sheets, or a meter and a bill. For imperial and metric volumes rather than rates, keep "
+        },
+        {
+          "_key": "a1a37ab1e88e",
+          "_type": "span",
+          "marks": [
+            "d8d07944e4f2"
+          ],
+          "text": "how cubic feet of water convert to gallons"
+        },
+        {
+          "_key": "bd7eae5c5537",
+          "_type": "span",
+          "marks": [],
+          "text": " next to this table."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "d8d07944e4f2",
+          "_type": "link",
+          "href": "https://www.axismeter.com/blog/cubic-feet-of-water-per-gallon"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "93c8737b2d99",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "821da60de9ed",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1366385d4daf",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "26f0acd0d26d",
+          "_type": "span",
+          "marks": [],
+          "text": "Common Unit Mix-Ups and How to Avoid Them"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "5571cf8b53e2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "65ec3b9d33e8",
+          "_type": "span",
+          "marks": [],
+          "text": "Each of these is a misreading rather than a maths problem, and each has a correct reading that takes seconds to apply."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e5a67ee6d7b6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1add73e0fb5f",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Litres per minute read as litres per hour."
+        },
+        {
+          "_key": "1596899bf38c",
+          "_type": "span",
+          "marks": [],
+          "text": " The same litre with a different time base, so 2.5 L/min equals 150 L/h while 2.5 L/h equals 0.042 L/min. The time-base step in the conversion procedure settles it before any factor is applied."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "4c2ae9c82115",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c10da3611509",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Gallons per minute read as gallons per hour."
+        },
+        {
+          "_key": "6e089670a4e3",
+          "_type": "span",
+          "marks": [],
+          "text": " One gpm equals 60 gallons per hour, so a meter or pump quoted in the wrong time base reads sixty times off. On a large irrigation or process load that error is measured in thousands of litres a day."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6505fabed185",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "86f5f34ec906",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "A rate compared with a volume."
+        },
+        {
+          "_key": "7f8e5d553ad6",
+          "_type": "span",
+          "marks": [],
+          "text": " Seeing m³/h on a spec sheet and m³ on a bill, then comparing the two numbers directly. Compare register differences over a stated period instead, which is the only like-for-like comparison available."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "82889fd7c341",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7a1d52825eae",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Q3 treated as average demand."
+        },
+        {
+          "_key": "51d13b43404e",
+          "_type": "span",
+          "marks": [],
+          "text": " The permanent flow rating is a ceiling for continuous operation, not a description of typical household use. Sizing to it as though it were an average leads to a meter far larger than the building needs."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "513f433e2561",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1d31b36e18e4",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "A displayed rate treated as the billed volume."
+        },
+        {
+          "_key": "0fc8a7a81acc",
+          "_type": "span",
+          "marks": [],
+          "text": " Some meters scroll both a live rate and a running total. The bill uses the total, and the rate screen is a diagnostic aid, not a billing figure."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "113a634e7ed7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d13b10a0d130",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Cubic metres per second read as cubic metres per hour."
+        },
+        {
+          "_key": "b5c0053f9bba",
+          "_type": "span",
+          "marks": [],
+          "text": " One m³/s is 3,600 m³/h. Watershed figures and building figures never belong on the same line, and the unit is what tells you which is which."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "72748d1a6fd2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7dc47f5d54a3",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Practical rule:"
+        },
+        {
+          "_key": "53b371d7eea6",
+          "_type": "span",
+          "marks": [],
+          "text": " write the time base next to every number before comparing two documents. A figure of 12 means nothing until it reads 12 m³ or 12 m³/h, and most disputes dissolve once the units are written down."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "9642359b067b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ed551892a2c8",
+          "_type": "span",
+          "marks": [],
+          "text": "The pattern behind all six is the same. A number without its unit is not a measurement, and a unit without its time base is not a rate."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8a36b1da0660",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "243de0831739",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f1446c4661e8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "cbf07e709539",
+          "_type": "span",
+          "marks": [],
+          "text": "Units Water Meters Use for Billing"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "e4b4030b42ef",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d42aeb59829d",
+          "_type": "span",
+          "marks": [],
+          "text": "Which figure on a water bill is the one that gets charged? Billing uses accumulated volume. In Canada that volume is usually "
+        },
+        {
+          "_key": "5b9809843ba0",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "cubic metres"
+        },
+        {
+          "_key": "ff50bfe01907",
+          "_type": "span",
+          "marks": [],
+          "text": ". Litres are kept for intensity, such as use per person per day."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "19ddbaa5588b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2976dd736927",
+          "_type": "span",
+          "marks": [],
+          "text": "Those two units answer different questions, the way a fuel receipt in litres is not the same statement as \"litres per 100 km.\" Cubic metres describe the total supplied, consumed, or allocated. Litres per person per day describe how intensively that water is being used. A utility plans with both. An owner comparing one building with another has to keep the same kind of figure on both sides, or a tank of water gets set next to a rate."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "53d9c582038f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "42edcbc5dd93",
+          "_type": "span",
+          "marks": [],
+          "text": "The register unit still does not tell you whether the meter could see the flows that matter. Read it beside the rating terms. "
+        },
+        {
+          "_key": "64cf363f41e7",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Q1"
+        },
+        {
+          "_key": "bceac03f8349",
+          "_type": "span",
+          "marks": [],
+          "text": " is the low end the meter is built to register, so continuous use below that floor can leave the suite and never become billed volume. "
+        },
+        {
+          "_key": "d05751148a25",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Q3"
+        },
+        {
+          "_key": "1f70677f1546",
+          "_type": "span",
+          "marks": [],
+          "text": " is the highest flow intended for continuous running, stated as a rate (often m³/h), while the invoice is a volume in m³. Same cubic metre, two different jobs: the unit says what the number measures, and Q1 and Q3 say whether the meter was even in range for billing and for leak detection."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ebc9c598d359",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0e97ff2cf37b",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b2bc02b032cc",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e0b54e1b53b4",
+          "_type": "span",
+          "marks": [],
+          "text": "How a Bill Is Calculated"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "6e6b106e410c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "048f81e18538",
+          "_type": "span",
+          "marks": [],
+          "text": "Take a suite using "
+        },
+        {
+          "_key": "ff464e0d8a05",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "0.5 m³ per day"
+        },
+        {
+          "_key": "ea749d4cc3d3",
+          "_type": "span",
+          "marks": [],
+          "text": ". The meter does not measure 0.5 m³/day as a rate. It adds volume. Over 365 days the register difference is 0.5 × 365 = "
+        },
+        {
+          "_key": "7e6cb5eb777f",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "182.5 m³"
+        },
+        {
+          "_key": "e5e17391a74c",
+          "_type": "span",
+          "marks": [],
+          "text": ". Divide that period total by the days between readings and the daily figure comes back. Change the day count and the daily average moves even when consumption does not."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "020ec0a00a64",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "bc4fe791fc14",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Confirm the register unit."
+        },
+        {
+          "_key": "3752dd7c1a88",
+          "_type": "span",
+          "marks": [],
+          "text": " A face in litres and a bill in cubic metres differ by a factor of 1,000. Note any multiplier printed on the dial before you subtract."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "4c227b8eb927",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3ad0291ed44f",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Note the reading date."
+        },
+        {
+          "_key": "ff1f3464b009",
+          "_type": "span",
+          "marks": [],
+          "text": " A 28-day cycle and a 31-day cycle turn the same volume into different daily averages, so the date belongs with the reading."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1743121231db",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6e331132c649",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Subtract the previous reading"
+        },
+        {
+          "_key": "5ac3e5bb2825",
+          "_type": "span",
+          "marks": [],
+          "text": " to get the volume for the period, then divide by the number of days."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c026829b81f1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a3214bb8d16b",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Compare like with like."
+        },
+        {
+          "_key": "d5120ed601d6",
+          "_type": "span",
+          "marks": [],
+          "text": " If the display scrolls a live flow rate, leave it off the bill and use the totaliser."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c89690421381",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1179ff4822cd",
+          "_type": "span",
+          "marks": [],
+          "text": "A display that steps in single litres will never look like an invoice that moves in whole cubic metres, even when the meter is accurate. Write both units down before treating the gap as an error."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "cff005551a54",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "005aba119fa3",
+          "_type": "span",
+          "marks": [],
+          "text": "When a bill climbs and habits haven't changed, the household checks in "
+        },
+        {
+          "_key": "e2980716b714",
+          "_type": "span",
+          "marks": [
+            "dc3f11643086"
+          ],
+          "text": "cutting high water bills in Florida"
+        },
+        {
+          "_key": "107fae5529c8",
+          "_type": "span",
+          "marks": [],
+          "text": " apply just as well to a Toronto suite, because the causes are identical: a running toilet, a stuck irrigation timer, a dripping outdoor tap. Each is a small rate. Left running, it becomes a large volume in m³."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "dc3f11643086",
+          "_type": "link",
+          "href": "https://www.ericasplumbing.com/reduce-west-palm-beach-water-bill/"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "5fe412e96103",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4b58da774ed4",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "13fa8aac876c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f5e7f17c6517",
+          "_type": "span",
+          "marks": [],
+          "text": "Flow Ratings and Low-Flow Sensitivity"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "84a313fe7ebb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e3c261d55fd7",
+          "_type": "span",
+          "marks": [],
+          "text": "A DN20 meter's face tells you nothing about its low-flow behaviour, so the specification sheet has to."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2f41b4908b45",
+      "_type": "externalImage",
+      "alt": "A brass residential water meter displaying a reading next to a small glass of water.",
+      "url": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/2f0a4d7b-7509-447d-a94d-77398a61e03d/water-flow-measurement-unit-water-meter.jpg"
+    },
+    {
+      "_key": "6579534a2311",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "59965c39698f",
+          "_type": "span",
+          "marks": [],
+          "text": "Most unit explanations stop at L/min, m³/h and gpm. They never explain how meter performance changes across the low-flow range, which for a multi-residential property is often the only question that matters. The practical issue isn't peak flow. It's whether the meter registers small, continuous flows from toilet seepage, dripping fixtures, appliance valves or hidden leaks."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "42028930df67",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "fe88076fb74a",
+          "_type": "span",
+          "marks": [],
+          "text": "A "
+        },
+        {
+          "_key": "e25ce8957e96",
+          "_type": "span",
+          "marks": [
+            "165033cfae2b"
+          ],
+          "text": "Canadian water metering specification for a DN20 meter"
+        },
+        {
+          "_key": "56a02ab55f4a",
+          "_type": "span",
+          "marks": [],
+          "text": " lists a start flow of "
+        },
+        {
+          "_key": "d0792fc3af4d",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "2.5 L/h"
+        },
+        {
+          "_key": "8874d5aed161",
+          "_type": "span",
+          "marks": [],
+          "text": " against a permanent flow of "
+        },
+        {
+          "_key": "7ea826419ab8",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "4.0 m³/h"
+        },
+        {
+          "_key": "1c227765159b",
+          "_type": "span",
+          "marks": [],
+          "text": ". Those two figures answer different questions, and reading only the second one is how buildings end up with meters that can't see their own leaks."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "165033cfae2b",
+          "_type": "link",
+          "href": "https://maxlinc.com/en/solutions/water-metering"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "c2c9d33490eb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "127eaee32809",
+          "_type": "span",
+          "marks": [],
+          "text": "Term"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "cd35be6bdb06",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f15573d5f2e1",
+          "_type": "span",
+          "marks": [],
+          "text": "Meaning"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d5b5b8403067",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "76d0708352e4",
+          "_type": "span",
+          "marks": [],
+          "text": "Example"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8bab77b8df15",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e2155d8839ad",
+          "_type": "span",
+          "marks": [],
+          "text": "Q1 start flow"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a72663c8df96",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "33665ba10f75",
+          "_type": "span",
+          "marks": [],
+          "text": "Lowest flow registered within accuracy limits"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e66f1ef6f3a4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7bc283d9a874",
+          "_type": "span",
+          "marks": [],
+          "text": "2.5 L/h"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7eaf0b6ebf94",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e5ff63843b7d",
+          "_type": "span",
+          "marks": [],
+          "text": "Q3 permanent flow"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a48c4013369c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "291cf0e4cc62",
+          "_type": "span",
+          "marks": [],
+          "text": "Highest flow for continuous operation"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "43985f128553",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "93bab7c1d279",
+          "_type": "span",
+          "marks": [],
+          "text": "4.0 m³/h"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e1b0b6b439a6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "50cd8320bb2c",
+          "_type": "span",
+          "marks": [],
+          "text": "Q4 overload flow"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f5fc0cf6f383",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d85b338d51f8",
+          "_type": "span",
+          "marks": [],
+          "text": "Short-term maximum without damage"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ce7774f49ec4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "421f6ac759ed",
+          "_type": "span",
+          "marks": [],
+          "text": "4.8 m³/h (1.2 × Q3)"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "00bde812439d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1c721f582e2d",
+          "_type": "span",
+          "marks": [],
+          "text": "Accuracy band"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d020f4f28140",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f4b074c64c0f",
+          "_type": "span",
+          "marks": [],
+          "text": "Permitted error across low and normal flows"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ab1efa45da4e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9fed2c57dbbc",
+          "_type": "span",
+          "marks": [],
+          "text": "Stated as lower and upper error limits on the spec sheet"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9eec790fb221",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "047aef16792b",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Q1"
+        },
+        {
+          "_key": "90d86bcf41f2",
+          "_type": "span",
+          "marks": [],
+          "text": " is the floor. Below it, the meter may register nothing or register erratically, so a leak smaller than Q1 can run indefinitely without appearing in consumption data."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0b180ccb47ae",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b0b03e6fd5dc",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Q3"
+        },
+        {
+          "_key": "2e199973046a",
+          "_type": "span",
+          "marks": [],
+          "text": " is the working ceiling. It's the highest flow the meter handles continuously while staying within its accuracy band, and it's the figure most buyers look at first."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9c46922dea8e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "dd6d1fced122",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Q4"
+        },
+        {
+          "_key": "69f97613ae1e",
+          "_type": "span",
+          "marks": [],
+          "text": " is a short-term tolerance, conventionally 1.2 times Q3, which gives 4.8 m³/h here. It covers surge and brief peaks, not sustained operation."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9e9206d94005",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7dce56ee354a",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Accuracy bands"
+        },
+        {
+          "_key": "0b4bbc0551cf",
+          "_type": "span",
+          "marks": [],
+          "text": " set the permitted error across low, transitional and normal flow zones. Read the actual percentages on the specification sheet rather than assuming them, because a meter that's excellent at Q3 can be loose near Q1."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f5a64b30691c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ff7ae93def35",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "53bca3e6428a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b9c3352ccc88",
+          "_type": "span",
+          "marks": [],
+          "text": "Why a Bigger Meter Isn't Better"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "e2911fb8c5aa",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7f835bd6d0a6",
+          "_type": "span",
+          "marks": [],
+          "text": "Oversizing is the quiet failure. A larger meter has a higher Q1, so it misses the small continuous flows that matter most for suite billing, leak alerts and common-area water-loss allocation. Undersizing fails the other way, exposing the meter to flows above Q3 and to avoidable pressure loss."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "af98be2a7403",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "163883f9af0e",
+          "_type": "span",
+          "marks": [],
+          "text": "The low-flow figure is not academic. A 2.5 L/h start flow, running continuously, equals roughly "
+        },
+        {
+          "_key": "126cf6ae9552",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "60 litres per day"
+        },
+        {
+          "_key": "71a829e5a6d7",
+          "_type": "span",
+          "marks": [],
+          "text": ". That's the difference between a leak that surfaces in a consumption report and one that damages a unit for months."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "77f041f031ff",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "27af0769c29b",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Capacity and sensitivity are separate measures."
+        },
+        {
+          "_key": "9bb6750f66ef",
+          "_type": "span",
+          "marks": [],
+          "text": " Check both before comparing two meters, and don't assume the one with the larger Q3 is the better instrument for the job."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "d402c50578a7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5f866d437806",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7d3c9b507e08",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "59835fe1dcb7",
+          "_type": "span",
+          "marks": [],
+          "text": "Choosing a Meter Size for Your Flow Range"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "c50065a3de57",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7ff80805a3c2",
+          "_type": "span",
+          "marks": [],
+          "text": "A worked example makes the logic easier to follow. Take a small apartment building where peak demand is estimated at 2.8 m³/h and the smallest continuous leak worth catching runs at about 3 L/h, roughly a weeping toilet valve. The sizing question is whether a single meter can cover both ends of that spread, and the answer comes from working through the checks in order."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "62bc0b6d0216",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c2b9a65b7731",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Estimate peak flow"
+        },
+        {
+          "_key": "23d6f4c8e741",
+          "_type": "span",
+          "marks": [],
+          "text": " from the fixtures and demand you expect, using the fixture units in play rather than the building's floor area. Two buildings of identical size can have very different peaks if one has laundry in every suite."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2b8cd747f8c6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c76bda678b83",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Estimate the smallest continuous flow you need to detect."
+        },
+        {
+          "_key": "e98a4b68f0fe",
+          "_type": "span",
+          "marks": [],
+          "text": " A weeping toilet valve, a dripping fixture, a slow appliance leak. If you can't see it, you can't bill it or alert on it. In our example, that floor is 3 L/h."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "28211e6f26ab",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4821a010de7e",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Confirm the meter's Q3 exceeds the expected peak with margin,"
+        },
+        {
+          "_key": "e3e988caca30",
+          "_type": "span",
+          "marks": [],
+          "text": " so ordinary surges don't push it into overload territory. A meter with Q3 of 4 m³/h against a 2.8 m³/h peak leaves room for a morning when showers, laundry and irrigation overlap."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f8da64287979",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8e7bd17f7340",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Confirm its Q1 sits below the smallest flow you need to see."
+        },
+        {
+          "_key": "4efcf807db4d",
+          "_type": "span",
+          "marks": [],
+          "text": " This is the step most often skipped, and it's the one that decides whether leak detection works. If Q1 is 5 L/h, that 3 L/h leak never appears in the data."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1cf1817d6a4c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "05d14c9165c2",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Check pressure loss at the expected peak flow,"
+        },
+        {
+          "_key": "28866500e5f9",
+          "_type": "span",
+          "marks": [],
+          "text": " because a restrictive meter costs pumping energy and can starve upper floors."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "890b8e96ee16",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b65b7d81da49",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Confirm pipe size, shutoff access and installation space,"
+        },
+        {
+          "_key": "30481dffffe5",
+          "_type": "span",
+          "marks": [],
+          "text": " including whether an inline body fits the available run or whether a different configuration is needed."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "232b95128449",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ca50d71b0004",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Confirm the reporting unit matches the billing rule,"
+        },
+        {
+          "_key": "0d83d80b26b6",
+          "_type": "span",
+          "marks": [],
+          "text": " so the register, the invoice and the owner's report all speak in the same terms."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "89cbb11fd868",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0b3aaf8a5ede",
+          "_type": "span",
+          "marks": [],
+          "text": "The underlying principle is the same one behind "
+        },
+        {
+          "_key": "2111a15d28d9",
+          "_type": "span",
+          "marks": [
+            "71a3a99f33a3"
+          ],
+          "text": "pump sizing and discharge rules"
+        },
+        {
+          "_key": "6b34555c8ace",
+          "_type": "span",
+          "marks": [],
+          "text": ": match the device to the actual operating range, not the headline capacity."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "71a3a99f33a3",
+          "_type": "link",
+          "href": "https://restotektx.com/sump-pump-for-yard-flooding/"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "fc41c58a369a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8e33ddac489c",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c109f5bc4a8e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "bfdf3d3fd20b",
+          "_type": "span",
+          "marks": [],
+          "text": "Oversizing and Undersizing in Practice"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "0af4dab817ed",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4101f461d5ea",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Oversized meter:"
+        },
+        {
+          "_key": "421658f2273a",
+          "_type": "span",
+          "marks": [],
+          "text": " reads small flows poorly, under-registers leaks, and can leave a suite showing near-zero consumption while water escapes. In the example above, a meter sized for double the building's real peak would push Q1 upward and erase the 3 L/h leak from the record."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d200192bd408",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5cf577ceaabc",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Undersized meter:"
+        },
+        {
+          "_key": "491b331be67d",
+          "_type": "span",
+          "marks": [],
+          "text": " risks overload at peak demand, adds pressure loss across the building, and wears faster at the top of its range."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "cb62b8198e9c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "855dfccca59c",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Right-sized meter:"
+        },
+        {
+          "_key": "5e37defd3af7",
+          "_type": "span",
+          "marks": [],
+          "text": " Q3 comfortably above peak demand, Q1 below the smallest leak you care about, and pressure loss acceptable at the flow the building runs."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d0e523462bbe",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "947ee85d1471",
+          "_type": "span",
+          "marks": [],
+          "text": "If you're comparing body styles as well as sizes, "
+        },
+        {
+          "_key": "db5dd03feefa",
+          "_type": "span",
+          "marks": [
+            "cbead96ed7d8"
+          ],
+          "text": "inline flow meter selection"
+        },
+        {
+          "_key": "4f27c95f2bf0",
+          "_type": "span",
+          "marks": [],
+          "text": " covers how the physical configuration affects installation and reading."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "cbead96ed7d8",
+          "_type": "link",
+          "href": "https://www.axismeter.com/blog/inline-flow-meter-for-water"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "51ace7848a3f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "14d4b9599649",
+          "_type": "span",
+          "marks": [],
+          "text": "Meter size is a decision about the whole flow range. The peak number on the spec sheet is one input among several, and the low-flow figure is the one that determines whether your consumption data is worth reading. Run the two estimates first, then let Q1 and Q3 tell you which meters are still in the running."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "389d9c6802c2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a4a84e648843",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "65d4ec572c19",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1e756ba0713c",
+          "_type": "span",
+          "marks": [],
+          "text": "Local Rules and Site Survey Before Purchase"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "97a5aed2b144",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0f3a5a394b4d",
+          "_type": "span",
+          "marks": [],
+          "text": "Two things come before any purchase order: the local billing rule and the site itself."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9bd257b76750",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f9eca91e4432",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Confirm the billing unit against utility rules, bylaws or lease terms."
+        },
+        {
+          "_key": "1ca743139688",
+          "_type": "span",
+          "marks": [],
+          "text": " Those rules, not the meter, decide whether the billed figure is in cubic metres or litres, and whether usage-based allocation is permitted at all. Our water submetering guidance is operational rather than legal advice, so confirm local requirements before meters are purchased, installed or used for occupant billing."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5191b41104cc",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "550c41b8da8f",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Run a site survey."
+        },
+        {
+          "_key": "e2fb06fc432e",
+          "_type": "span",
+          "marks": [],
+          "text": " The first step in any submetering project is documenting pipe sizes, branches, shared loads, unit count, access, existing meters, communications conditions and the intended use of the data. Retrofit feasibility turns on whether unit piping can be separated, where the meter can physically sit, and whether shutoffs can be coordinated with residents."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2f1d1cacd997",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e85c045da586",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Record the expected flow range and the smallest leak you need to detect,"
+        },
+        {
+          "_key": "96f245e699f9",
+          "_type": "span",
+          "marks": [],
+          "text": " then carry those values into the sizing checks above rather than re-deriving them on site."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2a583e18a779",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "284b7d4a0ff1",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Match the equipment to the range and the water conditions,"
+        },
+        {
+          "_key": "46713397ed88",
+          "_type": "span",
+          "marks": [],
+          "text": " and define the reading, network, leak-detection and billing components before installation begins."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "93502a1f6767",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a0547c75e85f",
+          "_type": "span",
+          "marks": [],
+          "text": "For a broader look at plumbing and water conditions in a specific service area, "
+        },
+        {
+          "_key": "4b0bbb5d3d02",
+          "_type": "span",
+          "marks": [
+            "a066abfe560d"
+          ],
+          "text": "see Encano Plumbing & Drainage's advice"
+        },
+        {
+          "_key": "098cf2a7cbb7",
+          "_type": "span",
+          "marks": [],
+          "text": " on local water and pipework. Meter accuracy obligations also continue to apply regardless of which approval route your equipment takes, and "
+        },
+        {
+          "_key": "ff3ccd03e26a",
+          "_type": "span",
+          "marks": [
+            "fc7a3b4c5379"
+          ],
+          "text": "Measurement Canada approved meters"
+        },
+        {
+          "_key": "1907affef4ae",
+          "_type": "span",
+          "marks": [],
+          "text": " are the practical starting point for compliant equipment selection."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "a066abfe560d",
+          "_type": "link",
+          "href": "https://www.encanovan.com/blog/white-rock-water-and-plumbing-guide/"
+        },
+        {
+          "_key": "fc7a3b4c5379",
+          "_type": "link",
+          "href": "https://www.axismeter.com/blog/measurement-canada-approved-meters"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "bab4cdea1b17",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5b80f4a6f681",
+          "_type": "span",
+          "marks": [],
+          "text": "Finish with a short written brief: the flow range, the unit, the billing rule and the survey results. A supplier or consultant can match a meter to that brief in one pass, and you'll avoid the situation where the register, the invoice and the owner's report are all counting in different units."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d4e3e7d04b26",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d48a957441ca",
+          "_type": "span",
+          "marks": [],
+          "text": "Units, ratings and site conditions only line up when someone checks them together, which is what a submetering programme is for. Axis Meter Solutions designs water submetering around the expected flow range and water conditions, then defines the reading, network, leak-detection and billing components so the numbers on the register match the numbers on the invoice. Every installation includes leak and flood detection at no extra cost, with meters owned and maintained by Axis for the term. Visit "
+        },
+        {
+          "_key": "26e7fddda07e",
+          "_type": "span",
+          "marks": [
+            "22d27140feaa"
+          ],
+          "text": "Axis Meter Solutions"
+        },
+        {
+          "_key": "ac4f6e4afab1",
+          "_type": "span",
+          "marks": [],
+          "text": " to talk through your building's flow range and billing requirements."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "22d27140feaa",
+          "_type": "link",
+          "href": "https://axismeter.com"
+        }
+      ],
+      "style": "normal"
+    }
+  ],
+  "category": "Water",
+  "excerpt": "Learn the water flow measurement unit basics: L/s, L/min, m³/h and m³, how they convert, and which units water meters use for billing.",
+  "featuredImageUrl": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/fd2c63e5-542b-4cb4-9773-4eff91dfcc47/water-flow-measurement-unit-water-meter.jpg",
+  "noIndex": false,
+  "outrankId": "4685e175-0e6f-4c5a-aa2b-e4a88d3184d5",
+  "publishedAt": "2026-12-08T08:59:35.556546+00:00",
+  "slug": {
+    "_type": "slug",
+    "current": "water-flow-measurement-unit"
+  },
+  "source": "outrank",
+  "sourceHtml": "<p>Read the specification sheet for a residential water meter and you&#39;ll find a figure like 4.0 m³/h. Read the bill for the same suite and you&#39;ll find a figure like 12 m³. Both numbers describe water passing through one pipe, and neither converts into the other without a period of time attached, which is where most confusion about a water flow measurement unit begins.</p>\n<p>The usual unit charts answer half the question. They tell you that m³/h is a rate and m³ is a volume, then stop. They say nothing about the flow range over which a meter can register water, which is the part that decides whether a trickle from a failing toilet valve ever reaches a bill or a leak alert.</p>\n<p>So this walkthrough covers both halves. Units first, then the rating terms printed beside them, then the sizing decisions that connect the two.</p>\n<h2>Table of Contents</h2>\n<ul>\n<li><a href=\"#water-flow-units-at-a-glance\">Water Flow Units at a Glance</a></li>\n<li><a href=\"#why-flow-rate-and-volume-are-different-measures\">Why Flow Rate and Volume Are Different Measures</a><ul>\n<li><a href=\"#one-tap-two-numbers\">One Tap, Two Numbers</a></li>\n<li><a href=\"#a-test-you-can-apply-at-the-register\">A Test You Can Apply at the Register</a></li>\n</ul>\n</li>\n<li><a href=\"#converting-between-flow-units\">Converting Between Flow Units</a><ul>\n<li><a href=\"#two-worked-examples\">Two Worked Examples</a></li>\n<li><a href=\"#the-factor-people-swap\">The factor people swap</a></li>\n</ul>\n</li>\n<li><a href=\"#common-unit-mix-ups-and-how-to-avoid-them\">Common Unit Mix-Ups and How to Avoid Them</a></li>\n<li><a href=\"#units-water-meters-use-for-billing\">Units Water Meters Use for Billing</a><ul>\n<li><a href=\"#how-a-bill-is-calculated\">How a Bill Is Calculated</a></li>\n</ul>\n</li>\n<li><a href=\"#flow-ratings-and-low-flow-sensitivity\">Flow Ratings and Low-Flow Sensitivity</a><ul>\n<li><a href=\"#why-a-bigger-meter-isnt-better\">Why a Bigger Meter Isn&#39;t Better</a></li>\n</ul>\n</li>\n<li><a href=\"#choosing-a-meter-size-for-your-flow-range\">Choosing a Meter Size for Your Flow Range</a><ul>\n<li><a href=\"#oversizing-and-undersizing-in-practice\">Oversizing and Undersizing in Practice</a></li>\n</ul>\n</li>\n<li><a href=\"#local-rules-and-site-survey-before-purchase\">Local Rules and Site Survey Before Purchase</a></li>\n</ul>\n<p><a id=\"water-flow-units-at-a-glance\"></a></p>\n<h2>Water Flow Units at a Glance</h2>\n<p>The table below covers every unit you&#39;ll meet on a Canadian meter face, a pump curve, a fixture spec sheet or a utility bill. None of it is exotic. The confusion comes from reading across rows.</p>\n<table>\n<thead>\n<tr>\n<th>Unit</th>\n<th>Symbol</th>\n<th>Measures</th>\n<th>Typical use</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Litres per second</td>\n<td>L/s</td>\n<td>Rate</td>\n<td>Pipe sizing and pump output</td>\n</tr>\n<tr>\n<td>Litres per minute</td>\n<td>L/min</td>\n<td>Rate</td>\n<td>Fixtures, appliances and submeter flow</td>\n</tr>\n<tr>\n<td>Cubic metres per hour</td>\n<td>m³/h</td>\n<td>Rate</td>\n<td>Commercial and large water meters</td>\n</tr>\n<tr>\n<td>Cubic metres per second</td>\n<td>m³/s</td>\n<td>Rate</td>\n<td>Rivers, streams and watershed discharge</td>\n</tr>\n<tr>\n<td>US gallons per minute</td>\n<td>gpm</td>\n<td>Rate</td>\n<td>North American pump and pipe specs</td>\n</tr>\n<tr>\n<td>Cubic feet per second</td>\n<td>ft³/s</td>\n<td>Rate</td>\n<td>Open channels and river gauging</td>\n</tr>\n<tr>\n<td>Cubic metres</td>\n<td>m³</td>\n<td>Volume</td>\n<td>Municipal and building billing</td>\n</tr>\n<tr>\n<td>Litres</td>\n<td>L</td>\n<td>Volume</td>\n<td>Residential use and per-person consumption</td>\n</tr>\n</tbody></table>\n<p>Two rules cover the whole table. A <strong>rate</strong> always carries a time unit, whether that&#39;s a second, a minute or an hour. A <strong>volume</strong> never does, because it&#39;s a quantity that has already accumulated and stopped.</p>\n<p><strong>Litres per second</strong> and <strong>cubic metres per hour</strong> describe the same kind of thing at different scales, and both suit pipework. L/s fits distribution mains, booster sets and fire-flow calculations, where values sit in the low single digits. m³/h fits larger building services and commercial meter faces, where the same flow reads as a number three point six times bigger. That factor of 3.6 is the single most useful relationship in the table, and it comes back later.</p>\n<p><strong>Litres per minute</strong> belongs to the things inside a building. A showerhead, a kitchen tap, a dishwasher fill valve and a suite submeter all read comfortably in L/min, because the values land between about 2 and 30.</p>\n<p>Imperial units still appear on North American equipment. <strong>US gallons per minute</strong> shows up on pump curves and pipe specifications imported from the United States, and <strong>cubic feet per second</strong> remains the language of open-channel and river gauging. <strong>Cubic metres</strong> and <strong>litres</strong> are the volumes you&#39;ll see on a utility bill or a per-person consumption figure.</p>\n<p>Here&#39;s how to use the table. Find the unit printed on the meter or the specification sheet, match it to a row, then decide whether the value is a rate or a volume before you compare it with anything else. Comparing a 4.0 m³/h rating against a 12 m³ bill isn&#39;t a comparison at all, and it&#39;s the most common mistake in the whole subject.</p>\n<p><a id=\"why-flow-rate-and-volume-are-different-measures\"></a></p>\n<h2>Why Flow Rate and Volume Are Different Measures</h2>\n<p>The distinction is easier to see as a picture than as a definition.</p>\n<p><img src=\"https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/f9c7cf20-902a-43d8-b9c1-dd45e84e8602/water-flow-measurement-unit-flow-rate.jpg\" alt=\"A diagram illustrating how flow rate and time are integrated to calculate the accumulated total volume.\"></p>\n<p>A <strong>flow rate</strong> is a quantity per unit of time. Six litres per minute, two cubic metres per hour, forty litres per second. It describes how fast water is moving at the moment you look.</p>\n<p>A <strong>volume</strong> is an accumulated quantity. Sixty litres, twelve cubic metres, 2,196 million cubic metres. It describes how much water has already gone past.</p>\n<p>A water meter measures the first and reports the second. Inside the device, a rotor, a piston or an ultrasonic path produces pulses proportional to flow, and the register adds those pulses over time. That integration step is the whole reason a meter can sit on a pipe for a year and hand you a number you can invoice.</p>\n<p>Environment and Climate Change Canada&#39;s <a href=\"https://www.canada.ca/en/environment-climate-change/services/water-overview/publications/canada-water-act-2023-2024.html\">Canada Water Act reporting on hydrometric monitoring</a> shows the split in practice, with cubic metres per second used for rivers, streams and national hydrometric monitoring, while cubic metres and litres per day carry municipal and residential consumption. The unit follows the application, and the application decides which one makes sense.</p>\n<p><a id=\"one-tap-two-numbers\"></a></p>\n<h3>One Tap, Two Numbers</h3>\n<p>Say a kitchen tap runs at 6 L/min for 10 minutes. Multiply rate by time and you get 6 × 10 = <strong>60 litres</strong>.</p>\n<p>Run the same tap for an hour a day and the register keeps climbing all month.</p>\n<p>Nothing changed about the tap. The rate stayed at 6 L/min the entire time. Only the time period grew, and the volume grew with it.</p>\n<p>This is why a display showing L/min and a bill showing m³ describe the same water at different time scales. A meter that scrolls through both isn&#39;t giving you two measurements. It&#39;s showing you the instantaneous rate on one screen and the integrated total on another.</p>\n<p><a id=\"a-test-you-can-apply-at-the-register\"></a></p>\n<h3>A Test You Can Apply at the Register</h3>\n<p>Look at the unit. If it contains a time term, second, minute or hour, it&#39;s a rate. If it doesn&#39;t, it&#39;s a volume.</p>\n<blockquote>\n<p><strong>Practical rule:</strong> a rate answers &quot;how fast right now&quot; and a volume answers &quot;how much so far.&quot; Never substitute one for the other in a billing dispute, a leak review or a sizing calculation, because the answer will be wrong by whatever time period you silently assumed.</p>\n</blockquote>\n<p><a id=\"converting-between-flow-units\"></a></p>\n<h2>Converting Between Flow Units</h2>\n<p>The unit tells you what a number measures. Q1 and Q3 tell you whether the meter will register the flows that matter for billing and leak detection. Convert first, then set the result beside those two ratings. A correct factor on the wrong rating still picks the wrong meter.</p>\n<p>Slips usually come from the time base, not the multiplication. The table holds the factors. The four steps keep each factor on the unit it was built for.</p>\n<table>\n<thead>\n<tr>\n<th>From</th>\n<th>To</th>\n<th>Multiply by</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>L/s</td>\n<td>L/min</td>\n<td>60</td>\n</tr>\n<tr>\n<td>L/s</td>\n<td>m³/h</td>\n<td>3.6</td>\n</tr>\n<tr>\n<td>L/min</td>\n<td>m³/h</td>\n<td>0.06</td>\n</tr>\n<tr>\n<td>m³/h</td>\n<td>L/min</td>\n<td>16.67</td>\n</tr>\n<tr>\n<td>US gpm</td>\n<td>L/min</td>\n<td>3.785</td>\n</tr>\n<tr>\n<td>US gpm</td>\n<td>m³/h</td>\n<td>0.2271</td>\n</tr>\n<tr>\n<td>ft³/s</td>\n<td>L/s</td>\n<td>28.3168</td>\n</tr>\n<tr>\n<td>m³/s</td>\n<td>L/s</td>\n<td>1,000</td>\n</tr>\n</tbody></table>\n<p><img src=\"https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/210dfb98-cd3b-4822-9f5a-94e0154af5d8/water-flow-measurement-unit-conversion-guide.jpg\" alt=\"An educational infographic explaining the process of converting between different water flow units in a step-by-step format.\"></p>\n<ol>\n<li><p><strong>Name the source unit in full.</strong> Write the time base beside the number before you touch a factor. Two rates need one multiplication. A rate becomes a volume only after you state the seconds, minutes, or hours. No row in the table supplies that period.</p>\n</li>\n<li><p><strong>Match the time base first.</strong> Divide litres per hour by 60 to reach litres per minute, or multiply to go the other way. Later factors then start from a unit you can sanity-check.</p>\n</li>\n<li><p><strong>Multiply, and leave the arithmetic visible.</strong> Write 45 × 0.2271 = 10.2195, not a bare 10.2. A shifted decimal is obvious only when the product is still on the page.</p>\n</li>\n<li><p><strong>Check the size against a familiar flow.</strong> A household tap runs near 6 L/min, a garden hose near 15 to 20 L/min, and a small apartment building peaks in the low single digits of L/s. An answer a thousand times off means the time base moved.</p>\n</li>\n</ol>\n<p><a id=\"two-worked-examples\"></a></p>\n<h3>Two Worked Examples</h3>\n<p>A pump curve quoted at <strong>45 gpm</strong> has to sit beside a meter rated in m³/h.</p>\n<p>45 × 0.2271 = <strong>10.2195 m³/h</strong>, which rounds to <strong>10.22 m³/h</strong>.</p>\n<p>Use the other row as the check. One US gpm is 3.785 L/min, so 45 × 3.785 = <strong>170.325 L/min</strong>. Then 170.325 × 0.06 = <strong>10.2195 m³/h</strong>. Both routes give 10.22 m³/h. Calling that product 10.2 would match about 44.9 gpm, not the 45 gpm on the curve. Place 10.22 m³/h between Q1 and Q3: inside that band, the meter can register the flow; outside it, the rating, not the conversion, is the problem.</p>\n<p>A valve that never quite seats can pass a steady <strong>3 L/h</strong>. A year has 8,760 hours:</p>\n<p>3 × 8,760 = <strong>26,280 litres</strong>, or <strong>26.28 m³</strong>.</p>\n<p>Divide by 60 and that trickle is 0.05 L/min. If Q1 is higher than 0.05 L/min, the register never moves, so the 26.28 m³ never reaches a bill or a leak review. The unit says what 0.05 measures. Q1 says whether the meter can see it.</p>\n<p><a id=\"the-factor-people-swap\"></a></p>\n<h3>The factor people swap</h3>\n<p>One cubic metre is 1,000 litres. Across 60 minutes, 1 m³/h is 1,000 ÷ 60 = <strong>16.67 L/min</strong>. The 60 counts the minutes only after the 1,000 litres are included. Using 60 alone, as if 1 m³/h were 60 L/min, overstates the flow by 60 ÷ 16.67, about 3.6 times.</p>\n<blockquote>\n<p>A fast check: L/s multiplied by 3.6 should equal the same flow in m³/h. If it does not, the time base moved.</p>\n</blockquote>\n<p>Write the unit beside every number before you compare two meters, two spec sheets, or a meter and a bill. For imperial and metric volumes rather than rates, keep <a href=\"https://www.axismeter.com/blog/cubic-feet-of-water-per-gallon\">how cubic feet of water convert to gallons</a> next to this table.</p>\n<p><a id=\"common-unit-mix-ups-and-how-to-avoid-them\"></a></p>\n<h2>Common Unit Mix-Ups and How to Avoid Them</h2>\n<p>Each of these is a misreading rather than a maths problem, and each has a correct reading that takes seconds to apply.</p>\n<ul>\n<li><p><strong>Litres per minute read as litres per hour.</strong> The same litre with a different time base, so 2.5 L/min equals 150 L/h while 2.5 L/h equals 0.042 L/min. The time-base step in the conversion procedure settles it before any factor is applied.</p>\n</li>\n<li><p><strong>Gallons per minute read as gallons per hour.</strong> One gpm equals 60 gallons per hour, so a meter or pump quoted in the wrong time base reads sixty times off. On a large irrigation or process load that error is measured in thousands of litres a day.</p>\n</li>\n<li><p><strong>A rate compared with a volume.</strong> Seeing m³/h on a spec sheet and m³ on a bill, then comparing the two numbers directly. Compare register differences over a stated period instead, which is the only like-for-like comparison available.</p>\n</li>\n<li><p><strong>Q3 treated as average demand.</strong> The permanent flow rating is a ceiling for continuous operation, not a description of typical household use. Sizing to it as though it were an average leads to a meter far larger than the building needs.</p>\n</li>\n<li><p><strong>A displayed rate treated as the billed volume.</strong> Some meters scroll both a live rate and a running total. The bill uses the total, and the rate screen is a diagnostic aid, not a billing figure.</p>\n</li>\n<li><p><strong>Cubic metres per second read as cubic metres per hour.</strong> One m³/s is 3,600 m³/h. Watershed figures and building figures never belong on the same line, and the unit is what tells you which is which.</p>\n</li>\n</ul>\n<blockquote>\n<p><strong>Practical rule:</strong> write the time base next to every number before comparing two documents. A figure of 12 means nothing until it reads 12 m³ or 12 m³/h, and most disputes dissolve once the units are written down.</p>\n</blockquote>\n<p>The pattern behind all six is the same. A number without its unit is not a measurement, and a unit without its time base is not a rate.</p>\n<p><a id=\"units-water-meters-use-for-billing\"></a></p>\n<h2>Units Water Meters Use for Billing</h2>\n<p>Which figure on a water bill is the one that gets charged? Billing uses accumulated volume. In Canada that volume is usually <strong>cubic metres</strong>. Litres are kept for intensity, such as use per person per day.</p>\n<p>Those two units answer different questions, the way a fuel receipt in litres is not the same statement as &quot;litres per 100 km.&quot; Cubic metres describe the total supplied, consumed, or allocated. Litres per person per day describe how intensively that water is being used. A utility plans with both. An owner comparing one building with another has to keep the same kind of figure on both sides, or a tank of water gets set next to a rate.</p>\n<p>The register unit still does not tell you whether the meter could see the flows that matter. Read it beside the rating terms. <strong>Q1</strong> is the low end the meter is built to register, so continuous use below that floor can leave the suite and never become billed volume. <strong>Q3</strong> is the highest flow intended for continuous running, stated as a rate (often m³/h), while the invoice is a volume in m³. Same cubic metre, two different jobs: the unit says what the number measures, and Q1 and Q3 say whether the meter was even in range for billing and for leak detection.</p>\n<p><a id=\"how-a-bill-is-calculated\"></a></p>\n<h3>How a Bill Is Calculated</h3>\n<p>Take a suite using <strong>0.5 m³ per day</strong>. The meter does not measure 0.5 m³/day as a rate. It adds volume. Over 365 days the register difference is 0.5 × 365 = <strong>182.5 m³</strong>. Divide that period total by the days between readings and the daily figure comes back. Change the day count and the daily average moves even when consumption does not.</p>\n<ol>\n<li><strong>Confirm the register unit.</strong> A face in litres and a bill in cubic metres differ by a factor of 1,000. Note any multiplier printed on the dial before you subtract.</li>\n<li><strong>Note the reading date.</strong> A 28-day cycle and a 31-day cycle turn the same volume into different daily averages, so the date belongs with the reading.</li>\n<li><strong>Subtract the previous reading</strong> to get the volume for the period, then divide by the number of days.</li>\n<li><strong>Compare like with like.</strong> If the display scrolls a live flow rate, leave it off the bill and use the totaliser.</li>\n</ol>\n<p>A display that steps in single litres will never look like an invoice that moves in whole cubic metres, even when the meter is accurate. Write both units down before treating the gap as an error.</p>\n<p>When a bill climbs and habits haven&#39;t changed, the household checks in <a href=\"https://www.ericasplumbing.com/reduce-west-palm-beach-water-bill/\">cutting high water bills in Florida</a> apply just as well to a Toronto suite, because the causes are identical: a running toilet, a stuck irrigation timer, a dripping outdoor tap. Each is a small rate. Left running, it becomes a large volume in m³.</p>\n<p><a id=\"flow-ratings-and-low-flow-sensitivity\"></a></p>\n<h2>Flow Ratings and Low-Flow Sensitivity</h2>\n<p>A DN20 meter&#39;s face tells you nothing about its low-flow behaviour, so the specification sheet has to.</p>\n<p><img src=\"https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/2f0a4d7b-7509-447d-a94d-77398a61e03d/water-flow-measurement-unit-water-meter.jpg\" alt=\"A brass residential water meter displaying a reading next to a small glass of water.\"></p>\n<p>Most unit explanations stop at L/min, m³/h and gpm. They never explain how meter performance changes across the low-flow range, which for a multi-residential property is often the only question that matters. The practical issue isn&#39;t peak flow. It&#39;s whether the meter registers small, continuous flows from toilet seepage, dripping fixtures, appliance valves or hidden leaks.</p>\n<p>A <a href=\"https://maxlinc.com/en/solutions/water-metering\">Canadian water metering specification for a DN20 meter</a> lists a start flow of <strong>2.5 L/h</strong> against a permanent flow of <strong>4.0 m³/h</strong>. Those two figures answer different questions, and reading only the second one is how buildings end up with meters that can&#39;t see their own leaks.</p>\n<table>\n<thead>\n<tr>\n<th>Term</th>\n<th>Meaning</th>\n<th>Example</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Q1 start flow</td>\n<td>Lowest flow registered within accuracy limits</td>\n<td>2.5 L/h</td>\n</tr>\n<tr>\n<td>Q3 permanent flow</td>\n<td>Highest flow for continuous operation</td>\n<td>4.0 m³/h</td>\n</tr>\n<tr>\n<td>Q4 overload flow</td>\n<td>Short-term maximum without damage</td>\n<td>4.8 m³/h (1.2 × Q3)</td>\n</tr>\n<tr>\n<td>Accuracy band</td>\n<td>Permitted error across low and normal flows</td>\n<td>Stated as lower and upper error limits on the spec sheet</td>\n</tr>\n</tbody></table>\n<p><strong>Q1</strong> is the floor. Below it, the meter may register nothing or register erratically, so a leak smaller than Q1 can run indefinitely without appearing in consumption data.</p>\n<p><strong>Q3</strong> is the working ceiling. It&#39;s the highest flow the meter handles continuously while staying within its accuracy band, and it&#39;s the figure most buyers look at first.</p>\n<p><strong>Q4</strong> is a short-term tolerance, conventionally 1.2 times Q3, which gives 4.8 m³/h here. It covers surge and brief peaks, not sustained operation.</p>\n<p><strong>Accuracy bands</strong> set the permitted error across low, transitional and normal flow zones. Read the actual percentages on the specification sheet rather than assuming them, because a meter that&#39;s excellent at Q3 can be loose near Q1.</p>\n<p><a id=\"why-a-bigger-meter-isnt-better\"></a></p>\n<h3>Why a Bigger Meter Isn&#39;t Better</h3>\n<p>Oversizing is the quiet failure. A larger meter has a higher Q1, so it misses the small continuous flows that matter most for suite billing, leak alerts and common-area water-loss allocation. Undersizing fails the other way, exposing the meter to flows above Q3 and to avoidable pressure loss.</p>\n<p>The low-flow figure is not academic. A 2.5 L/h start flow, running continuously, equals roughly <strong>60 litres per day</strong>. That&#39;s the difference between a leak that surfaces in a consumption report and one that damages a unit for months.</p>\n<blockquote>\n<p><strong>Capacity and sensitivity are separate measures.</strong> Check both before comparing two meters, and don&#39;t assume the one with the larger Q3 is the better instrument for the job.</p>\n</blockquote>\n<p><a id=\"choosing-a-meter-size-for-your-flow-range\"></a></p>\n<h2>Choosing a Meter Size for Your Flow Range</h2>\n<p>A worked example makes the logic easier to follow. Take a small apartment building where peak demand is estimated at 2.8 m³/h and the smallest continuous leak worth catching runs at about 3 L/h, roughly a weeping toilet valve. The sizing question is whether a single meter can cover both ends of that spread, and the answer comes from working through the checks in order.</p>\n<ol>\n<li><p><strong>Estimate peak flow</strong> from the fixtures and demand you expect, using the fixture units in play rather than the building&#39;s floor area. Two buildings of identical size can have very different peaks if one has laundry in every suite.</p>\n</li>\n<li><p><strong>Estimate the smallest continuous flow you need to detect.</strong> A weeping toilet valve, a dripping fixture, a slow appliance leak. If you can&#39;t see it, you can&#39;t bill it or alert on it. In our example, that floor is 3 L/h.</p>\n</li>\n<li><p><strong>Confirm the meter&#39;s Q3 exceeds the expected peak with margin,</strong> so ordinary surges don&#39;t push it into overload territory. A meter with Q3 of 4 m³/h against a 2.8 m³/h peak leaves room for a morning when showers, laundry and irrigation overlap.</p>\n</li>\n<li><p><strong>Confirm its Q1 sits below the smallest flow you need to see.</strong> This is the step most often skipped, and it&#39;s the one that decides whether leak detection works. If Q1 is 5 L/h, that 3 L/h leak never appears in the data.</p>\n</li>\n<li><p><strong>Check pressure loss at the expected peak flow,</strong> because a restrictive meter costs pumping energy and can starve upper floors.</p>\n</li>\n<li><p><strong>Confirm pipe size, shutoff access and installation space,</strong> including whether an inline body fits the available run or whether a different configuration is needed.</p>\n</li>\n<li><p><strong>Confirm the reporting unit matches the billing rule,</strong> so the register, the invoice and the owner&#39;s report all speak in the same terms.</p>\n</li>\n</ol>\n<p>The underlying principle is the same one behind <a href=\"https://restotektx.com/sump-pump-for-yard-flooding/\">pump sizing and discharge rules</a>: match the device to the actual operating range, not the headline capacity.</p>\n<p><a id=\"oversizing-and-undersizing-in-practice\"></a></p>\n<h3>Oversizing and Undersizing in Practice</h3>\n<ul>\n<li><p><strong>Oversized meter:</strong> reads small flows poorly, under-registers leaks, and can leave a suite showing near-zero consumption while water escapes. In the example above, a meter sized for double the building&#39;s real peak would push Q1 upward and erase the 3 L/h leak from the record.</p>\n</li>\n<li><p><strong>Undersized meter:</strong> risks overload at peak demand, adds pressure loss across the building, and wears faster at the top of its range.</p>\n</li>\n<li><p><strong>Right-sized meter:</strong> Q3 comfortably above peak demand, Q1 below the smallest leak you care about, and pressure loss acceptable at the flow the building runs.</p>\n</li>\n</ul>\n<p>If you&#39;re comparing body styles as well as sizes, <a href=\"https://www.axismeter.com/blog/inline-flow-meter-for-water\">inline flow meter selection</a> covers how the physical configuration affects installation and reading.</p>\n<p>Meter size is a decision about the whole flow range. The peak number on the spec sheet is one input among several, and the low-flow figure is the one that determines whether your consumption data is worth reading. Run the two estimates first, then let Q1 and Q3 tell you which meters are still in the running.</p>\n<p><a id=\"local-rules-and-site-survey-before-purchase\"></a></p>\n<h2>Local Rules and Site Survey Before Purchase</h2>\n<p>Two things come before any purchase order: the local billing rule and the site itself.</p>\n<ol>\n<li><p><strong>Confirm the billing unit against utility rules, bylaws or lease terms.</strong> Those rules, not the meter, decide whether the billed figure is in cubic metres or litres, and whether usage-based allocation is permitted at all. Our water submetering guidance is operational rather than legal advice, so confirm local requirements before meters are purchased, installed or used for occupant billing.</p>\n</li>\n<li><p><strong>Run a site survey.</strong> The first step in any submetering project is documenting pipe sizes, branches, shared loads, unit count, access, existing meters, communications conditions and the intended use of the data. Retrofit feasibility turns on whether unit piping can be separated, where the meter can physically sit, and whether shutoffs can be coordinated with residents.</p>\n</li>\n<li><p><strong>Record the expected flow range and the smallest leak you need to detect,</strong> then carry those values into the sizing checks above rather than re-deriving them on site.</p>\n</li>\n<li><p><strong>Match the equipment to the range and the water conditions,</strong> and define the reading, network, leak-detection and billing components before installation begins.</p>\n</li>\n</ol>\n<p>For a broader look at plumbing and water conditions in a specific service area, <a href=\"https://www.encanovan.com/blog/white-rock-water-and-plumbing-guide/\">see Encano Plumbing &amp; Drainage&#39;s advice</a> on local water and pipework. Meter accuracy obligations also continue to apply regardless of which approval route your equipment takes, and <a href=\"https://www.axismeter.com/blog/measurement-canada-approved-meters\">Measurement Canada approved meters</a> are the practical starting point for compliant equipment selection.</p>\n<p>Finish with a short written brief: the flow range, the unit, the billing rule and the survey results. A supplier or consultant can match a meter to that brief in one pass, and you&#39;ll avoid the situation where the register, the invoice and the owner&#39;s report are all counting in different units.</p>\n<hr>\n<p>Units, ratings and site conditions only line up when someone checks them together, which is what a submetering programme is for. Axis Meter Solutions designs water submetering around the expected flow range and water conditions, then defines the reading, network, leak-detection and billing components so the numbers on the register match the numbers on the invoice. Every installation includes leak and flood detection at no extra cost, with meters owned and maintained by Axis for the term. Visit <a href=\"https://axismeter.com\">Axis Meter Solutions</a> to talk through your building&#39;s flow range and billing requirements.</p>",
+  "tags": [
+    "water flow measurement unit",
+    "flow rate units",
+    "water meter units",
+    "flow unit conversion",
+    "L/min to m³/h"
+  ],
+  "title": "Water Flow Measurement Unit: Conversions and Metering Uses",
+  "updatedAt": "2026-12-08T08:59:37.848Z"
+}
