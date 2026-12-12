@@ -1,0 +1,2303 @@
+{
+  "_createdAt": "2026-12-12T08:51:30Z",
+  "_id": "outrank-ec0a2881-1fa2-4d3c-a5a5-a85538a15b8c",
+  "_rev": "opAQJbWexUME6bPk1dQcEG",
+  "_type": "blogPost",
+  "_updatedAt": "2026-12-12T08:51:30Z",
+  "author": "Axis Meter Solutions",
+  "body": [
+    {
+      "_key": "fec320d3cad3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1b56000fe5b6",
+          "_type": "span",
+          "marks": [],
+          "text": "Three weeks after go-live, a tenant in a 120-suite building forwards a screenshot. Her January bill is double last January's, and she wants an explanation. The meters are fine. A CT ratio was keyed in at 200/5 instead of 100/5 on one riser, one suite got mapped to the meter next door, and nobody tested whether the interval data arriving at the billing platform matched what the device was recording. Three small errors, all invisible on the day an electrician wrote \"meter energized\" on a sign-off sheet."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ac7dbd62e76e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d0b83fcc7515",
+          "_type": "span",
+          "marks": [],
+          "text": "A commissioning record isn't a receipt for installation. It's the evidence that the system measures, transmits and bills correctly, and that evidence has to be produced in a fixed order, where each stage passes before the next one starts. Skip a gate and you don't find out until a tenant does."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5586d3a4d3cf",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "373593a00446",
+          "_type": "span",
+          "marks": [],
+          "text": "The eight checks below run in that sequence, from paperwork to billing. Each one names the failure it prevents, because the cost of a skipped check is never the check itself. It's the rework, the credit notes, and the resident who stops trusting every invoice that follows."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "12803a4511f2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "68d5e9aece64",
+          "_type": "span",
+          "marks": [],
+          "text": "Table of Contents"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "1771046bfd06",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6eda80cfd4d5",
+          "_type": "span",
+          "marks": [
+            "343a6d2ff505"
+          ],
+          "text": "1. Pre-Commissioning Design and Documentation Review"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "343a6d2ff505",
+          "_type": "link",
+          "href": "#1-pre-commissioning-design-and-documentation-review"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "f2b8de40d9d0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "fca2c381eebb",
+          "_type": "span",
+          "marks": [
+            "2795e4947e04"
+          ],
+          "text": "2. Physical Installation and Mechanical Inspection"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "2795e4947e04",
+          "_type": "link",
+          "href": "#2-physical-installation-and-mechanical-inspection"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "0739f30fc6e6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "563e56bd2b17",
+          "_type": "span",
+          "marks": [
+            "74b967cdc698"
+          ],
+          "text": "3. Electrical Safety and Continuity Testing"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "74b967cdc698",
+          "_type": "link",
+          "href": "#3-electrical-safety-and-continuity-testing"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "a167448248d6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b23d041433dd",
+          "_type": "span",
+          "marks": [
+            "a3c582fe9f4c"
+          ],
+          "text": "4. Meter Accuracy Verification and Calibration Check"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "a3c582fe9f4c",
+          "_type": "link",
+          "href": "#4-meter-accuracy-verification-and-calibration-check"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "ad35a9acd776",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "cbb09b95c83b",
+          "_type": "span",
+          "marks": [
+            "78a3ec244894"
+          ],
+          "text": "5. Communications and Data Integrity Testing"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "78a3ec244894",
+          "_type": "link",
+          "href": "#5-communications-and-data-integrity-testing"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "3ec754c2b647",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9e8c21092603",
+          "_type": "span",
+          "marks": [
+            "e9f61237f648"
+          ],
+          "text": "6. Leak and Flood Detection Sensor Functional Testing"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "e9f61237f648",
+          "_type": "link",
+          "href": "#6-leak-and-flood-detection-sensor-functional-testing"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "f03f9c445431",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "de131051c426",
+          "_type": "span",
+          "marks": [
+            "0e0cbc90f5da"
+          ],
+          "text": "7. Billing System Integration and Unit Mapping Validation"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "0e0cbc90f5da",
+          "_type": "link",
+          "href": "#7-billing-system-integration-and-unit-mapping-validation"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "531807015b67",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4328714113de",
+          "_type": "span",
+          "marks": [
+            "55c6a6e9ff91"
+          ],
+          "text": "8. Commissioning Documentation, Handover, and Training"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "55c6a6e9ff91",
+          "_type": "link",
+          "href": "#8-commissioning-documentation-handover-and-training"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "bbd95fbb3ca1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "56e3c2b9d9f5",
+          "_type": "span",
+          "marks": [
+            "86996c28e0ee"
+          ],
+          "text": "How Each Commissioning Check Compares"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "86996c28e0ee",
+          "_type": "link",
+          "href": "#how-each-commissioning-check-compares"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "74fd15d76d13",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "78a9e61bf47f",
+          "_type": "span",
+          "marks": [
+            "1b71ec163aeb"
+          ],
+          "text": "Turn the Checklist Into a Go-Live Gate"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "1b71ec163aeb",
+          "_type": "link",
+          "href": "#turn-the-checklist-into-a-go-live-gate"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "a12ba24ee438",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "facf827bac0d",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f5756d498d18",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2e7737a00368",
+          "_type": "span",
+          "marks": [],
+          "text": "1. Pre-Commissioning Design and Documentation Review"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "49c2d130985c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "90b2479996e4",
+          "_type": "span",
+          "marks": [],
+          "text": "Nothing gets energized until the paperwork matches the building. The "
+        },
+        {
+          "_key": "23502f7dca62",
+          "_type": "span",
+          "marks": [
+            "449ee5ad62bd"
+          ],
+          "text": "Natural Resources Canada commissioning guide"
+        },
+        {
+          "_key": "315f0f492504",
+          "_type": "span",
+          "marks": [],
+          "text": " treats a verification checklist as a written record of the steps needed to confirm equipment is properly installed and started before functional testing, and it lists checklists, report forms, schematics, training plans and commissioning reports as separate deliverables. The design review is where those deliverables get named and owned."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "449ee5ad62bd",
+          "_type": "link",
+          "href": "https://natural-resources.canada.ca/sites/www.nrcan.gc.ca/files/canmetenergy/files/cx-guide-eng.pdf"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "2c6e7a70e31b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ab084b19f1a8",
+          "_type": "span",
+          "marks": [],
+          "text": "Three documents carry the weight of this gate:"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d4d3514a9ad2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a0ba8e496e65",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Approved drawings and panel schedules."
+        },
+        {
+          "_key": "5eb4b7ef9182",
+          "_type": "span",
+          "marks": [],
+          "text": " The as-built set, not the tender set. Confirm every meter location against a real panel and a real circuit."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "97f861dc39ee",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aebdb52d942f",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "A master meter schedule."
+        },
+        {
+          "_key": "e18e5b6a9e75",
+          "_type": "span",
+          "marks": [],
+          "text": " One line per meter linking serial number, suite or common load, panel, CT ratio and communication address. This becomes the reference every later gate is checked against."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "81df3a8c78a7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "37e547354356",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Written confirmation of approval requirements."
+        },
+        {
+          "_key": "6ca58b553922",
+          "_type": "span",
+          "marks": [],
+          "text": " For billing-grade electricity meters in Canada, that means knowing which approval path applies before the equipment is ordered, not after it lands."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5ee09473d463",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c7db3f4a1996",
+          "_type": "span",
+          "marks": [],
+          "text": "The failure this prevents is expensive and quiet. Say a mid-rise's riser drawings carry a different suite numbering scheme than the physical unit labels, with floors numbered from the lobby on paper and from the parkade in the field. Nobody notices at install. They notice when a top-floor suite is billed for a ground-floor unit's consumption. Catching that in a document review costs an afternoon. Catching it after three billing cycles costs credits, an apology letter and a regulator conversation."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0937a13de676",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0743c4ae1540",
+          "_type": "span",
+          "marks": [],
+          "text": "A commercial retrofit version of the same problem is a common-area panel mapped to a tenant meter. The tenant pays for corridor lighting and nobody can explain the jump in their summer usage."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "bdce9d3fd3eb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5766311a46d5",
+          "_type": "span",
+          "marks": [],
+          "text": "Get the as-built drawings and panel schedules from the owner or electrical contractor weeks before kickoff. Chasing them during the install week is how substitutions get waved through."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "db2c72ce0d4a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "bf6d87867698",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e22dabb3c105",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "023cc544b73c",
+          "_type": "span",
+          "marks": [],
+          "text": "2. Physical Installation and Mechanical Inspection"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "ba8f72984b99",
+      "_type": "externalImage",
+      "alt": "A technician wearing safety gear inspects a building submeter while documenting data on a digital tablet.",
+      "url": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/89d39d7f-013d-4068-8ce1-947991e088c7/equipment-commissioning-checklist-electrical-technician.jpg"
+    },
+    {
+      "_key": "162db15ce280",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "039ed9e3dfe7",
+          "_type": "span",
+          "marks": [],
+          "text": "Walk the installation before you test it. This gate confirms that meters, sensors, enclosures and wiring sit where the drawings say, at a serviceable height, with clearances intact, labels legible and tamper seals recorded by serial number. It's also the last chance to catch an environment problem while the walls are still open."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9bb2ef323eb2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c918197cb2f6",
+          "_type": "span",
+          "marks": [],
+          "text": "Two failures dominate. The first is location. A condominium project I'd point to as a cautionary case had meters installed in a damp utility closet shared with irrigation equipment; the inspection found condensation on the enclosures and the crew relocated them to a dry room before corrosion set in. Meters survive a lot, but not years of standing humidity on terminal covers."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "51702c525f15",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a2c27179748d",
+          "_type": "span",
+          "marks": [],
+          "text": "The second is labeling. Inconsistent or missing labels turn a routine service call into hours of circuit tracing, and they make the later mapping gate almost impossible to close. Adopt one labeling standard across the portfolio and photograph every meter location with its label in frame."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d6fb211ebc3f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "29deea588b4b",
+          "_type": "span",
+          "marks": [],
+          "text": "The installation sequence itself matters as much as the inspection, and the steps for wet-side work are set out in this "
+        },
+        {
+          "_key": "127aec6fed1a",
+          "_type": "span",
+          "marks": [
+            "3ab49e4ffb3e"
+          ],
+          "text": "water meter installation procedure"
+        },
+        {
+          "_key": "6774a90e1ec7",
+          "_type": "span",
+          "marks": [],
+          "text": ", which is worth reading before the crew mobilizes rather than after."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "3ab49e4ffb3e",
+          "_type": "link",
+          "href": "https://www.axismeter.com/blog/water-meter-installation-procedure"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "a66ac5ab0eb0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d17909a7ba19",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Inspect before close-up."
+        },
+        {
+          "_key": "492a86a54136",
+          "_type": "span",
+          "marks": [],
+          "text": " Coordinate with the site electrician to sign off meter locations before ceilings and wall finishes go back."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "73056a27ba53",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c36ee7e4a714",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Photograph everything."
+        },
+        {
+          "_key": "333ba9c40f44",
+          "_type": "span",
+          "marks": [],
+          "text": " One photo per meter showing serial number, label and surrounding enclosure. It settles arguments later."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "be2f31c2a0fc",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3239af9b1fde",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Record seals by number."
+        },
+        {
+          "_key": "d715898888c7",
+          "_type": "span",
+          "marks": [],
+          "text": " A broken seal with no record of who broke it is a tampering question you can't answer."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "fc37e021938a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ecc9578e5476",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2a23286817b1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6ea6301020dc",
+          "_type": "span",
+          "marks": [],
+          "text": "3. Electrical Safety and Continuity Testing"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "f950474faef4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "874f2fd25d6e",
+          "_type": "span",
+          "marks": [],
+          "text": "Safety testing comes before accuracy testing for a reason. You can't trust a reading from a circuit you haven't proven is safe and correctly wired."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "574956aa7bf0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3306f1251d84",
+          "_type": "span",
+          "marks": [],
+          "text": "The technical core is voltage and current verification, instrument-transformer identification, phase association and polarity. Ontario Energy Board review material on multiple-customer metering systems is blunt about the gap here: generic checklists rarely include independent phase-to-unit validation, transformer-ratio checks, polarity testing, or a documented comparison between the as-built installation and the approved schematic, as set out in this "
+        },
+        {
+          "_key": "34eab1384738",
+          "_type": "span",
+          "marks": [
+            "b8d4c8449cf1"
+          ],
+          "text": "review of the Unit Sub-Metering Code updates"
+        },
+        {
+          "_key": "cd6be5f5e464",
+          "_type": "span",
+          "marks": [],
+          "text": ". That gap is where reversed CTs hide."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "b8d4c8449cf1",
+          "_type": "link",
+          "href": "https://www.oeb.ca/sites/default/files/uploads/documents/regulatorycodes/2025-08/USM%20Code_USMP%20Review%20Updates_20250818.pdf"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "e12573a71d2f",
+      "_type": "externalImage",
+      "alt": "A technician wearing a hard hat and high visibility vest inspects an electrical panel using a multimeter.",
+      "url": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/f1b6389f-8255-4e72-a02b-28e22c08ace8/equipment-commissioning-checklist-electrical-technician.jpg"
+    },
+    {
+      "_key": "ca7e28feac42",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7417425fe3db",
+          "_type": "span",
+          "marks": [],
+          "text": "A commercial installation where a reversed CT polarity survives to go-live produces negative consumption on the affected phase. The billing platform either rejects the interval or, worse, nets it against real usage and understates the tenant's bill for months. An open neutral found during continuity testing is the other common catch, and it's the one that turns an energization into a fault call."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1dd87671ef9d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3e39fe6c651a",
+          "_type": "span",
+          "marks": [],
+          "text": "Run insulation resistance, continuity, polarity, phase rotation and voltage verification in that order, with lockout/tagout applied and residents notified of the interruption window. Record every result with the instrument's serial number and calibration date. If the test isn't traceable to a calibrated instrument, it didn't happen."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a2b35b8fadc9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6fb64e5b403b",
+          "_type": "span",
+          "marks": [],
+          "text": "The staging discipline behind this sequence is explained in this guide to "
+        },
+        {
+          "_key": "80205cba6bf5",
+          "_type": "span",
+          "marks": [
+            "123a5d70e683"
+          ],
+          "text": "what commissioning means in electrical work"
+        },
+        {
+          "_key": "3994bda5e809",
+          "_type": "span",
+          "marks": [],
+          "text": ", and it's the difference between a test sheet and a test programme."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "123a5d70e683",
+          "_type": "link",
+          "href": "https://www.axismeter.com/blog/what-is-commissioning-in-electrical"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "463bd2f1fa90",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "07669a8e853c",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "aa061bdda464",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "158eefc0cf63",
+          "_type": "span",
+          "marks": [],
+          "text": "4. Meter Accuracy Verification and Calibration Check"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "88db703854e7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "88f4435781a8",
+          "_type": "span",
+          "marks": [],
+          "text": "A Canadian submetering project stops being a generic electrical job at this point. Measurement Canada's electricity-meter specification S-E-02 applies to every meter submitted for verification or reverification under the Electricity and Gas Inspection Act, and verification confirms conformance to the approved pattern, including design, features, functions and marking requirements, as described in "
+        },
+        {
+          "_key": "890e093c29a7",
+          "_type": "span",
+          "marks": [
+            "af56cc852d73"
+          ],
+          "text": "Measurement Canada's laws and requirements"
+        },
+        {
+          "_key": "6bba5ea45116",
+          "_type": "span",
+          "marks": [],
+          "text": ". Meters that pass receive verification markings, and those markings are the evidence that the instrument was examined and found compliant."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "af56cc852d73",
+          "_type": "link",
+          "href": "https://ised-isde.canada.ca/site/measurement-canada/en/measurement-canada/laws-and-requirements"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "fe1f28f8fe72",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "55db0a16016f",
+          "_type": "span",
+          "marks": [],
+          "text": "The checklist should record the meter make, model, serial number, approved configuration, inspection method, test results, verification mark and the identity of whoever performed the work. It should also capture the applicable reverification interval, because compliant meters stay in service only for the periods prescribed in bulletin E-26. One historical marker is worth knowing: Measurement Canada stopped providing meter-shop verification and reverification for single-phase and polyphase energy meters on April 1, 2000, shifting that work to authorized service providers."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "cf4e83b0fb44",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e3481b4fa7d3",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Practical rule:"
+        },
+        {
+          "_key": "765859a06c2b",
+          "_type": "span",
+          "marks": [],
+          "text": " verify the CT ratio against the physical nameplate, not the drawing and not the software default. Nameplates don't get revised; drawings do."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "b46434f21559",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "294bdf724940",
+          "_type": "span",
+          "marks": [],
+          "text": "In the field, accuracy verification means comparing meter output against a reference load on a sample, checking test-mode outputs, and confirming that the measurement chain, CTs and voltage connections included, produces readings consistent with that reference. A multifamily project that verifies a documented sample and files the results has a defensible basis for its billing methodology. A project that files only a commissioning certificate does not."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1eb926c8eed6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3f2357613ff0",
+          "_type": "span",
+          "marks": [],
+          "text": "Keep calibration certificates and verification records for the full agreement term. Hardware cost is a separate question from verification, and this breakdown of "
+        },
+        {
+          "_key": "f349b0bd4550",
+          "_type": "span",
+          "marks": [
+            "b9b06386222c"
+          ],
+          "text": "smart meter installation costs in Queensland"
+        },
+        {
+          "_key": "31dfff7cf3ab",
+          "_type": "span",
+          "marks": [],
+          "text": " is a useful reference for how device and labour costs split on a metering project."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "b9b06386222c",
+          "_type": "link",
+          "href": "https://dlgelectrical.com.au/dlg-blog/smart-meter-installation/"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "a1afaa542ddc",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a2270166e837",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "779a532943c6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2cb8cf63eff5",
+          "_type": "span",
+          "marks": [],
+          "text": "5. Communications and Data Integrity Testing"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "de68d1226039",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "609e4b2f4ad0",
+          "_type": "span",
+          "marks": [],
+          "text": "A meter that reads correctly but transmits badly produces the same outcome as a broken meter: estimated bills and disputes. This gate proves the data path, not just the device."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0892c81c50f2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "59d47b96198e",
+          "_type": "span",
+          "marks": [],
+          "text": "Ontario's Unit Sub-Metering Code requires providers to document and make available their validation, estimation and editing process, often called VEE, and permits scrutiny by consumers, the Ontario Energy Board and Measurement Canada, according to the "
+        },
+        {
+          "_key": "dcf019a2bda9",
+          "_type": "span",
+          "marks": [
+            "7ae3fdff5560"
+          ],
+          "text": "Unit Sub-Metering Code"
+        },
+        {
+          "_key": "7025bec78522",
+          "_type": "span",
+          "marks": [],
+          "text": ". The same code requires competency for personnel performing metering services and documented review when work is done by someone without recognized qualifications. It also requires diligence in detecting and acting on meter tampering, which puts physical inspection and communications alerting inside commissioning acceptance rather than in ongoing maintenance."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "7ae3fdff5560",
+          "_type": "link",
+          "href": "https://www.oeb.ca/sites/default/files/uploads/documents/regulatorycodes/2020-03/Unit-Sub-Metering-Code-20200301.pdf"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "b0cfdc56e618",
+      "_type": "externalImage",
+      "alt": "A digital building energy meter displays data on a wall, synced with a tablet showing energy analytics dashboard.",
+      "url": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/7bcfdaff-1474-4f9a-8a4f-c0444f675ea4/equipment-commissioning-checklist-energy-meter.jpg"
+    },
+    {
+      "_key": "caece69ac0cc",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6e37f4269638",
+          "_type": "span",
+          "marks": [],
+          "text": "Test in the places that are inconvenient. A high-rise that passes signal checks in the lobby and the second floor can still lose the parkade and the lower mechanical rooms, which is exactly where a repeater gets added after the first missed read. Basements, utility rooms and end-of-run suites are the test points that matter."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "20cc50967808",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "58dc18ebd4b5",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Full-cycle test."
+        },
+        {
+          "_key": "67d897f7e9b7",
+          "_type": "span",
+          "marks": [],
+          "text": " Run a complete billing cycle on a sample of meters before go-live, not a spot reading."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "165c2264bcf8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c30e0101b73a",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Time synchronization."
+        },
+        {
+          "_key": "611b56d8883e",
+          "_type": "span",
+          "marks": [],
+          "text": " Confirm every meter's clock against the platform. A missed sync assigns reads to the wrong billing period, and correcting it later means rebuilding invoices."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9a7289d44da3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "027af5a1e213",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Missing-read alerts."
+        },
+        {
+          "_key": "6369c33a8edc",
+          "_type": "span",
+          "marks": [],
+          "text": " Set them to fire within a day. A gap discovered at month end is already a billing problem."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "17f92be73311",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "28c93bec0936",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "VEE thresholds in writing."
+        },
+        {
+          "_key": "c0efbe24403d",
+          "_type": "span",
+          "marks": [],
+          "text": " Name who owns missing interval data, how estimated consumption is disclosed, and when a meter comes off billing."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "44f9a4c14ca7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "25d8bd7926e8",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0e92ee586a87",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4e154e2357d5",
+          "_type": "span",
+          "marks": [],
+          "text": "6. Leak and Flood Detection Sensor Functional Testing"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "2ef7b85e4e63",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c8127051eab0",
+          "_type": "span",
+          "marks": [],
+          "text": "Water sensors fail in a specific and predictable way. They sit for two years, the battery dies or the notification list goes stale, and the first real activation tells nobody."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7896216ec69c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "134071d2e81d",
+          "_type": "span",
+          "marks": [],
+          "text": "Test each sensor with water on the actual sensing surface, then follow the alert all the way to a live human. A test that lights up an indicator on the device but never reaches a phone proves nothing. In a condominium where a test alarm routed to a former property manager's number, the correction took ten minutes at commissioning and would have taken a flooded corridor to discover otherwise."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6dc643ce1a08",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ffad82e85114",
+          "_type": "span",
+          "marks": [],
+          "text": "The other half of this gate is placement. A sensor under a dishwasher catches a slow supply-line leak within hours and limits damage to a subfloor. The same sensor in a corridor closet catches nothing. Mark sensor locations on floor plans so maintenance staff can find them without pulling apart cabinets, and record battery status and expected replacement dates at handover."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9e8786757cf7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "81e7937ebc84",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Test the full chain."
+        },
+        {
+          "_key": "1ced74370602",
+          "_type": "span",
+          "marks": [],
+          "text": " Sensor to gateway to platform to on-call contact."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "07007ae8d298",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "960419598bd0",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Review escalation paths with the property team."
+        },
+        {
+          "_key": "baa4b87e9b68",
+          "_type": "span",
+          "marks": [],
+          "text": " Who gets the first alert, who gets the second, and what happens at 2 a.m."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5484785087f9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "73f73e81fee8",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Confirm threshold behaviour."
+        },
+        {
+          "_key": "fc74e893a095",
+          "_type": "span",
+          "marks": [],
+          "text": " Some sensors alarm on moisture film, others need standing water. Know which you installed."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "39c8bf70327c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4b21b46c7523",
+          "_type": "span",
+          "marks": [],
+          "text": "Leak and flood detection is included in every Axis Meter Solutions water installation, and the "
+        },
+        {
+          "_key": "1ff237f1205e",
+          "_type": "span",
+          "marks": [
+            "747bd317cc81"
+          ],
+          "text": "leak detection solutions"
+        },
+        {
+          "_key": "708bc8e76330",
+          "_type": "span",
+          "marks": [],
+          "text": " scope covers sensor placement, alerting and the notification chain that this gate is designed to prove."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "747bd317cc81",
+          "_type": "link",
+          "href": "https://www.axismeter.com/solutions/leak-detection"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "2b93f757a460",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4ae05fc69fa9",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "532ce35845d1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a0312c81c07d",
+          "_type": "span",
+          "marks": [],
+          "text": "7. Billing System Integration and Unit Mapping Validation"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "3d905a9c086a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a3a5941504cb",
+          "_type": "span",
+          "marks": [],
+          "text": "Billing is the final gate, and it's the one most often treated as a formality. It shouldn't be. Measurement Canada requires the contractor to commission a multiple-customer metering system before service activation, with initial installation verification performed concurrently where possible and no later than one year after activation, under the "
+        },
+        {
+          "_key": "6a036d411166",
+          "_type": "span",
+          "marks": [
+            "3fd5cdfdfda1"
+          ],
+          "text": "installation requirements for multiple customer metering systems"
+        },
+        {
+          "_key": "0f6bb677ff61",
+          "_type": "span",
+          "marks": [],
+          "text": "."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "3fd5cdfdfda1",
+          "_type": "link",
+          "href": "https://ised-isde.canada.ca/site/measurement-canada/en/laws-and-requirements/s-e-04-installation-requirements-multiple-customer-metering-systems"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "dc0754b6a6d7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3b4b5aecf1be",
+          "_type": "span",
+          "marks": [],
+          "text": "That one-year window shapes how you file everything else. The commissioning record isn't a one-day closeout; it's the evidence base for a verification that may land months later. If the as-built schematic, field wiring, phase sequence, CT polarity, meter configuration and customer-service assignment don't all agree, the audit finds it."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "825efdf54c8b",
+      "_type": "externalImage",
+      "alt": "A five-step submetering commissioning process flowchart illustrating how to ensure accurate billing for building utility management.",
+      "url": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/4e7e83eb-5d8b-4ae6-b12c-781c0d21730e/equipment-commissioning-checklist-billing-process.jpg"
+    },
+    {
+      "_key": "f8d5572565d5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "410b1b3e5ac9",
+          "_type": "span",
+          "marks": [],
+          "text": "Before any invoice goes out, run at least one full test billing cycle with sample tenants. A test invoice that reveals an incorrect rate applied to one suite category is a five-minute fix. The same error found by a tenant in February is a credit note and a credibility problem."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5a775a99ed49",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "139d2748c052",
+          "_type": "span",
+          "marks": [],
+          "text": "Then reconcile. Compare the bulk meter total against the sum of submeters and document the variance. A six percent gap on a project usually means an unmetered common load, and finding it during commissioning is far cheaper than defending it later. A discrepancy log with corrective action, retest evidence and final approval beats a pass/fail checkbox every time, because it preserves the trail needed to resolve a billing dispute."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "591aba1c3526",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b9670c84ffd8",
+          "_type": "span",
+          "marks": [],
+          "text": "We confirm jurisdiction-specific requirements, equipment approvals and tenant-billing rules before a project proceeds, which is where most mapping errors get designed out."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9906c2cee72b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e001f6078420",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5c8ec62f1dc1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "86a2144ea90b",
+          "_type": "span",
+          "marks": [],
+          "text": "8. Commissioning Documentation, Handover, and Training"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "a44b8e50b09d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "990875256d8b",
+          "_type": "span",
+          "marks": [],
+          "text": "The last gate is a handover, not a file dump. As-built records, test reports, calibration certificates, warranty information, operation and maintenance documentation, contact lists and a signed acceptance certificate all move to the owner or property manager, together with system access and the operating knowledge to use it."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "4c8ad4873960",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5bc12cdbbf33",
+          "_type": "span",
+          "marks": [],
+          "text": "The business case for doing this properly is measurable. Natural Resources Canada reports that a thorough 2009 study found commissioning produced average energy savings of 13% in new buildings with a typical payback of 4.2 years, and 16% in existing buildings with a payback of just over one year, according to "
+        },
+        {
+          "_key": "ff47c9f0b757",
+          "_type": "span",
+          "marks": [
+            "93d65a50a130"
+          ],
+          "text": "NRCan's commissioning guidance"
+        },
+        {
+          "_key": "f0fe76303e62",
+          "_type": "span",
+          "marks": [],
+          "text": ". The same guidance notes that one Canadian recommissioning exercise discovered additional electrical savings of 800 gigajoules during the following year, and places typical recommissioning savings between 5% and 20% for existing buildings."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "93d65a50a130",
+          "_type": "link",
+          "href": "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/building-energy-efficiency/commissioning-new-buildings.html"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "e11020559b1f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "cea3af35e20e",
+          "_type": "span",
+          "marks": [],
+          "text": "Those numbers only show up if someone retains baseline readings, exception logs and corrective-action records, and schedules a post-occupancy review. A signed startup form proves the equipment was installed. A defensible record shows the system performs after integration with the building and its operating processes."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "dae5bad5baa0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "02c0882b4260",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Keep a running log from day one."
+        },
+        {
+          "_key": "90d80db7bb23",
+          "_type": "span",
+          "marks": [],
+          "text": " Compiling records at the end guarantees gaps."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "87b194bd0705",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2ef4bd3ce2ab",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Include photos of installed equipment and labeled locations."
+        },
+        {
+          "_key": "8dcc321928db",
+          "_type": "span",
+          "marks": [],
+          "text": " Future staff will thank you."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6b0f89fb96f1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4becad16832e",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Book a 30 to 60 day review."
+        },
+        {
+          "_key": "5e4ec5ac2d17",
+          "_type": "span",
+          "marks": [],
+          "text": " Confirm billing and alerts are working in production, not just in test."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "28e01bb12a66",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3e2b52643295",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Train the people who answer the phone."
+        },
+        {
+          "_key": "6c374f6be487",
+          "_type": "span",
+          "marks": [],
+          "text": " A documented escalation chart shortens after-hours response more than any device upgrade."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6b15b2296453",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2749f1a44904",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3bef8780c19f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "194a661f30d5",
+          "_type": "span",
+          "marks": [],
+          "text": "How Each Commissioning Check Compares"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "da136bdc869d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "23c5a8274915",
+          "_type": "span",
+          "marks": [],
+          "text": "Item"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "af965e47c83a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2d0696758957",
+          "_type": "span",
+          "marks": [],
+          "text": "Primary Focus"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "19f690fe2f7e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "75bc7a07ed13",
+          "_type": "span",
+          "marks": [],
+          "text": "Standards Referenced"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "996443432180",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9d6eee2947de",
+          "_type": "span",
+          "marks": [],
+          "text": "Main Trade-Off"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6286a23a08bb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "932ea06df4ce",
+          "_type": "span",
+          "marks": [],
+          "text": "Pre-Commissioning Design and Documentation Review"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0b961f80e683",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aeffdeb58fe5",
+          "_type": "span",
+          "marks": [],
+          "text": "Verify approved designs, meter selections, and unit mapping before energization"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "37db8f21b70f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "780246e3381d",
+          "_type": "span",
+          "marks": [],
+          "text": "ASHRAE Guideline 0; Measurement Canada; Canadian Electrical Code"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "80fea17502f4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4bcf4074fb0b",
+          "_type": "span",
+          "marks": [],
+          "text": "Prevents rework, but depends on accurate drawings and early coordination"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "4649f6417623",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c448ccc2fdb0",
+          "_type": "span",
+          "marks": [],
+          "text": "Physical Installation and Mechanical Inspection"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b65bfbf2c0ad",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "addf290eacb6",
+          "_type": "span",
+          "marks": [],
+          "text": "Check meter mounting, wiring, labeling, access, and physical protection"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ebffbb51f5dd",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c25641e9f232",
+          "_type": "span",
+          "marks": [],
+          "text": "NETA Acceptance Testing Specifications; National Electrical Code (NFPA 70)"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ce6432358738",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a5a64c22132a",
+          "_type": "span",
+          "marks": [],
+          "text": "Improves reliability and maintainability, but inspections can be time-consuming and late fixes disruptive"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "57ef810154dc",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "bc83ea03585f",
+          "_type": "span",
+          "marks": [],
+          "text": "Electrical Safety and Continuity Testing"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2fc72e642a51",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "50019dfdb04d",
+          "_type": "span",
+          "marks": [],
+          "text": "Confirm safe grounding, wiring, polarity, phase sequence, and voltage before energization"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "033145dea7b3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "555303805fc1",
+          "_type": "span",
+          "marks": [],
+          "text": "NETA; NFPA 70E; Canadian Electrical Code"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "4b2261c48ec9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c0aed26c455d",
+          "_type": "span",
+          "marks": [],
+          "text": "Prevents hazards and measurement errors, but requires qualified staff and may interrupt power"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8b44c7ec1bd8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b09db1ce67aa",
+          "_type": "span",
+          "marks": [],
+          "text": "Meter Accuracy Verification and Calibration Check"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d50927cd1fc8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3d0ccbd26bd0",
+          "_type": "span",
+          "marks": [],
+          "text": "Confirm meter and measurement-chain accuracy for defensible billing"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "259880071244",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "98d4b1fb4996",
+          "_type": "span",
+          "marks": [],
+          "text": "Measurement Canada; ANSI C12.20; NIST measurement traceability"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "133930a383d4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8bb52d49e5e1",
+          "_type": "span",
+          "marks": [],
+          "text": "Supports accurate billing and audit records, but requires trained staff and potentially costly equipment"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "720e5cedf646",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a65b23b96dfe",
+          "_type": "span",
+          "marks": [],
+          "text": "Communications and Data Integrity Testing"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5e2f00a01a81",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "eceb6ad68778",
+          "_type": "span",
+          "marks": [],
+          "text": "Verify reliable meter communications, complete readings, and accurate timestamps"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "fe165f7cc349",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "02f14ee510df",
+          "_type": "span",
+          "marks": [],
+          "text": "IEEE 802.15.4; Measurement Canada"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "38d79a3f663c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c477552237c8",
+          "_type": "span",
+          "marks": [],
+          "text": "Supports timely billing and monitoring, but building conditions and network dependencies can cause failures"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5217423dfdfd",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "401e5ae948eb",
+          "_type": "span",
+          "marks": [],
+          "text": "Leak and Flood Detection Sensor Functional Testing"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "92fd246499d8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "563ec1a9b9a4",
+          "_type": "span",
+          "marks": [],
+          "text": "Test sensor placement, alarms, batteries, signals, and notification routes"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e028c03f8807",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b51ae8ffd8e4",
+          "_type": "span",
+          "marks": [],
+          "text": "Property insurer water-loss prevention programs; AWWA water-loss management guidance"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c13f367dded6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4e0f65e9235b",
+          "_type": "span",
+          "marks": [],
+          "text": "Enables earlier leak response, but poor placement or thresholds can cause missed leaks or false alarms"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b35f17897776",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "eb435558031e",
+          "_type": "span",
+          "marks": [],
+          "text": "Billing System Integration and Unit Mapping Validation"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2efa2884d6d7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "67aa587b5a55",
+          "_type": "span",
+          "marks": [],
+          "text": "Confirm meter-to-account mapping, rates, allocation rules, and test invoices"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "eaeef1172a2d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "26cafca1eacd",
+          "_type": "span",
+          "marks": [],
+          "text": "Ontario Energy Board sub-metering requirements; provincial and state utility regulators"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d587f5bdf36c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c6357b0d4c0d",
+          "_type": "span",
+          "marks": [],
+          "text": "Prevents billing errors and reveals consumption gaps, but mappings and rules need ongoing maintenance"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7a9e635e7a67",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4cbea7316db4",
+          "_type": "span",
+          "marks": [],
+          "text": "Commissioning Documentation, Handover, and Training"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "909b27e78b64",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "11538954cc10",
+          "_type": "span",
+          "marks": [],
+          "text": "Transfer records, system access, operating guidance, and responsibilities"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c16334f57de2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "87ef579d4166",
+          "_type": "span",
+          "marks": [],
+          "text": "ASHRAE Guideline 0; ASHRAE Guideline 1.1"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8718fa7273b1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9336c9374797",
+          "_type": "span",
+          "marks": [],
+          "text": "Supports ongoing operations and audits, but requires complete records and may need refresher training"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9a8420de7770",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ff52c14351e9",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5b26d85647e9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b119b22c146f",
+          "_type": "span",
+          "marks": [],
+          "text": "Turn the Checklist Into a Go-Live Gate"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "e3b7da54af72",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4b7dd86216fa",
+          "_type": "span",
+          "marks": [],
+          "text": "Treat these eight checks as gates rather than a to-do list. No meter gets energized without design review and electrical testing closed. No invoice goes out until the billing reconciliation lands inside an agreed tolerance. The order is the control; a checklist that lets stage seven start before stage three finishes is just paperwork with better formatting."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "071281c30557",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "332f95be47a2",
+          "_type": "span",
+          "marks": [],
+          "text": "Start with two moves. Request as-built drawings and build the master meter schedule before kickoff, then assign one named owner to each gate with the authority to hold it shut. When a gate fails, the fix goes on a discrepancy log with a retest date, and the next stage waits. That discipline is what turns a commissioning file into something you can hand to a regulator, a new property manager or a tenant who disputes a bill."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "299433e197e3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1d0528dfbe4d",
+          "_type": "span",
+          "marks": [],
+          "text": "A free consultation with Axis Meter Solutions is a practical place to check your scope before kickoff, because the building layout and current utility setup usually reveal which gates will be hard on your property. We assess the building's layout and existing systems, confirm which approvals and billing rules apply in your jurisdiction, and outline the next step. That conversation costs nothing and tends to surface the mapping questions early, which is where they're cheapest to answer."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "400e14046240",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5a3a2f8591e6",
+          "_type": "span",
+          "marks": [],
+          "text": "Every one of these gates is work Axis Meter Solutions already owns under a submetering agreement, from equipment selection and Measurement Canada approved metering through commissioning, data validation, unit mapping, tenant billing setup and ongoing maintenance. We handle the approvals, coordinate with your electrician for access, and confirm jurisdiction-specific requirements before a project proceeds, so the checklist isn't something you have to run alone. Visit "
+        },
+        {
+          "_key": "5cba2f29548d",
+          "_type": "span",
+          "marks": [
+            "07885fca1814"
+          ],
+          "text": "Axis Meter Solutions"
+        },
+        {
+          "_key": "a3fd76246166",
+          "_type": "span",
+          "marks": [],
+          "text": " to book a free assessment of your building and see what a gated commissioning process looks like on your property."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "07885fca1814",
+          "_type": "link",
+          "href": "https://axismeter.com"
+        }
+      ],
+      "style": "normal"
+    }
+  ],
+  "category": "Submetering",
+  "excerpt": "Use the equipment commissioning checklist covering meter setup, calibration, communications, safety, and billing readiness before tenants are billed.",
+  "featuredImageUrl": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/d3166a3e-84be-4d9e-a6a1-9e0b85a76305/equipment-commissioning-checklist-industrial-sketch.jpg",
+  "noIndex": false,
+  "outrankId": "ec0a2881-1fa2-4d3c-a5a5-a85538a15b8c",
+  "publishedAt": "2026-12-12T08:51:26.683294+00:00",
+  "slug": {
+    "_type": "slug",
+    "current": "equipment-commissioning-checklist"
+  },
+  "source": "outrank",
+  "sourceHtml": "<p>Three weeks after go-live, a tenant in a 120-suite building forwards a screenshot. Her January bill is double last January&#39;s, and she wants an explanation. The meters are fine. A CT ratio was keyed in at 200/5 instead of 100/5 on one riser, one suite got mapped to the meter next door, and nobody tested whether the interval data arriving at the billing platform matched what the device was recording. Three small errors, all invisible on the day an electrician wrote &quot;meter energized&quot; on a sign-off sheet.</p>\n<p>A commissioning record isn&#39;t a receipt for installation. It&#39;s the evidence that the system measures, transmits and bills correctly, and that evidence has to be produced in a fixed order, where each stage passes before the next one starts. Skip a gate and you don&#39;t find out until a tenant does.</p>\n<p>The eight checks below run in that sequence, from paperwork to billing. Each one names the failure it prevents, because the cost of a skipped check is never the check itself. It&#39;s the rework, the credit notes, and the resident who stops trusting every invoice that follows.</p>\n<h2>Table of Contents</h2>\n<ul>\n<li><a href=\"#1-pre-commissioning-design-and-documentation-review\">1. Pre-Commissioning Design and Documentation Review</a></li>\n<li><a href=\"#2-physical-installation-and-mechanical-inspection\">2. Physical Installation and Mechanical Inspection</a></li>\n<li><a href=\"#3-electrical-safety-and-continuity-testing\">3. Electrical Safety and Continuity Testing</a></li>\n<li><a href=\"#4-meter-accuracy-verification-and-calibration-check\">4. Meter Accuracy Verification and Calibration Check</a></li>\n<li><a href=\"#5-communications-and-data-integrity-testing\">5. Communications and Data Integrity Testing</a></li>\n<li><a href=\"#6-leak-and-flood-detection-sensor-functional-testing\">6. Leak and Flood Detection Sensor Functional Testing</a></li>\n<li><a href=\"#7-billing-system-integration-and-unit-mapping-validation\">7. Billing System Integration and Unit Mapping Validation</a></li>\n<li><a href=\"#8-commissioning-documentation-handover-and-training\">8. Commissioning Documentation, Handover, and Training</a></li>\n<li><a href=\"#how-each-commissioning-check-compares\">How Each Commissioning Check Compares</a></li>\n<li><a href=\"#turn-the-checklist-into-a-go-live-gate\">Turn the Checklist Into a Go-Live Gate</a></li>\n</ul>\n<p><a id=\"1-pre-commissioning-design-and-documentation-review\"></a></p>\n<h2>1. Pre-Commissioning Design and Documentation Review</h2>\n<p>Nothing gets energized until the paperwork matches the building. The <a href=\"https://natural-resources.canada.ca/sites/www.nrcan.gc.ca/files/canmetenergy/files/cx-guide-eng.pdf\">Natural Resources Canada commissioning guide</a> treats a verification checklist as a written record of the steps needed to confirm equipment is properly installed and started before functional testing, and it lists checklists, report forms, schematics, training plans and commissioning reports as separate deliverables. The design review is where those deliverables get named and owned.</p>\n<p>Three documents carry the weight of this gate:</p>\n<ul>\n<li><strong>Approved drawings and panel schedules.</strong> The as-built set, not the tender set. Confirm every meter location against a real panel and a real circuit.</li>\n<li><strong>A master meter schedule.</strong> One line per meter linking serial number, suite or common load, panel, CT ratio and communication address. This becomes the reference every later gate is checked against.</li>\n<li><strong>Written confirmation of approval requirements.</strong> For billing-grade electricity meters in Canada, that means knowing which approval path applies before the equipment is ordered, not after it lands.</li>\n</ul>\n<p>The failure this prevents is expensive and quiet. Say a mid-rise&#39;s riser drawings carry a different suite numbering scheme than the physical unit labels, with floors numbered from the lobby on paper and from the parkade in the field. Nobody notices at install. They notice when a top-floor suite is billed for a ground-floor unit&#39;s consumption. Catching that in a document review costs an afternoon. Catching it after three billing cycles costs credits, an apology letter and a regulator conversation.</p>\n<p>A commercial retrofit version of the same problem is a common-area panel mapped to a tenant meter. The tenant pays for corridor lighting and nobody can explain the jump in their summer usage.</p>\n<blockquote>\n<p>Get the as-built drawings and panel schedules from the owner or electrical contractor weeks before kickoff. Chasing them during the install week is how substitutions get waved through.</p>\n</blockquote>\n<p><a id=\"2-physical-installation-and-mechanical-inspection\"></a></p>\n<h2>2. Physical Installation and Mechanical Inspection</h2>\n<p><img src=\"https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/89d39d7f-013d-4068-8ce1-947991e088c7/equipment-commissioning-checklist-electrical-technician.jpg\" alt=\"A technician wearing safety gear inspects a building submeter while documenting data on a digital tablet.\"></p>\n<p>Walk the installation before you test it. This gate confirms that meters, sensors, enclosures and wiring sit where the drawings say, at a serviceable height, with clearances intact, labels legible and tamper seals recorded by serial number. It&#39;s also the last chance to catch an environment problem while the walls are still open.</p>\n<p>Two failures dominate. The first is location. A condominium project I&#39;d point to as a cautionary case had meters installed in a damp utility closet shared with irrigation equipment; the inspection found condensation on the enclosures and the crew relocated them to a dry room before corrosion set in. Meters survive a lot, but not years of standing humidity on terminal covers.</p>\n<p>The second is labeling. Inconsistent or missing labels turn a routine service call into hours of circuit tracing, and they make the later mapping gate almost impossible to close. Adopt one labeling standard across the portfolio and photograph every meter location with its label in frame.</p>\n<p>The installation sequence itself matters as much as the inspection, and the steps for wet-side work are set out in this <a href=\"https://www.axismeter.com/blog/water-meter-installation-procedure\">water meter installation procedure</a>, which is worth reading before the crew mobilizes rather than after.</p>\n<ul>\n<li><strong>Inspect before close-up.</strong> Coordinate with the site electrician to sign off meter locations before ceilings and wall finishes go back.</li>\n<li><strong>Photograph everything.</strong> One photo per meter showing serial number, label and surrounding enclosure. It settles arguments later.</li>\n<li><strong>Record seals by number.</strong> A broken seal with no record of who broke it is a tampering question you can&#39;t answer.</li>\n</ul>\n<p><a id=\"3-electrical-safety-and-continuity-testing\"></a></p>\n<h2>3. Electrical Safety and Continuity Testing</h2>\n<p>Safety testing comes before accuracy testing for a reason. You can&#39;t trust a reading from a circuit you haven&#39;t proven is safe and correctly wired.</p>\n<p>The technical core is voltage and current verification, instrument-transformer identification, phase association and polarity. Ontario Energy Board review material on multiple-customer metering systems is blunt about the gap here: generic checklists rarely include independent phase-to-unit validation, transformer-ratio checks, polarity testing, or a documented comparison between the as-built installation and the approved schematic, as set out in this <a href=\"https://www.oeb.ca/sites/default/files/uploads/documents/regulatorycodes/2025-08/USM%20Code_USMP%20Review%20Updates_20250818.pdf\">review of the Unit Sub-Metering Code updates</a>. That gap is where reversed CTs hide.</p>\n<p><img src=\"https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/f1b6389f-8255-4e72-a02b-28e22c08ace8/equipment-commissioning-checklist-electrical-technician.jpg\" alt=\"A technician wearing a hard hat and high visibility vest inspects an electrical panel using a multimeter.\"></p>\n<p>A commercial installation where a reversed CT polarity survives to go-live produces negative consumption on the affected phase. The billing platform either rejects the interval or, worse, nets it against real usage and understates the tenant&#39;s bill for months. An open neutral found during continuity testing is the other common catch, and it&#39;s the one that turns an energization into a fault call.</p>\n<p>Run insulation resistance, continuity, polarity, phase rotation and voltage verification in that order, with lockout/tagout applied and residents notified of the interruption window. Record every result with the instrument&#39;s serial number and calibration date. If the test isn&#39;t traceable to a calibrated instrument, it didn&#39;t happen.</p>\n<p>The staging discipline behind this sequence is explained in this guide to <a href=\"https://www.axismeter.com/blog/what-is-commissioning-in-electrical\">what commissioning means in electrical work</a>, and it&#39;s the difference between a test sheet and a test programme.</p>\n<p><a id=\"4-meter-accuracy-verification-and-calibration-check\"></a></p>\n<h2>4. Meter Accuracy Verification and Calibration Check</h2>\n<p>A Canadian submetering project stops being a generic electrical job at this point. Measurement Canada&#39;s electricity-meter specification S-E-02 applies to every meter submitted for verification or reverification under the Electricity and Gas Inspection Act, and verification confirms conformance to the approved pattern, including design, features, functions and marking requirements, as described in <a href=\"https://ised-isde.canada.ca/site/measurement-canada/en/measurement-canada/laws-and-requirements\">Measurement Canada&#39;s laws and requirements</a>. Meters that pass receive verification markings, and those markings are the evidence that the instrument was examined and found compliant.</p>\n<p>The checklist should record the meter make, model, serial number, approved configuration, inspection method, test results, verification mark and the identity of whoever performed the work. It should also capture the applicable reverification interval, because compliant meters stay in service only for the periods prescribed in bulletin E-26. One historical marker is worth knowing: Measurement Canada stopped providing meter-shop verification and reverification for single-phase and polyphase energy meters on April 1, 2000, shifting that work to authorized service providers.</p>\n<blockquote>\n<p><strong>Practical rule:</strong> verify the CT ratio against the physical nameplate, not the drawing and not the software default. Nameplates don&#39;t get revised; drawings do.</p>\n</blockquote>\n<p>In the field, accuracy verification means comparing meter output against a reference load on a sample, checking test-mode outputs, and confirming that the measurement chain, CTs and voltage connections included, produces readings consistent with that reference. A multifamily project that verifies a documented sample and files the results has a defensible basis for its billing methodology. A project that files only a commissioning certificate does not.</p>\n<p>Keep calibration certificates and verification records for the full agreement term. Hardware cost is a separate question from verification, and this breakdown of <a href=\"https://dlgelectrical.com.au/dlg-blog/smart-meter-installation/\">smart meter installation costs in Queensland</a> is a useful reference for how device and labour costs split on a metering project.</p>\n<p><a id=\"5-communications-and-data-integrity-testing\"></a></p>\n<h2>5. Communications and Data Integrity Testing</h2>\n<p>A meter that reads correctly but transmits badly produces the same outcome as a broken meter: estimated bills and disputes. This gate proves the data path, not just the device.</p>\n<p>Ontario&#39;s Unit Sub-Metering Code requires providers to document and make available their validation, estimation and editing process, often called VEE, and permits scrutiny by consumers, the Ontario Energy Board and Measurement Canada, according to the <a href=\"https://www.oeb.ca/sites/default/files/uploads/documents/regulatorycodes/2020-03/Unit-Sub-Metering-Code-20200301.pdf\">Unit Sub-Metering Code</a>. The same code requires competency for personnel performing metering services and documented review when work is done by someone without recognized qualifications. It also requires diligence in detecting and acting on meter tampering, which puts physical inspection and communications alerting inside commissioning acceptance rather than in ongoing maintenance.</p>\n<p><img src=\"https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/7bcfdaff-1474-4f9a-8a4f-c0444f675ea4/equipment-commissioning-checklist-energy-meter.jpg\" alt=\"A digital building energy meter displays data on a wall, synced with a tablet showing energy analytics dashboard.\"></p>\n<p>Test in the places that are inconvenient. A high-rise that passes signal checks in the lobby and the second floor can still lose the parkade and the lower mechanical rooms, which is exactly where a repeater gets added after the first missed read. Basements, utility rooms and end-of-run suites are the test points that matter.</p>\n<ul>\n<li><strong>Full-cycle test.</strong> Run a complete billing cycle on a sample of meters before go-live, not a spot reading.</li>\n<li><strong>Time synchronization.</strong> Confirm every meter&#39;s clock against the platform. A missed sync assigns reads to the wrong billing period, and correcting it later means rebuilding invoices.</li>\n<li><strong>Missing-read alerts.</strong> Set them to fire within a day. A gap discovered at month end is already a billing problem.</li>\n<li><strong>VEE thresholds in writing.</strong> Name who owns missing interval data, how estimated consumption is disclosed, and when a meter comes off billing.</li>\n</ul>\n<p><a id=\"6-leak-and-flood-detection-sensor-functional-testing\"></a></p>\n<h2>6. Leak and Flood Detection Sensor Functional Testing</h2>\n<p>Water sensors fail in a specific and predictable way. They sit for two years, the battery dies or the notification list goes stale, and the first real activation tells nobody.</p>\n<p>Test each sensor with water on the actual sensing surface, then follow the alert all the way to a live human. A test that lights up an indicator on the device but never reaches a phone proves nothing. In a condominium where a test alarm routed to a former property manager&#39;s number, the correction took ten minutes at commissioning and would have taken a flooded corridor to discover otherwise.</p>\n<p>The other half of this gate is placement. A sensor under a dishwasher catches a slow supply-line leak within hours and limits damage to a subfloor. The same sensor in a corridor closet catches nothing. Mark sensor locations on floor plans so maintenance staff can find them without pulling apart cabinets, and record battery status and expected replacement dates at handover.</p>\n<ul>\n<li><strong>Test the full chain.</strong> Sensor to gateway to platform to on-call contact.</li>\n<li><strong>Review escalation paths with the property team.</strong> Who gets the first alert, who gets the second, and what happens at 2 a.m.</li>\n<li><strong>Confirm threshold behaviour.</strong> Some sensors alarm on moisture film, others need standing water. Know which you installed.</li>\n</ul>\n<p>Leak and flood detection is included in every Axis Meter Solutions water installation, and the <a href=\"https://www.axismeter.com/solutions/leak-detection\">leak detection solutions</a> scope covers sensor placement, alerting and the notification chain that this gate is designed to prove.</p>\n<p><a id=\"7-billing-system-integration-and-unit-mapping-validation\"></a></p>\n<h2>7. Billing System Integration and Unit Mapping Validation</h2>\n<p>Billing is the final gate, and it&#39;s the one most often treated as a formality. It shouldn&#39;t be. Measurement Canada requires the contractor to commission a multiple-customer metering system before service activation, with initial installation verification performed concurrently where possible and no later than one year after activation, under the <a href=\"https://ised-isde.canada.ca/site/measurement-canada/en/laws-and-requirements/s-e-04-installation-requirements-multiple-customer-metering-systems\">installation requirements for multiple customer metering systems</a>.</p>\n<p>That one-year window shapes how you file everything else. The commissioning record isn&#39;t a one-day closeout; it&#39;s the evidence base for a verification that may land months later. If the as-built schematic, field wiring, phase sequence, CT polarity, meter configuration and customer-service assignment don&#39;t all agree, the audit finds it.</p>\n<p><img src=\"https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/4e7e83eb-5d8b-4ae6-b12c-781c0d21730e/equipment-commissioning-checklist-billing-process.jpg\" alt=\"A five-step submetering commissioning process flowchart illustrating how to ensure accurate billing for building utility management.\"></p>\n<p>Before any invoice goes out, run at least one full test billing cycle with sample tenants. A test invoice that reveals an incorrect rate applied to one suite category is a five-minute fix. The same error found by a tenant in February is a credit note and a credibility problem.</p>\n<p>Then reconcile. Compare the bulk meter total against the sum of submeters and document the variance. A six percent gap on a project usually means an unmetered common load, and finding it during commissioning is far cheaper than defending it later. A discrepancy log with corrective action, retest evidence and final approval beats a pass/fail checkbox every time, because it preserves the trail needed to resolve a billing dispute.</p>\n<p>We confirm jurisdiction-specific requirements, equipment approvals and tenant-billing rules before a project proceeds, which is where most mapping errors get designed out.</p>\n<p><a id=\"8-commissioning-documentation-handover-and-training\"></a></p>\n<h2>8. Commissioning Documentation, Handover, and Training</h2>\n<p>The last gate is a handover, not a file dump. As-built records, test reports, calibration certificates, warranty information, operation and maintenance documentation, contact lists and a signed acceptance certificate all move to the owner or property manager, together with system access and the operating knowledge to use it.</p>\n<p>The business case for doing this properly is measurable. Natural Resources Canada reports that a thorough 2009 study found commissioning produced average energy savings of 13% in new buildings with a typical payback of 4.2 years, and 16% in existing buildings with a payback of just over one year, according to <a href=\"https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/building-energy-efficiency/commissioning-new-buildings.html\">NRCan&#39;s commissioning guidance</a>. The same guidance notes that one Canadian recommissioning exercise discovered additional electrical savings of 800 gigajoules during the following year, and places typical recommissioning savings between 5% and 20% for existing buildings.</p>\n<p>Those numbers only show up if someone retains baseline readings, exception logs and corrective-action records, and schedules a post-occupancy review. A signed startup form proves the equipment was installed. A defensible record shows the system performs after integration with the building and its operating processes.</p>\n<ul>\n<li><strong>Keep a running log from day one.</strong> Compiling records at the end guarantees gaps.</li>\n<li><strong>Include photos of installed equipment and labeled locations.</strong> Future staff will thank you.</li>\n<li><strong>Book a 30 to 60 day review.</strong> Confirm billing and alerts are working in production, not just in test.</li>\n<li><strong>Train the people who answer the phone.</strong> A documented escalation chart shortens after-hours response more than any device upgrade.</li>\n</ul>\n<p><a id=\"how-each-commissioning-check-compares\"></a></p>\n<h2>How Each Commissioning Check Compares</h2>\n<table>\n<thead>\n<tr>\n<th>Item</th>\n<th>Primary Focus</th>\n<th>Standards Referenced</th>\n<th>Main Trade-Off</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Pre-Commissioning Design and Documentation Review</td>\n<td>Verify approved designs, meter selections, and unit mapping before energization</td>\n<td>ASHRAE Guideline 0; Measurement Canada; Canadian Electrical Code</td>\n<td>Prevents rework, but depends on accurate drawings and early coordination</td>\n</tr>\n<tr>\n<td>Physical Installation and Mechanical Inspection</td>\n<td>Check meter mounting, wiring, labeling, access, and physical protection</td>\n<td>NETA Acceptance Testing Specifications; National Electrical Code (NFPA 70)</td>\n<td>Improves reliability and maintainability, but inspections can be time-consuming and late fixes disruptive</td>\n</tr>\n<tr>\n<td>Electrical Safety and Continuity Testing</td>\n<td>Confirm safe grounding, wiring, polarity, phase sequence, and voltage before energization</td>\n<td>NETA; NFPA 70E; Canadian Electrical Code</td>\n<td>Prevents hazards and measurement errors, but requires qualified staff and may interrupt power</td>\n</tr>\n<tr>\n<td>Meter Accuracy Verification and Calibration Check</td>\n<td>Confirm meter and measurement-chain accuracy for defensible billing</td>\n<td>Measurement Canada; ANSI C12.20; NIST measurement traceability</td>\n<td>Supports accurate billing and audit records, but requires trained staff and potentially costly equipment</td>\n</tr>\n<tr>\n<td>Communications and Data Integrity Testing</td>\n<td>Verify reliable meter communications, complete readings, and accurate timestamps</td>\n<td>IEEE 802.15.4; Measurement Canada</td>\n<td>Supports timely billing and monitoring, but building conditions and network dependencies can cause failures</td>\n</tr>\n<tr>\n<td>Leak and Flood Detection Sensor Functional Testing</td>\n<td>Test sensor placement, alarms, batteries, signals, and notification routes</td>\n<td>Property insurer water-loss prevention programs; AWWA water-loss management guidance</td>\n<td>Enables earlier leak response, but poor placement or thresholds can cause missed leaks or false alarms</td>\n</tr>\n<tr>\n<td>Billing System Integration and Unit Mapping Validation</td>\n<td>Confirm meter-to-account mapping, rates, allocation rules, and test invoices</td>\n<td>Ontario Energy Board sub-metering requirements; provincial and state utility regulators</td>\n<td>Prevents billing errors and reveals consumption gaps, but mappings and rules need ongoing maintenance</td>\n</tr>\n<tr>\n<td>Commissioning Documentation, Handover, and Training</td>\n<td>Transfer records, system access, operating guidance, and responsibilities</td>\n<td>ASHRAE Guideline 0; ASHRAE Guideline 1.1</td>\n<td>Supports ongoing operations and audits, but requires complete records and may need refresher training</td>\n</tr>\n</tbody></table>\n<p><a id=\"turn-the-checklist-into-a-go-live-gate\"></a></p>\n<h2>Turn the Checklist Into a Go-Live Gate</h2>\n<p>Treat these eight checks as gates rather than a to-do list. No meter gets energized without design review and electrical testing closed. No invoice goes out until the billing reconciliation lands inside an agreed tolerance. The order is the control; a checklist that lets stage seven start before stage three finishes is just paperwork with better formatting.</p>\n<p>Start with two moves. Request as-built drawings and build the master meter schedule before kickoff, then assign one named owner to each gate with the authority to hold it shut. When a gate fails, the fix goes on a discrepancy log with a retest date, and the next stage waits. That discipline is what turns a commissioning file into something you can hand to a regulator, a new property manager or a tenant who disputes a bill.</p>\n<p>A free consultation with Axis Meter Solutions is a practical place to check your scope before kickoff, because the building layout and current utility setup usually reveal which gates will be hard on your property. We assess the building&#39;s layout and existing systems, confirm which approvals and billing rules apply in your jurisdiction, and outline the next step. That conversation costs nothing and tends to surface the mapping questions early, which is where they&#39;re cheapest to answer.</p>\n<hr>\n<p>Every one of these gates is work Axis Meter Solutions already owns under a submetering agreement, from equipment selection and Measurement Canada approved metering through commissioning, data validation, unit mapping, tenant billing setup and ongoing maintenance. We handle the approvals, coordinate with your electrician for access, and confirm jurisdiction-specific requirements before a project proceeds, so the checklist isn&#39;t something you have to run alone. Visit <a href=\"https://axismeter.com\">Axis Meter Solutions</a> to book a free assessment of your building and see what a gated commissioning process looks like on your property.</p>",
+  "tags": [
+    "equipment commissioning checklist",
+    "meter commissioning",
+    "submeter calibration",
+    "utility submetering",
+    "billing readiness"
+  ],
+  "title": "8-Point Equipment Commissioning Checklist for 2026",
+  "updatedAt": "2026-12-12T08:51:30.051Z"
+}
