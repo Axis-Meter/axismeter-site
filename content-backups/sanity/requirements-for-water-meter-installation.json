@@ -1,0 +1,4321 @@
+{
+  "_createdAt": "2026-12-13T09:07:46Z",
+  "_id": "outrank-39575cad-a984-42c5-8e24-f8efdaf31a74",
+  "_rev": "L1NDcRTm5GT75efDPrAzvW",
+  "_type": "blogPost",
+  "_updatedAt": "2026-12-13T09:07:46Z",
+  "author": "Axis Meter Solutions",
+  "body": [
+    {
+      "_key": "7248a5c6b3b0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3af532dc8fd7",
+          "_type": "span",
+          "marks": [],
+          "text": "Picture a typical Tuesday morning on a multifamily retrofit site. Your mechanical drawings cleared the city's building department weeks ago, the plumber finished roughing in the domestic cold water header, and boxes of brand-new meters sit ready in the mechanical room. Then the municipal water inspector walks in, checks the wall behind the main shutoff, and fails the assembly on the spot. The straight pipe run upstream is too short, the backflow preventer sits on the wrong side of the meter, and nobody can produce written approval for the setting."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "027ea4ecd9cc",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f87fe19ffd0d",
+          "_type": "span",
+          "marks": [],
+          "text": "That stall happens because the "
+        },
+        {
+          "_key": "5b58eb675cfb",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "requirements for water meter installation"
+        },
+        {
+          "_key": "d2c3b6f0b591",
+          "_type": "span",
+          "marks": [],
+          "text": " never live in a single codebook. A compliant installation has to satisfy overlapping rules for pipework, device accuracy, municipal clearances, permits, tenant billing, and leak response. Miss one layer and you pay twice, once in field rework and again in delayed occupancy or disputed utility bills."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "914eb94331fb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ba5c160498df",
+          "_type": "span",
+          "marks": [],
+          "text": "This guide maps which authority controls each decision across California and major Canadian municipalities, explains how to verify site fit before ordering hardware, and treats billing governance and leak alerts as core installation specifications rather than afterthoughts."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2ad4f9f97fd8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6e2d337d19f0",
+          "_type": "span",
+          "marks": [],
+          "text": "Table of Contents"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "497a4d064ff4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e8e440349df4",
+          "_type": "span",
+          "marks": [
+            "c2efe4d7ec1e"
+          ],
+          "text": "Water Meter Requirements at a Glance"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "c2efe4d7ec1e",
+          "_type": "link",
+          "href": "#water-meter-requirements-at-a-glance"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "77fb3c45daa1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "bdbf8513fab1",
+          "_type": "span",
+          "marks": [
+            "8bc66037e81a"
+          ],
+          "text": "How to Read the Table for Your Building"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "8bc66037e81a",
+          "_type": "link",
+          "href": "#how-to-read-the-table-for-your-building"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "b4dbd8e49276",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "94f9a5df6dfe",
+          "_type": "span",
+          "marks": [
+            "dab244134ffc"
+          ],
+          "text": "Who Sets Each Rule and Which One Controls"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "dab244134ffc",
+          "_type": "link",
+          "href": "#who-sets-each-rule-and-which-one-controls"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "e9250c45f033",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f94b7172fabb",
+          "_type": "span",
+          "marks": [
+            "10284c3972be"
+          ],
+          "text": "The Checking Sequence That Prevents Rework"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "10284c3972be",
+          "_type": "link",
+          "href": "#the-checking-sequence-that-prevents-rework"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "f9ebfc588d16",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d4fadb61ae4c",
+          "_type": "span",
+          "marks": [
+            "f9f7517ec3bb"
+          ],
+          "text": "California Metering Mandates for New and Existing Service"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "f9f7517ec3bb",
+          "_type": "link",
+          "href": "#california-metering-mandates-for-new-and-existing-service"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "0d51dba9ee75",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1c23469b34b7",
+          "_type": "span",
+          "marks": [
+            "a484bec1e767"
+          ],
+          "text": "Statutory Exemptions and Potable Water Boundaries"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "a484bec1e767",
+          "_type": "link",
+          "href": "#statutory-exemptions-and-potable-water-boundaries"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "104142b5a246",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d2f75781f635",
+          "_type": "span",
+          "marks": [
+            "7b2b90f7f6f1"
+          ],
+          "text": "Legacy Connection Deadlines and Property Scenarios"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "7b2b90f7f6f1",
+          "_type": "link",
+          "href": "#legacy-connection-deadlines-and-property-scenarios"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "8fb990b44a71",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6d008026eacc",
+          "_type": "span",
+          "marks": [
+            "7ad4ebd7310f"
+          ],
+          "text": "Placement Clearances and Common Rejection Fixes"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "7ad4ebd7310f",
+          "_type": "link",
+          "href": "#placement-clearances-and-common-rejection-fixes"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "e02e004b25d4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9f037434b5b8",
+          "_type": "span",
+          "marks": [
+            "3a02a717fa3e"
+          ],
+          "text": "Eight Inspection Rejections and How to Fix Them Before Rough-In"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "3a02a717fa3e",
+          "_type": "link",
+          "href": "#eight-inspection-rejections-and-how-to-fix-them-before-rough-in"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "173bbf222617",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6c8daf0f36e2",
+          "_type": "span",
+          "marks": [
+            "d12c9a9e4167"
+          ],
+          "text": "Site Conditions That Decide Whether Meters Fit"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "d12c9a9e4167",
+          "_type": "link",
+          "href": "#site-conditions-that-decide-whether-meters-fit"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "1a966e733486",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2ae4c925f89b",
+          "_type": "span",
+          "marks": [
+            "29e869a2b12b"
+          ],
+          "text": "Running a Documented Site Survey"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "29e869a2b12b",
+          "_type": "link",
+          "href": "#running-a-documented-site-survey"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "830eafc98b5e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a1f613e7571f",
+          "_type": "span",
+          "marks": [
+            "8092837d195d"
+          ],
+          "text": "Sizing, Testing and Commissioning Checks"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "8092837d195d",
+          "_type": "link",
+          "href": "#sizing-testing-and-commissioning-checks"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "c16fba21f3df",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "66e54d5bba48",
+          "_type": "span",
+          "marks": [
+            "7bba303495bd"
+          ],
+          "text": "Seven Steps from Sizing to Signed Handover"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "7bba303495bd",
+          "_type": "link",
+          "href": "#seven-steps-from-sizing-to-signed-handover"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "60c8f6a770a9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "88bf34e79c91",
+          "_type": "span",
+          "marks": [
+            "3915959f27e4"
+          ],
+          "text": "Tenant Billing and Data Use Rules"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "3915959f27e4",
+          "_type": "link",
+          "href": "#tenant-billing-and-data-use-rules"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "39230bc0ff32",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5ee62afb8971",
+          "_type": "span",
+          "marks": [
+            "9b497dc2a4e6"
+          ],
+          "text": "Six Billing and Data Governance Checks"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "9b497dc2a4e6",
+          "_type": "link",
+          "href": "#six-billing-and-data-governance-checks"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "00b8f98e65e4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9c691cbb1973",
+          "_type": "span",
+          "marks": [
+            "f3e446461579"
+          ],
+          "text": "Leak Detection and Alert Requirements to Plan For"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "f3e446461579",
+          "_type": "link",
+          "href": "#leak-detection-and-alert-requirements-to-plan-for"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "8f13949c9bfb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8e90bce36ebe",
+          "_type": "span",
+          "marks": [
+            "9d4a8890948d"
+          ],
+          "text": "Turning Meter Data into an Actionable Response Plan"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "9d4a8890948d",
+          "_type": "link",
+          "href": "#turning-meter-data-into-an-actionable-response-plan"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "533d7e2cb85b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "cf620973d867",
+          "_type": "span",
+          "marks": [
+            "ad0b15851c79"
+          ],
+          "text": "Pre-Purchase Documents and Next Step"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "ad0b15851c79",
+          "_type": "link",
+          "href": "#pre-purchase-documents-and-next-step"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "2e68f6543171",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "87e4eb0c4970",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5fa02afe29ea",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "bddaee817bf3",
+          "_type": "span",
+          "marks": [],
+          "text": "Water Meter Requirements at a Glance"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "191149f07474",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "078d487f8209",
+          "_type": "span",
+          "marks": [],
+          "text": "Match the building to one jurisdiction row before you order a meter. That row names who has to meter, which document has to approve the setting, and which event starts the requirement. The row works like a title block on a permit set: the wrong authority makes every later detail fail review."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1230abaa40de",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "73094fcb20e4",
+          "_type": "span",
+          "marks": [],
+          "text": "Jurisdiction"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d7f6e6b17324",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "fcf0a72bf86c",
+          "_type": "span",
+          "marks": [],
+          "text": "Who must meter"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c4c66d6d4eab",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7003cfadead9",
+          "_type": "span",
+          "marks": [],
+          "text": "Approval document"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3ff4f74789a4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b11674eb7998",
+          "_type": "span",
+          "marks": [],
+          "text": "When it applies"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "71ac14e7cbc1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "eadfca47e337",
+          "_type": "span",
+          "marks": [],
+          "text": "California, potable water service"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "dad961892916",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "accab865ea6b",
+          "_type": "span",
+          "marks": [],
+          "text": "Water purveyors for new service connections"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "dc175bfa1d53",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "63c3347e097a",
+          "_type": "span",
+          "marks": [],
+          "text": "Utility-approved meter before service activation"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2c9aaab42e24",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "fa7b7e0ce42b",
+          "_type": "span",
+          "marks": [],
+          "text": "New service before activation; existing connections on the supplier's own schedule"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "04b96cd17d22",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "894aa0327613",
+          "_type": "span",
+          "marks": [],
+          "text": "California, new multiunit rental"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "41b8c6080aa7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c3e8694db2e7",
+          "_type": "span",
+          "marks": [],
+          "text": "Newly constructed multiunit and mixed-use rental buildings"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "735b054f4e03",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7c76062d3465",
+          "_type": "span",
+          "marks": [],
+          "text": "2022 California Plumbing Code"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d2b203110963",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ec467ff7eb77",
+          "_type": "span",
+          "marks": [],
+          "text": "Hot and cold water to each individual dwelling unit"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5067f4697b84",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e3a9a873affb",
+          "_type": "span",
+          "marks": [],
+          "text": "Ontario, municipal utility"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "68b829cd6b95",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "64e1b5b40d1a",
+          "_type": "span",
+          "marks": [],
+          "text": "Municipal water utilities such as Utilities Kingston"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "dfe1188e2f40",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b6b825d4cd35",
+          "_type": "span",
+          "marks": [],
+          "text": "Written utility approval of meter setting and backflow arrangement"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "4c90627ef3a1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c8e71b88382d",
+          "_type": "span",
+          "marks": [],
+          "text": "Before installation"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5f1005084c3e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "95c7590d4f0b",
+          "_type": "span",
+          "marks": [],
+          "text": "Regina"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a2163c690e99",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a004cf2c387b",
+          "_type": "span",
+          "marks": [],
+          "text": "Domestic water service"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "af17c9d6c050",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2496032b5c98",
+          "_type": "span",
+          "marks": [],
+          "text": "City of Regina Water Bylaw 8942 and National Plumbing Code of Canada"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6368ced417ee",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b2c142912422",
+          "_type": "span",
+          "marks": [],
+          "text": "When domestic service is installed under the bylaw, including Section 15408 installation requirements"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8992e1ab3fc7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9df4eb395efe",
+          "_type": "span",
+          "marks": [],
+          "text": "Coquitlam"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7497ba12a14f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "250e177b4633",
+          "_type": "span",
+          "marks": [],
+          "text": "New and existing domestic service"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7f3cf31e3f3f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "23e97373634a",
+          "_type": "span",
+          "marks": [],
+          "text": "City-approved radio-read meter"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "69f100811fb4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5fec70e6478b",
+          "_type": "span",
+          "marks": [],
+          "text": "Before procurement and prior to horizontal installation"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1f7d4f063b3a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "58bce9e72e53",
+          "_type": "span",
+          "marks": [],
+          "text": "Calgary"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1fa1f9af6638",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a8a1b2ec01b3",
+          "_type": "span",
+          "marks": [],
+          "text": "New properties under the water-utility framework"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "606e54aed901",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5674082a66f1",
+          "_type": "span",
+          "marks": [],
+          "text": "Utility Site Servicing Bylaw"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "91bbc27c7ed8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6c0540b6cd57",
+          "_type": "span",
+          "marks": [],
+          "text": "Required for new properties prior to servicing approval"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9170e2bc7b19",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1a47d2073841",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1f3dce06d57e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "24af6fa95591",
+          "_type": "span",
+          "marks": [],
+          "text": "How to Read the Table for Your Building"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "69c239a01536",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "77c6ad09efb8",
+          "_type": "span",
+          "marks": [],
+          "text": "Start with the municipality, not the building type."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "aa9f384a6821",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f464a970c4c0",
+          "_type": "span",
+          "marks": [],
+          "text": "A second row applies only when unit-level measurement is a separate duty from the utility service meter. A new apartment building in California is the clearest case of two rows running together. The water purveyor still requires an approved service meter before domestic potable water is turned on. The 2022 California Plumbing Code separately requires hot and cold measurement for each rental dwelling unit. Passing one review does not close the other."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1d920f4fd404",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "39bdc8ac7e93",
+          "_type": "span",
+          "marks": [],
+          "text": "In Canadian cities, the municipal utility row controls the physical setting even when a provincial building code or the National Plumbing Code of Canada is already on the drawing set. A generic mechanical detail copied from a neighbouring town will not set your clearances, radio hardware, or shutoff sequence. Utilities Kingston, Regina, Coquitlam, and Calgary each tie the work to their own approval document, and that document controls field geometry."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6fed37037a05",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8843ed17f0b8",
+          "_type": "span",
+          "marks": [],
+          "text": "Measurement, tenant billing, and leak alerts are three different decisions, even when they share one pipe. A meter accepted for service volume is not, by that acceptance alone, a lawful basis for charging occupants. Sort out the intended billing model and the local tenant-billing rules before any reading is used on a resident account. Leak sensors belong in the same installation plan as the meters: name who owns the alert, and place sensors in high-risk areas, while access and shutoffs are still being coordinated. Measurement standards control accuracy. Utility specifications control the setting. Billing rules control how data may be charged. Alert ownership controls who acts when water appears where it should not."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ffa9ac42896d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5a760fd1ecb1",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d303511ae168",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0668145efe48",
+          "_type": "span",
+          "marks": [],
+          "text": "Who Sets Each Rule and Which One Controls"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "ec6589f0fc0f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "93a1fc642f93",
+          "_type": "span",
+          "marks": [],
+          "text": "A meter assembly that passes a municipal plumbing inspection can still fail a utility field review. That friction happens because five distinct rule layers govern every installation, and the strictest layer always controls the outcome."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f7a4620d83a9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f00baae0b8fa",
+          "_type": "span",
+          "marks": [],
+          "text": "Before laying out the hierarchy, look at how drawings, pipe fittings, and code specifications intersect on a typical mechanical submittal."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "868db119f8fb",
+      "_type": "externalImage",
+      "alt": "A water meter, plumbing blueprint, and pipe fittings displayed on a desk with plumbing code labels.",
+      "url": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/fe7ea392-5c2e-4ee6-a599-8a7d9ecaee00/requirements-for-water-meter-installation-plumbing-tools.jpg"
+    },
+    {
+      "_key": "e9e0d8f258d4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ec66e5e02939",
+          "_type": "span",
+          "marks": [],
+          "text": "Every water metering project sits under these five layers, ordered from broad building standards down to how readings get used after handover:"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "dd299dc0c01e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c51dec1f705b",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Plumbing codes"
+        },
+        {
+          "_key": "92209cd72fe8",
+          "_type": "span",
+          "marks": [],
+          "text": " such as the California Plumbing Code or the National Plumbing Code of Canada govern piping materials, fixture protection, and general backflow arrangements. They tell your plumber how to keep potable water safe inside the structure, but they rarely dictate exact utility reading clearances."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d83b64ecf40f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aeac801d4235",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Measurement standards"
+        },
+        {
+          "_key": "a9b71d7919d5",
+          "_type": "span",
+          "marks": [],
+          "text": " control whether the meter itself is legally fit to measure water volume. In California, adopted device standards set rules on accuracy, maximum discharge capacity, and approved register units."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b44eb548a934",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "013028a60956",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Utility specifications"
+        },
+        {
+          "_key": "82a28e638e2f",
+          "_type": "span",
+          "marks": [],
+          "text": " set the field geometry. Documents like Utilities Kingston's water meter rules, Coquitlam's city-approved radio-read meter standard, and the "
+        },
+        {
+          "_key": "09c2ba0c54ec",
+          "_type": "span",
+          "marks": [
+            "eca81d999311"
+          ],
+          "text": "City of Regina Section 15408 installation specification"
+        },
+        {
+          "_key": "30c8abd23a5f",
+          "_type": "span",
+          "marks": [],
+          "text": " govern placement near the service entry, horizontal orientation with upward-facing registers, front access envelopes, upstream strainers, and bypass lines."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [
+        {
+          "_key": "eca81d999311",
+          "_type": "link",
+          "href": "https://www.regina.ca/export/sites/Regina.ca/business-development/land-property-development/.galleries/pdfs/Construction-Specifications/Section-15408-Installation-Requirements-for-Water-Meters-June-2024.pdf"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "e99fcf8846a8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "75c92e2352d7",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Municipal bylaws and permits"
+        },
+        {
+          "_key": "97530f8a7111",
+          "_type": "span",
+          "marks": [],
+          "text": " provide the legal authority behind those utility drawings. In Western Canada, Regina ties domestic meter and backflow compliance directly to City of Regina Water Bylaw 8942 alongside the National Plumbing Code of Canada, while Calgary requires water meters for new properties under its Utility Site Servicing Bylaw."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7895eed92937",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "20647e07c7b0",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Tenant-billing rules"
+        },
+        {
+          "_key": "d17f387162ed",
+          "_type": "span",
+          "marks": [],
+          "text": " dictate whether an owner can allocate or invoice water consumption to occupants, how shared loads must be separated, and what disclosures residents must receive."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2002c290bc2b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b9f22edf9393",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "92fa8c858859",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2cb71a3d838c",
+          "_type": "span",
+          "marks": [],
+          "text": "The Checking Sequence That Prevents Rework"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "9956332f2967",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6a981d30f1bb",
+          "_type": "span",
+          "marks": [],
+          "text": "When two rules conflict, follow the stricter requirement. A recessed closet might meet minimum plumbing access rules yet still violate a utility's front-clearance envelope. Likewise, a brass meter body stamped for plumbing code compliance will still be rejected if the municipal bylaw requires a city-supplied radio-read register or a separate servicing permit."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7e40cd5e9bbc",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d3dd8a349a71",
+          "_type": "span",
+          "marks": [],
+          "text": "In Ontario, municipal utility requirements act as the controlling field specification right alongside the Ontario Building Code. To keep field changes off your budget, check the layers in reverse order of how contractors usually think:"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "00b76cbae4a4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "36c55afaf1e2",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Confirm the water utility first:"
+        },
+        {
+          "_key": "1a591b321cf3",
+          "_type": "span",
+          "marks": [],
+          "text": " Obtain the utility's current meter detail, approved manufacturer list, and communications requirement before drafting mechanical rooms."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1dec857079b1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0e3d3e537a12",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Verify municipal bylaws and permits next:"
+        },
+        {
+          "_key": "358c77c55d63",
+          "_type": "span",
+          "marks": [],
+          "text": " Identify every servicing permit, inspection hold point, and backflow test submission required by the city."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "20f3df986716",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "cedc21fbafda",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Cross-check the plumbing code:"
+        },
+        {
+          "_key": "ca755d0feb2d",
+          "_type": "span",
+          "marks": [],
+          "text": " Ensure pipe supports, isolation valves, and cross-connection controls align with provincial or state plumbing rules without violating the utility's geometry."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ddecd7838cbe",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7b450949b201",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Validate measurement standards last:"
+        },
+        {
+          "_key": "e1f069903dfb",
+          "_type": "span",
+          "marks": [],
+          "text": " Confirm the selected device meets accuracy, flow-rate, and register-unit rules for your jurisdiction."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "443d6d7d73e9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4944203218c6",
+          "_type": "span",
+          "marks": [],
+          "text": "No generic CAD detail replaces written approval from the local authority having jurisdiction. Rules shift across municipal boundaries, so confirm the exact meter type, access envelope, valves, and inspection steps in writing before rough-in begins."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "b70af53463d9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3319d732df36",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "fa9dda4cd1cf",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "79eb5ded77ff",
+          "_type": "span",
+          "marks": [],
+          "text": "California Metering Mandates for New and Existing Service"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "a20f6ba0636f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4da10d28d16f",
+          "_type": "span",
+          "marks": [],
+          "text": "California treats utility water metering as a statutory prerequisite for domestic service rather than an optional billing add-on. Under "
+        },
+        {
+          "_key": "be05e1107063",
+          "_type": "span",
+          "marks": [
+            "ce0a65c10050"
+          ],
+          "text": "California Water Code Article 3.5"
+        },
+        {
+          "_key": "c07402ac4597",
+          "_type": "span",
+          "marks": [],
+          "text": ", water purveyors that sell, lease, rent, furnish, or deliver water have been required to install a suitable meter as a condition of providing new potable-water service since "
+        },
+        {
+          "_key": "8c709192ed8d",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "January 1, 1992"
+        },
+        {
+          "_key": "b7c54b246a0f",
+          "_type": "span",
+          "marks": [],
+          "text": "."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "ce0a65c10050",
+          "_type": "link",
+          "href": "https://www.leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=WAT&division=1.&title=&part=&chapter=8.&article=3.5."
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "955519997712",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d32a1a9bce4a",
+          "_type": "span",
+          "marks": [],
+          "text": "The statute works like a gate at the service entrance. Until an approved meter sits in place, the utility does not open the valve. Because the law covers nearly any entity furnishing domestic water, developers and property owners should not assume a small private water company or local district is exempt. Check the supplier's statutory classification early, because a utility will not activate a new domestic service line without that approved meter."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b758802cb451",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "fecb9fb94fcf",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9745442ecedc",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "fb34efc63e58",
+          "_type": "span",
+          "marks": [],
+          "text": "Statutory Exemptions and Potable Water Boundaries"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "b9a434ac16ba",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8dbf03b942b4",
+          "_type": "span",
+          "marks": [],
+          "text": "The statute sets two narrow boundaries that decide whether the mandate applies to a given property. First, the mandate covers "
+        },
+        {
+          "_key": "9d4a8d5acfb5",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "potable water"
+        },
+        {
+          "_key": "2f583c22c1cc",
+          "_type": "span",
+          "marks": [],
+          "text": " specifically. Project teams working on mixed-use campuses, commercial sites, or multifamily developments with separate irrigation or reclaimed-water lines need to distinguish domestic potable service from non-potable systems before mapping compliance obligations."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "00f96e49fbe4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "05dab9ba4555",
+          "_type": "span",
+          "marks": [],
+          "text": "Second, the principal statutory exceptions exclude only very small water systems and standalone domestic wells. The statute measures smallness two ways, by the number of service connections used by year-round residents and by the year-round population regularly served, and a community water system has to fall below both of those modest thresholds to escape the mandate. A single well serving one single-family home is also excluded. The practical result: any standard urban multifamily building, condominium project, or commercial property connected to a municipal purveyor sits squarely inside the law, and owners sometimes trip on this because they assume a small landlord-run arrangement counts as a small system."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1230bf12c19f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a67159c5a5ad",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9e5eb6db42d7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "50f5d12721a5",
+          "_type": "span",
+          "marks": [],
+          "text": "Legacy Connection Deadlines and Property Scenarios"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "4ee1265c87cb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6f5d3fa82373",
+          "_type": "span",
+          "marks": [],
+          "text": "Buildings constructed before 1992 were not left permanently unmetered. California phased in deadlines that pulled legacy connections onto metered service over time, with earlier compliance dates assigned to certain Central Valley Project contractors for qualifying pre-1992 residential and nonagricultural commercial connections, and later deadlines for other urban water suppliers metering municipal and industrial service connections. The controlling date for your building depends on which of those two supplier categories serves the parcel, so the classification question above does double duty."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "768b14923da8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0ea87172101e",
+          "_type": "span",
+          "marks": [],
+          "text": "Those rollout rules play out differently depending on your building's age and scope:"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6d628f7bc3c1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "805b55bc4105",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Scenario 1 (New multifamily connection):"
+        },
+        {
+          "_key": "bd8d7d9aaaf7",
+          "_type": "span",
+          "marks": [],
+          "text": " Say a developer breaks ground on a 60-unit apartment building with a new domestic water main tie-in. Because this is a new potable connection after 1992, the water purveyor requires a utility-approved service meter before activating water service. Any dwelling-level submeters sit downstream of that master utility connection, and their installation, communications, and tenant-billing rules are a separate layer of requirements covered later in this article."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "89d91cd8816a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6784964cb7a4",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Scenario 2 (Legacy mixed-use retrofit):"
+        },
+        {
+          "_key": "42848d834835",
+          "_type": "span",
+          "marks": [],
+          "text": " Say an owner acquires a 1970s mixed-use retail and residential building that still operates on an older flat-rate or legacy service arrangement. Whether the building faces mandatory utility meter retrofitting depends on the water supplier's classification, its service area, and whether the connection falls under urban municipal and industrial rollout rules."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f6e203c89492",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "445d9d675c2a",
+          "_type": "span",
+          "marks": [],
+          "text": "One point of confusion worth settling up front: meeting the state metering mandate satisfies the utility's master meter requirement only. It does not, by itself, authorize per-unit tenant billing, and it does not address leak detection or alert routing. Each of those is governed by its own rule layer, and each has to be planned at installation rather than bolted on afterward."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c7a295deca49",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9398c3b1f5cf",
+          "_type": "span",
+          "marks": [],
+          "text": "Follow a quick four-step check before designing service-entry plumbing in California:"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c276e4f95e46",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7c9ab8a9dd6e",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Identify the exact water purveyor"
+        },
+        {
+          "_key": "83b44add92a3",
+          "_type": "span",
+          "marks": [],
+          "text": " serving the parcel and confirm whether it is classified as an urban water supplier or a Central Valley Project contractor."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "62a4bc80a966",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a55e822ba286",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Test the statutory exemptions"
+        },
+        {
+          "_key": "460355224b59",
+          "_type": "span",
+          "marks": [],
+          "text": " by verifying system connection counts and separating domestic potable lines from non-potable or dedicated fire-protection feeds."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "817becca9ec7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "45a2608b6e93",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Confirm the original service connection date"
+        },
+        {
+          "_key": "c7509771a078",
+          "_type": "span",
+          "marks": [],
+          "text": " so you know whether you're dealing with a new-service activation or a pre-1992 legacy retrofit."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5cf4969bf6bd",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b52b14e9f3df",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Request the purveyor's written meter approval"
+        },
+        {
+          "_key": "4edb9eb1bd3c",
+          "_type": "span",
+          "marks": [],
+          "text": " prior to scheduling service activation or trenching the service entrance."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9db817d6534c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a4253c9f7037",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5692ba42389c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e84489291161",
+          "_type": "span",
+          "marks": [],
+          "text": "Placement Clearances and Common Rejection Fixes"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "bfa2dcee328e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4e2e49dbe4ac",
+          "_type": "span",
+          "marks": [],
+          "text": "A meter can be the correct model and still fail inspection because it sits in the wrong place. Utilities publish a dimensional envelope for the same reason a mechanic needs a clear bay: technicians have to read the register, pull a worn body, and test backflow assemblies without climbing over a boiler or opening finished walls. Which document sets that envelope depends on the decision. Municipal meter specifications set location and height. The plumbing code and the manufacturer's manual set support and straight pipe. The water bylaw sets isolation and backflow sequence. Billing rules and alert ownership sit on top of those physical rules, because a meter that cannot be read, billed, or watched still fails as an installed system."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a39c2eb41507",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a02aa1062bd8",
+          "_type": "span",
+          "marks": [],
+          "text": "The table compares placement and piping figures from three Canadian municipal frameworks that publish numbers. Field detail shifts sharply from one city to the next."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a615f2bbee8c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "030137629837",
+          "_type": "span",
+          "marks": [],
+          "text": "Jurisdiction"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0cfb645b30c3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "787e13f9205b",
+          "_type": "span",
+          "marks": [],
+          "text": "Distance from service entry"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "17c8bb8b11a1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c560fb16894a",
+          "_type": "span",
+          "marks": [],
+          "text": "Height or clearance"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "37ce80fe9299",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8accb2482c24",
+          "_type": "span",
+          "marks": [],
+          "text": "Piping requirement"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1a703bda77c1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3fdf5eded404",
+          "_type": "span",
+          "marks": [],
+          "text": "Utilities Kingston, Ontario"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "dfb630ff15f8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a74513de89e2",
+          "_type": "span",
+          "marks": [],
+          "text": "Within 1,000 mm of the service-entry point"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7490c4484da7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b64098d142ca",
+          "_type": "span",
+          "marks": [],
+          "text": "305 to 760 mm above finished floor"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e1a06d543e06",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f0ddf28cebdf",
+          "_type": "span",
+          "marks": [],
+          "text": "Minimum five-pipe-diameter straight run; bypass for meters 1½ inches and larger"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2975cc3d9d81",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "63bcd5debc86",
+          "_type": "span",
+          "marks": [],
+          "text": "Regina"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "246caa469906",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "27a1dd256bda",
+          "_type": "span",
+          "marks": [],
+          "text": "Within 2 m of the service entry"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8b7dd4b74352",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "021034f295e6",
+          "_type": "span",
+          "marks": [],
+          "text": "460 mm clearance around the meter; 1 m unobstructed in front"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c38f49a80b2b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "22a893cd0f9e",
+          "_type": "span",
+          "marks": [],
+          "text": "Backflow and isolation equipment per Water Bylaw 8942"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "fd45c2dca281",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7a5fb19bef6b",
+          "_type": "span",
+          "marks": [],
+          "text": "Coquitlam"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b7050e86c24c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "90510cc0063a",
+          "_type": "span",
+          "marks": [],
+          "text": "Near the building service entrance as confirmed by the city"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c29177c71ecf",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c41e0ad28e71",
+          "_type": "span",
+          "marks": [],
+          "text": "Horizontal, register casing plumb and upward-facing, with full front access"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b631396a31db",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "88e739d1dbc6",
+          "_type": "span",
+          "marks": [],
+          "text": "Upstream strainer equal in size to the meter where specified"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3c0088268cfd",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "58856b9d6469",
+          "_type": "span",
+          "marks": [],
+          "text": "Calgary's distance, clearance, and piping rules come from the Utility Site Servicing Bylaw. Treat that bylaw as the controlling reference until the utility confirms the room dimensions for the site. Those figures are not published as a single set of comparison numbers, so they are left out of the table."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2bf33edeb2c3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4283813f6bcd",
+          "_type": "span",
+          "marks": [],
+          "text": "Kingston shows how tight a published envelope can be. The Utilities Kingston Water Meter Specifications require the meter to sit horizontally and plumb, register facing upward, within "
+        },
+        {
+          "_key": "639f387b8fe4",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "1,000 mm"
+        },
+        {
+          "_key": "450c1640b61c",
+          "_type": "span",
+          "marks": [],
+          "text": " of the building service-entry point and "
+        },
+        {
+          "_key": "766934fff481",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "305 to 760 mm"
+        },
+        {
+          "_key": "04a17f57924e",
+          "_type": "span",
+          "marks": [],
+          "text": " above the finished floor. Piping, fittings, and meter components must be independently supported so the meter body never carries pipe weight. The layout needs at least a "
+        },
+        {
+          "_key": "84a7c3dcf269",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "five-pipe-diameter straight run"
+        },
+        {
+          "_key": "c59f06168e42",
+          "_type": "span",
+          "marks": [],
+          "text": " so turbulence does not skew accuracy. That straight run works like a calm stretch of river before a measuring weir: elbows and tees stir the flow, and a stirred flow fools a turbine or multi-jet register."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5cfc40890d9b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "fa1e9760c595",
+          "_type": "span",
+          "marks": [],
+          "text": "Kingston also sets sequence and service access. Where premises backflow protection is required, the meter generally sits "
+        },
+        {
+          "_key": "a77e2e8ee7af",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "upstream of the backflow preventer"
+        },
+        {
+          "_key": "62da4babb27e",
+          "_type": "span",
+          "marks": [],
+          "text": " unless the utility authorises a different layout in writing. For meters "
+        },
+        {
+          "_key": "33651943c8b1",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "1½ inches and larger"
+        },
+        {
+          "_key": "a7b8818646b0",
+          "_type": "span",
+          "marks": [],
+          "text": ", a valved bypass is mandatory so water can keep flowing while technicians pull or test the meter. Those municipal drawings do not replace the Ontario Building Code or the meter manufacturer's installation manual. The code governs the building work. The manual governs how that device must be set. The utility specification governs whether the setting will be accepted for service."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3dc3aa86d80e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ca2f666fed91",
+          "_type": "span",
+          "marks": [],
+          "text": "Western cities use the same logic with different rulers. Regina allows a wider distance from the service entrance and still requires a clean 460 mm perimeter plus a full metre of front working room. Isolation and backflow equipment must match Water Bylaw 8942 and the National Plumbing Code of Canada. Coquitlam ties procurement to city-approved radio-read meters, mounted horizontally with upward-facing registers and, where specified, an upstream strainer equal to the meter's line size. In each case, name the authority before you cut pipe: city meter specification, water bylaw, national or provincial plumbing code, or manufacturer manual."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7346a888ff01",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5c05cd529517",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a8b9fb77d980",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "84294ea0a352",
+          "_type": "span",
+          "marks": [],
+          "text": "Eight Inspection Rejections and How to Fix Them Before Rough-In"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "015db0cbd1a1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ff34a4bea08b",
+          "_type": "span",
+          "marks": [],
+          "text": "Most failed meter inspections trace back to eight avoidable mistakes. A drawing change takes minutes. The same mistake after copper or PEX is joined means days of downtime and a return visit."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f2dab06c3777",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "fb708557374d",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Concealed, unheated, or obstructed meter rooms."
+        },
+        {
+          "_key": "75a8ec45eea0",
+          "_type": "span",
+          "marks": [],
+          "text": " A meter behind a removable panel, in an unheated crawlspace, or above a hot water tank is a common rejection. Reserve a temperature-controlled wall with clear front access, and get written utility sign-off on that room before framing closes."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2a08a927f1e8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "dd3d6810991a",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Guessing the backflow preventer sequence."
+        },
+        {
+          "_key": "631fd1bab42d",
+          "_type": "span",
+          "marks": [],
+          "text": " A reduced-pressure zone assembly at the wall penetration, with the meter downstream, may violate the utility's order of devices. Confirm whether the utility requires the meter upstream of the backflow preventer before pipe is cut. The bylaw or meter specification controls that sequence, not habit on the job."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9e6509af57a1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c04eca3ff467",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Missing isolation valves."
+        },
+        {
+          "_key": "812e476d943d",
+          "_type": "span",
+          "marks": [],
+          "text": " Without full-port shutoff valves immediately upstream and downstream of the meter setting, a failed meter cannot be swapped without draining building risers. Specify isolation valves on both sides of every master meter and submeter."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "72349fed8358",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6b0380462758",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Short straight pipe runs."
+        },
+        {
+          "_key": "94f4704d8eb4",
+          "_type": "span",
+          "marks": [],
+          "text": " Elbows, reducers, or tees hard against the inlet create swirl. Check the straight-run length in both the manufacturer's manual and the utility specification, then lengthen the spool or move the meter along the header."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d41b19afcef7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "730219d9a3fb",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Unspecified register units on submittals."
+        },
+        {
+          "_key": "6f5930e28647",
+          "_type": "span",
+          "marks": [],
+          "text": " A register in the wrong units holds inspection and breaks tenant billing, because charges follow the units the utility or measurement authority requires. Confirm those units before the purchase order is released. Building-code approval does not choose the billing unit."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "4f2fe4f885c7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4b91ba0b824e",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Assuming a plumbing permit covers utility approval."
+        },
+        {
+          "_key": "ee27cdc27fdd",
+          "_type": "span",
+          "marks": [],
+          "text": " Building departments check code compliance. They do not check municipal water-utility standards. Submit the meter setting and backflow schematic to the water utility when you apply for the plumbing permit."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "24619352900f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9c691e70d9d5",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Skipping pre-installation testing."
+        },
+        {
+          "_key": "f824fc8392b3",
+          "_type": "span",
+          "marks": [],
+          "text": " An untested meter on a live service line violates device-verification rules in many regions. Book factory or third-party testing before installation and keep the calibration certificate with the project records. The testing authority, not the installer, decides whether that certificate is acceptable."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "95a4350fc225",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7779db48c667",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Leaving leak alerts without an owner."
+        },
+        {
+          "_key": "2a730aae42d1",
+          "_type": "span",
+          "marks": [],
+          "text": " Remote reading does not control risk if nobody watches continuous-flow alarms. Before the commissioning team leaves, name who receives leak alerts, what “continuous flow” means for that building, and how shutoff is authorized. Alert ownership is an installation requirement in the same way a bypass valve is: if it is undefined, the installation is incomplete."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "46c5a07cf530",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "57b53ae7a707",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e6108b09d271",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "32c46bbdbf01",
+          "_type": "span",
+          "marks": [],
+          "text": "Site Conditions That Decide Whether Meters Fit"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "f7c6a90c8457",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f8c2ee3ec00d",
+          "_type": "span",
+          "marks": [],
+          "text": "Regulatory approval tells you what's permitted on paper, yet physical building geometry decides whether an installation works in the field. That's especially true in existing apartment buildings, where retrofit feasibility for water submeters depends on whether unit piping can be separated, pipe access, installation space, shutoff coordination, expected flow, communications coverage, and local plumbing and billing requirements."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "4d1cc56a54bb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "59c94a0ce47b",
+          "_type": "span",
+          "marks": [],
+          "text": "Before calling suppliers for pricing, walk the building with seven practical checks in mind."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "03faa4b7d2b2",
+      "_type": "externalImage",
+      "alt": "A checklist of seven site conditions that must be confirmed to determine if water meters will fit.",
+      "url": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/0e1b99a2-66c8-4dbb-95f2-dd51c0f2c092/requirements-for-water-meter-installation-checklist.jpg"
+    },
+    {
+      "_key": "a324c5381677",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "97dc93d781f6",
+          "_type": "span",
+          "marks": [],
+          "text": "Older residential buildings routinely hide piping layouts that change project design completely. Consider four physical bottlenecks that surface during pre-project walkthroughs:"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0cdf75a66afc",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "85753998efd7",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Shared vertical risers:"
+        },
+        {
+          "_key": "88e1cc10ab58",
+          "_type": "span",
+          "marks": [],
+          "text": " In many mid-century apartment buildings, one hot water riser feeds bathrooms across stacked suites while a second riser feeds kitchens. If each unit's supply can't be isolated onto dedicated entry points, a single-meter-per-suite layout won't work; the design either requires point-of-entry multi-meter configurations or an alternative allocation strategy."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5c9afca2b905",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "84b1266c38ca",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Tight mechanical alcoves:"
+        },
+        {
+          "_key": "e9b5ce804c82",
+          "_type": "span",
+          "marks": [],
+          "text": " A basement utility room crammed with electrical panels and boiler headers leaves no clear wall length for a meter body, unions, and valves. Forcing a meter behind an obstacle violates clearance rules and turns routine maintenance into a demolition job."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "39f6345151cb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "44f9b6740663",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Missing suite isolation valves:"
+        },
+        {
+          "_key": "cebcffd6e885",
+          "_type": "span",
+          "marks": [],
+          "text": " When a building lacks working branch shutoffs at individual units, installing submeters requires shutting down entire vertical stacks or the building main. That means scheduling licensed plumbers and resident water-shutoff notices well ahead of installation day."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "976201ad2c22",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "80428b9fe09c",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Signal-blocking construction:"
+        },
+        {
+          "_key": "ff266c64fe48",
+          "_type": "span",
+          "marks": [],
+          "text": " Thick poured-concrete parkades, sub-basement meter vaults, and foil-backed insulation kill low-power radio signals. If wireless collectors can't reach the meters, you'll need repeaters, wired M-Bus runs, or relocated transceivers planned into the scope from day one."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "94e4b33a79e2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e78a20fef1bd",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "4468e5f50519",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "07be0db87123",
+          "_type": "span",
+          "marks": [],
+          "text": "Running a Documented Site Survey"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "7588f0f7c4d0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ad2d4a2efda5",
+          "_type": "span",
+          "marks": [],
+          "text": "The first step in an Axis water submetering project is a site survey that documents pipe sizes, branches, shared loads, unit count, access, existing meters, communications conditions, and the intended use of the data. Whether you manage a five-unit walk-up or a high-rise condominium, walking the site with a structured checklist prevents guesswork and surprise change orders."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "441b495da675",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0455d780a7d5",
+          "_type": "span",
+          "marks": [],
+          "text": "Document these seven items on paper during your walkthrough:"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c4cf7e3fa914",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7d10f4c3a32a",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Confirm separable suite supplies:"
+        },
+        {
+          "_key": "423411a23f3f",
+          "_type": "span",
+          "marks": [],
+          "text": " Trace both cold and hot domestic branches to verify whether every dwelling unit is fed independently or shares lines with adjacent suites or common areas."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1bc394fe3f4a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1914ce2de700",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Map every existing meter:"
+        },
+        {
+          "_key": "14acf6c5b468",
+          "_type": "span",
+          "marks": [],
+          "text": " Record locations, serial numbers, pipe sizes, and ownership of existing municipal master meters, irrigation meters, or legacy submeters."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3abe33a088a3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9c1d1367892e",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Measure wall clearance and front access:"
+        },
+        {
+          "_key": "c5cc97383be3",
+          "_type": "span",
+          "marks": [],
+          "text": " Use a tape measure, not an eyeball estimate, to confirm room for straight pipe runs, unions, strainers, and technician working clearance."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c9e12eefc482",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0a195018b59c",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Locate working shutoff valves:"
+        },
+        {
+          "_key": "3e3b3d3215d2",
+          "_type": "span",
+          "marks": [],
+          "text": " Test whether main, riser, and suite isolation valves hold tight before promising short water-interruption windows to residents."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "14d93210d16a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "cebef0aea7fd",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Test wireless communications:"
+        },
+        {
+          "_key": "b1ad6c15666b",
+          "_type": "span",
+          "marks": [],
+          "text": " Run a signal strength check from the deepest basement vault or pipe chase to the proposed gateway or collector location."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e97b979d2f3f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c4bc406a973b",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Record expected peak flow:"
+        },
+        {
+          "_key": "caac275e28dd",
+          "_type": "span",
+          "marks": [],
+          "text": " Note fixture counts, commercial tenants (like salons or restaurants), and booster pump pressures so meters are sized for real demand rather than pipe diameter alone."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "709459725dcb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "64e31e6efee1",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Confirm how readings will be used:"
+        },
+        {
+          "_key": "b47eb1cc5cfe",
+          "_type": "span",
+          "marks": [],
+          "text": " Clarify upfront whether data will support direct occupant billing, cost allocation, common-area tracking, or leak monitoring, since each use carries different accuracy and approval demands."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1226fcb8f750",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "980800eb8b66",
+          "_type": "span",
+          "marks": [],
+          "text": "A documented site survey turns vague contractor estimates into apples-to-apples comparisons. When every bidder and municipal reviewer looks at the same pipe sizes, shared loads, and access photos, you eliminate field assumptions before a single wrench turns."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "bd43cf5299de",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "30db6ee73f2e",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8c0965a7cab8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c2e0630ab948",
+          "_type": "span",
+          "marks": [],
+          "text": "Sizing, Testing and Commissioning Checks"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "1b251c7c1430",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b8fc924d8c3a",
+          "_type": "span",
+          "marks": [],
+          "text": "Buying an oversized meter is one of the fastest ways to lose revenue and fail accuracy checks. Pick a meter solely to match a 2-inch supply pipe without checking actual low-flow demand, and slow toilet leaks plus low-flow fixtures pass right through without turning the register. Go too small, and peak morning showers hammer the internal chamber beyond its rated limit."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7703c15e15c2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "794d7900216e",
+          "_type": "span",
+          "marks": [],
+          "text": "A seven-step workflow from initial sizing through formal handover keeps performance compliant from the first fixture draw onward."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8f1cbc196eb6",
+      "_type": "externalImage",
+      "alt": "A four-step infographic illustrating the professional sizing, flow regulation, testing, and commissioning process for water meters.",
+      "url": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/956c1f9c-a505-485f-857b-4f21b738f434/requirements-for-water-meter-installation-meter-process.jpg"
+    },
+    {
+      "_key": "81b0431b7586",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7a33e19b3951",
+          "_type": "span",
+          "marks": [],
+          "text": "In California, building design and device accuracy rules reinforce each other directly. For newly constructed multiunit rental housing and mixed-use rental residential/commercial buildings, the "
+        },
+        {
+          "_key": "3800fa3dd48f",
+          "_type": "span",
+          "marks": [
+            "8938dc928ede"
+          ],
+          "text": "2022 California Plumbing Code"
+        },
+        {
+          "_key": "ffd44710bc17",
+          "_type": "span",
+          "marks": [],
+          "text": " requires submeters or meters for both "
+        },
+        {
+          "_key": "9edbe69f3f1b",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "potable and reclaimed water, hot and cold"
+        },
+        {
+          "_key": "e9b714fa4069",
+          "_type": "span",
+          "marks": [],
+          "text": ", supplied exclusively to an individual dwelling unit, installed in line with both the plumbing code and the manufacturer's instructions. That means a new apartment project often needs a utility service meter at the street connection plus unit-level submeters inside the building."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "8938dc928ede",
+          "_type": "link",
+          "href": "https://law.resource.org/pub/us/code/ca/2022_California_Plumbing_Code.pdf"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "0e5fa9b95bec",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "240c9781df35",
+          "_type": "span",
+          "marks": [],
+          "text": "Outside that specific code trigger, the sizing and testing rules for any given project come from layered authorities: the manufacturer's rated flow curve and installation instructions, the local plumbing inspector's placement requirements, and the billing rules of whoever will use the readings. Where peak discharge could exceed a meter's rated maximum, flow regulation protects accuracy rather than being left as an optional accessory. Meters whose readings will support occupant charges face tighter scrutiny, so confirm how the data will be used before finalizing device selection."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9d72e9379907",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a8b8ace6a194",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ad56e96fdf27",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e4487ed6736e",
+          "_type": "span",
+          "marks": [],
+          "text": "Seven Steps from Sizing to Signed Handover"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "92dc69de7723",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8b68048c7094",
+          "_type": "span",
+          "marks": [],
+          "text": "Good installation practices don't end when the plumber tightens the last union. In our install and commission step, we use qualified trades, verify flow direction and meter identity, test communications, and confirm every meter is assigned to the correct unit. Walking through a formal "
+        },
+        {
+          "_key": "b5eb15fe8b3f",
+          "_type": "span",
+          "marks": [
+            "ec6f46572613"
+          ],
+          "text": "equipment commissioning checklist"
+        },
+        {
+          "_key": "0296d2cb0433",
+          "_type": "span",
+          "marks": [],
+          "text": " ensures nothing slips between mechanical completion and the first billing cycle:"
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "ec6f46572613",
+          "_type": "link",
+          "href": "https://www.axismeter.com/blog/equipment-commissioning-checklist"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "eb0eb349bc5b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6443b2f9e48e",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Size each meter to expected flow range:"
+        },
+        {
+          "_key": "bc9469d15cfa",
+          "_type": "span",
+          "marks": [],
+          "text": " Match minimum, normal, and maximum fixture demand against the manufacturer's curve, adding flow regulation if peak discharge could exceed the meter's rating. The fixture counts, commercial tenants, and booster pump pressures recorded during the site survey drive this calculation, so use those figures rather than pipe diameter alone."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "fd1017c7a680",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0a51704a23a3",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Complete pre-installation testing:"
+        },
+        {
+          "_key": "adcf3e0922dc",
+          "_type": "span",
+          "marks": [],
+          "text": " Verify factory or qualified-lab test certificates before putting any meter onto the water line. A meter that arrives without documentation stalls the whole commissioning file, because accuracy evidence can't be reconstructed after the line is pressurized."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "fd59fe2fa1ad",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b099c2467f8e",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Verify local placement geometry:"
+        },
+        {
+          "_key": "bcb5007f23ef",
+          "_type": "span",
+          "marks": [],
+          "text": " Confirm horizontal orientation, upward register alignment, straight pipe runs, independent pipe supports, and valve access match the approved drawing."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3afb54ad14ce",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b1832cc9bb36",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Confirm flow direction:"
+        },
+        {
+          "_key": "fe925038cfef",
+          "_type": "span",
+          "marks": [],
+          "text": " Check the directional arrow cast into every meter housing against actual water movement before pressurising the line. This takes thirty seconds per meter and prevents the single most common cause of corrupted opening reads."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f62503963e3b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "810966640b6f",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Pair meter serial numbers to exact suites:"
+        },
+        {
+          "_key": "70ec3a1896ff",
+          "_type": "span",
+          "marks": [],
+          "text": " Record the physical meter serial number, electronic transceiver ID, and hot/cold line designation against the legal unit number. In buildings with hot and cold submeters per suite, one transposition error doubles the record-keeping burden downstream."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "38c978b7c4d7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "63542aa657ea",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Run a live remote read test:"
+        },
+        {
+          "_key": "587d15867b19",
+          "_type": "span",
+          "marks": [],
+          "text": " Flow water through a fixture inside the suite while confirming the remote head-end platform registers the pulse or encoded read accurately. Because readings are collected remotely without entering every suite, this test is the only proof that the communications chain works end to end."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a651cb42cbd1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "781c34065178",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "File a signed commissioning report:"
+        },
+        {
+          "_key": "e2bfa32fdebf",
+          "_type": "span",
+          "marks": [],
+          "text": " Archive test certificates, flow-verification logs, unit-mapping tables, and installation photos in a permanent property compliance binder."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "84436fca4981",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a4b72071ebb4",
+          "_type": "span",
+          "marks": [],
+          "text": "To see how mechanical setting checks, valve placement, and commissioning inspections fit together on an active job site, watch the installation walkthrough below."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6a2956829c73",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8be2febb3501",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Avoid the two costliest commissioning errors:"
+        },
+        {
+          "_key": "6e1dabcaa9f6",
+          "_type": "span",
+          "marks": [],
+          "text": " Reversed flow direction produces garbage volume readings (or runs mechanical dials backward), while a single mismatched meter-to-unit assignment sends one tenant's water bill to their neighbour. A signed, verified commissioning file is your primary defence if an occupant ever challenges a statement."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "c7f3c486c15c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "115e58cb6a44",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5aa46b7d95f3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3c1a1fe23625",
+          "_type": "span",
+          "marks": [],
+          "text": "Tenant Billing and Data Use Rules"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "51c67bd0eb91",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b9d501a72694",
+          "_type": "span",
+          "marks": [],
+          "text": "A meter reading measures consumption; permission to charge a tenant comes from the applicable billing rules. Before configuring occupant accounts, establish which utility tariff, provincial or state landlord-tenant requirements, and municipal bylaws govern the property."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "fa0baf3dea71",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ebf298301ecc",
+          "_type": "span",
+          "marks": [],
+          "text": "Treat the billing configuration like a calculation with an audit trail: each charge should connect a permitted rate to a validated reading and the correct occupant account. Include data access and leak-alert ownership in that setup, so collecting a reading or generating an alert has a defined purpose and recipient."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8240810d2eb6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e694aa65f2a1",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d165660c1fc5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "78a7bb554352",
+          "_type": "span",
+          "marks": [],
+          "text": "Six Billing and Data Governance Checks"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "a4300e09edc2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "52f267185afe",
+          "_type": "span",
+          "marks": [],
+          "text": "Record these six decisions in the property's commissioning file before tenant billing begins."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "858b5782380c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "261f2e1c3a10",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Classify each meter's role."
+        },
+        {
+          "_key": "51300d1ed2da",
+          "_type": "span",
+          "marks": [],
+          "text": " Identify utility-owned master service meters, dwelling submeters, and common-area deduction meters. Document whether dwelling readings cover hot water, cold water, or both. Where master meters and unit submeters coexist, explain how the billing ledger reconciles their readings and accounts for shared consumption."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f8e2b9391a90",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4382400d1a23",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Identify the rules that permit billing."
+        },
+        {
+          "_key": "fdd11d0944e6",
+          "_type": "span",
+          "marks": [],
+          "text": " Review the local utility tariff, applicable landlord-tenant legislation, and municipal bylaws before choosing direct submeter billing or an allocation method. Record the controlling document and relevant provision for the property rather than assuming ownership permits rebilling. The operational guide to "
+        },
+        {
+          "_key": "f0e951b233d7",
+          "_type": "span",
+          "marks": [
+            "db386bfe8264"
+          ],
+          "text": "how to bill tenants for utilities"
+        },
+        {
+          "_key": "a898f612e00d",
+          "_type": "span",
+          "marks": [],
+          "text": " can help organise the billing workflow around those requirements. Axis Meter Solutions reviews the intended billing model and applicable requirements before implementing tenant billing based on water submeter readings."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [
+        {
+          "_key": "db386bfe8264",
+          "_type": "link",
+          "href": "https://www.axismeter.com/blog/how-to-bill-tenants-for-utilities"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "69582cac3ba3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8ad8ef331fee",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Define the calculation before issuing statements."
+        },
+        {
+          "_key": "3e05f2239b64",
+          "_type": "span",
+          "marks": [],
+          "text": " Record the reading cycle, water and wastewater rates, permitted administrative fees, and treatment of common-area loads. Specify how laundry rooms, landscaping, and mechanical makeup water enter or are excluded from the calculation under the applicable billing method. Keep the formula with the tariff and lease provisions that support it."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "40543f50cdcf",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2415b67380d4",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Audit the account-to-meter mapping."
+        },
+        {
+          "_key": "4d2fd313a68d",
+          "_type": "span",
+          "marks": [],
+          "text": " Cross-check the signed commissioning map against the property management software. Each billing account should reference the meter serial number and hot/cold register assigned to that suite. Keep this check separate from general accounts-receivable guidance on "
+        },
+        {
+          "_key": "9fb8f290bcd5",
+          "_type": "span",
+          "marks": [
+            "b08b2686ac08"
+          ],
+          "text": "avoiding invoicing mistakes in B2B"
+        },
+        {
+          "_key": "ccae95130d2f",
+          "_type": "span",
+          "marks": [],
+          "text": ": the property-specific task is confirming which meter supplies each account's readings."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [
+        {
+          "_key": "b08b2686ac08",
+          "_type": "link",
+          "href": "https://blog.loopfour.ai/blog/b2b-billing-mistakes/"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "360c25aad7de",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "27afd1e5662d",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Assign data access and alert ownership."
+        },
+        {
+          "_key": "759841c79a56",
+          "_type": "span",
+          "marks": [],
+          "text": " Document who may view consumption records and leak logs, how long records are retained, and how residents are informed about remote collection. Name the recipient responsible for reviewing leak alerts. Access to billing data and responsibility for responding to an alert should each be explicit."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5e590a776458",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7680c6996448",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Retain the basis for every charge."
+        },
+        {
+          "_key": "99f5333e5211",
+          "_type": "span",
+          "marks": [],
+          "text": " File applicable utility permissions, lease addenda, rate formulas, data-access decisions, and meter-mapping sign-offs together. This gives property staff a traceable record when a resident questions a reading, rate, or allocation."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f54e72dc6247",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a37ed538ca26",
+          "_type": "span",
+          "marks": [],
+          "text": "Confirm local requirements before purchasing or installing meters or using their readings for occupant billing. Hardware selection and billing permission are separate project decisions; both need to be settled before the system is used for charges."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b983e73d449e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "60aa84da6e32",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f32191d56dfc",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aea43eebdedd",
+          "_type": "span",
+          "marks": [],
+          "text": "Leak Detection and Alert Requirements to Plan For"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "9633f57a6807",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "26c609bc54b7",
+          "_type": "span",
+          "marks": [],
+          "text": "A braided toilet supply line splits inside a vacant third-floor apartment on Friday night. The meter system emails a continuous-flow alert within the hour, but the inbox belongs to a property manager who works Monday to Friday, so water pours through two ceilings all weekend. The meter did its job perfectly. The installation failed anyway, because nobody planned the response layer."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "56c6f2b5d1a1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5ad6d4b8314f",
+          "_type": "span",
+          "marks": [],
+          "text": "That scenario is why leak detection belongs in the installation requirements conversation rather than the operations budget. Public Canadian utility data shows how large the gap between basic metering and active leak detection really is: even where conventional meters are already installed across a city, water loss stays high because periodic reads only tell you water disappeared weeks after the fact."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f0d323e1791a",
+      "_type": "externalImage",
+      "alt": "Infographic showing water loss statistics for Calgary and the Town of Olds during the year 2025.",
+      "url": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/bbaf22ab-77f7-41c6-b32c-0680813876af/requirements-for-water-meter-installation-water-loss.jpg"
+    },
+    {
+      "_key": "51295d5f82c4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6278628dc362",
+          "_type": "span",
+          "marks": [],
+          "text": "According to the "
+        },
+        {
+          "_key": "f37cc52a93dc",
+          "_type": "span",
+          "marks": [
+            "50aa38e2e059"
+          ],
+          "text": "City of Calgary's managing water loss programme"
+        },
+        {
+          "_key": "4f9de3762ef3",
+          "_type": "span",
+          "marks": [],
+          "text": ", leaks accounted for "
+        },
+        {
+          "_key": "29810c24c5fc",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "23% of water loss in 2025"
+        },
+        {
+          "_key": "71e8ea887b7b",
+          "_type": "span",
+          "marks": [],
+          "text": ", prompting the city to expand advanced metering infrastructure (AMI) so higher-frequency data can catch customer-side leaks earlier. Calgary's AMI rollout is projected to reach the entire city by "
+        },
+        {
+          "_key": "c2313c04ad90",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "2030"
+        },
+        {
+          "_key": "d6e78867569e",
+          "_type": "span",
+          "marks": [],
+          "text": ", reflecting a clear industry shift away from periodic manual meter reads toward continuous networked monitoring. Other Alberta utilities have reported similar water loss uncovered through meter-replacement programmes, including leaks on service lines and inside homes that periodic reads had never flagged."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "50aa38e2e059",
+          "_type": "link",
+          "href": "https://www.calgary.ca/water/programs/managing-water-loss.html"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "9873792a8ecb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "cf60f4b4b265",
+          "_type": "span",
+          "marks": [],
+          "text": "Utility"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f048426293d7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "21132eaa1e5a",
+          "_type": "span",
+          "marks": [],
+          "text": "Reported figure"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "4b75503196fd",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4348899016fa",
+          "_type": "span",
+          "marks": [],
+          "text": "What the metering found"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f6bf13e7a533",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "21aa3af4163a",
+          "_type": "span",
+          "marks": [],
+          "text": "Year"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "61ba28c7d1f5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b5869adb82ad",
+          "_type": "span",
+          "marks": [],
+          "text": "City of Calgary"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "08de85cc1471",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "40b651e4ab6c",
+          "_type": "span",
+          "marks": [],
+          "text": "Leaks accounted for 23% of water loss"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d48d8e7d60e6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e260cd84e14c",
+          "_type": "span",
+          "marks": [],
+          "text": "Customer-side leaks identified earlier through more frequent AMI data"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7af1f7d224cc",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f8a85ebd06db",
+          "_type": "span",
+          "marks": [],
+          "text": "2025"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "4e22ae2d757d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "da9ebf791292",
+          "_type": "span",
+          "marks": [],
+          "text": "Town of Olds"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1ceba4b78558",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f8f58b611627",
+          "_type": "span",
+          "marks": [],
+          "text": "Water loss at a level comparable to other Alberta utilities"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "00dc45a33233",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a84e069e5e4b",
+          "_type": "span",
+          "marks": [],
+          "text": "Service-line, watermain and in-home leaks uncovered during meter replacement"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c28af612b998",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1fe640e69f88",
+          "_type": "span",
+          "marks": [],
+          "text": "2025"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2392c6368a03",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "02eb6a2f12ca",
+          "_type": "span",
+          "marks": [],
+          "text": "Here is the key distinction most specifications miss. A conventional meter measures total volume, nothing more. It doesn't distinguish a running flapper valve from normal Saturday laundry, it doesn't route an alarm to an on-call technician at 2 a.m., and it doesn't authorise anyone to shut a valve. Each of those three functions is controlled by a different rule layer: measurement accuracy falls to the utility and plumbing code, alert routing falls to your own operational design, and shutoff authority is shaped by tenancy law. Treating them as one \"metering\" decision is how buildings end up compliant on paper and exposed in practice."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2c39b875a11f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "283864cd5733",
+          "_type": "span",
+          "marks": [],
+          "text": "Consider the second common failure. An owner installs point-of-use moisture sensors under kitchen sinks while leaving the suite's aging water heater pan unmonitored, missing the single highest-volume leak risk in the unit. Sensor placement is an installation decision, and it has to be made before walls close up, not after the first flood."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d42894ba6b70",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9194b0051bce",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5f1cd8c7ca66",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "63508f454d40",
+          "_type": "span",
+          "marks": [],
+          "text": "Turning Meter Data into an Actionable Response Plan"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "77c368f5dc50",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f39299bb4eca",
+          "_type": "span",
+          "marks": [],
+          "text": "Specify leak monitoring and operational response right alongside pipework and backflow drawings. Building a structured programme around purpose-built "
+        },
+        {
+          "_key": "b6ae637e2f94",
+          "_type": "span",
+          "marks": [
+            "619393f2b9e3"
+          ],
+          "text": "leak detection solutions"
+        },
+        {
+          "_key": "9ebc7c217781",
+          "_type": "span",
+          "marks": [],
+          "text": " requires six concrete decisions before commissioning, each governed by its own layer of rules:"
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "619393f2b9e3",
+          "_type": "link",
+          "href": "https://www.axismeter.com/solutions/leak-detection"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "17a7dc97bfac",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "970818270104",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Set minimum read frequency:"
+        },
+        {
+          "_key": "f06ae3d5ce57",
+          "_type": "span",
+          "marks": [],
+          "text": " Monthly or bi-monthly reads catch slow drips far too late to prevent mould or swollen subfloors. Specify hourly or tighter interval logging so abnormal continuous flow surfaces within hours rather than billing cycles. This decision is controlled by your metering system design, since the plumbing code says nothing about how often you read."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d659844a318a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a47ea0305596",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Define continuous-flow thresholds:"
+        },
+        {
+          "_key": "a37ff2421c82",
+          "_type": "span",
+          "marks": [],
+          "text": " Establish what volume and duration trigger an alert (for example, uninterrupted flow over a set multi-hour window) and document how false alarms, such as a resident filling a large tub or running overnight humidifiers, get screened out. Thresholds are an operational setting, but they only work if the meter hardware can report at the interval you chose in step one."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "23cdfa7fe37a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9d74f788a440",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Place sensors in high-risk zones:"
+        },
+        {
+          "_key": "36ba715028c8",
+          "_type": "span",
+          "marks": [],
+          "text": " Combine meter flow monitoring with moisture sensors beneath water heaters, behind washing machines, inside riser closets, and near mechanical rooms where catastrophic floods begin. Sensor locations should be marked on the installation drawings so they are coordinated with pipework rather than improvised after handover."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0b45aecebdab",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "245ec2b4fe11",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Assign a named alert owner:"
+        },
+        {
+          "_key": "345f5b9cf61e",
+          "_type": "span",
+          "marks": [],
+          "text": " Every alarm needs a primary recipient and a backup contact, never a generic office inbox. Specify separate daytime and after-hours escalation paths so weekend alerts reach on-call maintenance immediately."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "55392d2c740a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5c35925a6d12",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Define the shutoff procedure:"
+        },
+        {
+          "_key": "166e63cd22b8",
+          "_type": "span",
+          "marks": [],
+          "text": " Document who has authority to close suite isolation valves or trigger remote shutoffs, and test valve accessibility during commissioning so staff aren't hunting for seized shutoffs during an emergency. Authority to interrupt a tenant's water supply is constrained by tenancy rules in most jurisdictions, so this procedure needs legal review, not just a maintenance manual."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0cd59f48ce56",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8ac8075ddc3d",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Establish suite-entry and privacy rules:"
+        },
+        {
+          "_key": "637ba7b36e28",
+          "_type": "span",
+          "marks": [],
+          "text": " Align emergency entry protocols with local residential tenancy laws and condominium bylaws so building staff know exactly what notice and documentation are required before entering an occupied unit to stop an active leak. Emergency entry provisions typically differ from routine inspection notice, so confirm which provision applies to an active leak before the first one happens."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "db131f5b1cb3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d6f1d9184b3e",
+          "_type": "span",
+          "marks": [],
+          "text": "A water meter installation can pass every municipal plumbing and utility inspection and still leave a building exposed to six-figure water damage if nobody owns the alerts or knows how to shut the line down."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "694a275ce086",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9b5c4b2a17ac",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f0b52138b894",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "137ff77b44d2",
+          "_type": "span",
+          "marks": [],
+          "text": "Pre-Purchase Documents and Next Step"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "45cb09d65119",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b461078ea7c3",
+          "_type": "span",
+          "marks": [],
+          "text": "Don't sign a hardware purchase order or let a plumber cut into a domestic water riser until your compliance binder holds five verified documents:"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b31e13213a82",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ae70bce6fafc",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "The utility's written meter specification for the building:"
+        },
+        {
+          "_key": "b34ae98d47c3",
+          "_type": "span",
+          "marks": [],
+          "text": " Confirm exact approved models, radio-read or AMI requirements, straight-run lengths, strainer rules, and bypass thresholds."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0f6a129f5904",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a63d6cd5c741",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Applicable municipal bylaws and the full permit list:"
+        },
+        {
+          "_key": "8686383f10d9",
+          "_type": "span",
+          "marks": [],
+          "text": " List every servicing permit, plumbing permit, and utility inspection hold point required before activation."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f4d14158013a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2a50f7014fc0",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Written confirmation of any metering exemption:"
+        },
+        {
+          "_key": "5772da0511b7",
+          "_type": "span",
+          "marks": [],
+          "text": " If you believe a small-system or legacy rule excludes your property, get that determination in writing rather than assuming it applies."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b6453620b75d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ad4a436d9ef4",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Written approval of the meter setting and backflow arrangement:"
+        },
+        {
+          "_key": "4d7de4b5d486",
+          "_type": "span",
+          "marks": [],
+          "text": " Secure sign-off on wall clearances, floor height, and upstream/downstream backflow sequencing before rough-in."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2b380bb433b9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "31b40a76cf4a",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Documented tenant-billing and data-use rules:"
+        },
+        {
+          "_key": "ed05f6478f69",
+          "_type": "span",
+          "marks": [],
+          "text": " Record tariff permissions, rate formulas, common-area separation, privacy notices, and leak-alert escalation protocols."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "db2eb42a32bd",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "33417ad337bf",
+          "_type": "span",
+          "marks": [],
+          "text": "Compare those five documents against your jurisdiction's requirements and verify that the regulatory trigger and timing fit your exact property type. Remember that operational installation guidance is never a substitute for legal advice, so local rules must always be confirmed before meters are purchased, installed, or used for occupant billing. At Axis Meter Solutions, we confirm jurisdiction-specific availability, equipment approvals, installation requirements, and tenant-billing rules before any project proceeds, and across Canada we verify the intended use of readings and property-specific rules prior to implementation."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "efe1ac63a05c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ef331380a77c",
+          "_type": "span",
+          "marks": [],
+          "text": "Your single next step is straightforward: contact your local water utility today and request the written meter specification for your building before a single meter is ordered."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "558b39beafdd",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c33f05696a33",
+          "_type": "span",
+          "marks": [],
+          "text": "If you're planning a water submetering or utility-compliant metering rollout for a multifamily, condominium, mixed-use, or commercial property, our team coordinates site surveys, municipal approvals, qualified installation, commissioning, tenant billing, and 24/7 leak detection under one turnkey programme. We verify local equipment approvals, installation rules, and occupant-billing requirements for your exact municipality across Canada and the United States before work begins. Visit "
+        },
+        {
+          "_key": "331f8f70aecd",
+          "_type": "span",
+          "marks": [
+            "9a6d142f8244"
+          ],
+          "text": "Axis Meter Solutions"
+        },
+        {
+          "_key": "7118fe64f8d8",
+          "_type": "span",
+          "marks": [],
+          "text": " to review your building's requirements and map out a compliant installation plan."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "9a6d142f8244",
+          "_type": "link",
+          "href": "https://axismeter.com"
+        }
+      ],
+      "style": "normal"
+    }
+  ],
+  "category": "Water",
+  "excerpt": "Requirements for Water Meter Installation across California and Canada: placement, clearances, permits and leak alerts explained.",
+  "featuredImageUrl": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/a6086770-985a-4820-b397-3177d0b46130/requirements-for-water-meter-installation-plumbing-diagram.jpg",
+  "noIndex": false,
+  "outrankId": "39575cad-a984-42c5-8e24-f8efdaf31a74",
+  "publishedAt": "2026-12-13T09:07:41.045726+00:00",
+  "slug": {
+    "_type": "slug",
+    "current": "requirements-for-water-meter-installation"
+  },
+  "source": "outrank",
+  "sourceHtml": "<p>Picture a typical Tuesday morning on a multifamily retrofit site. Your mechanical drawings cleared the city&#39;s building department weeks ago, the plumber finished roughing in the domestic cold water header, and boxes of brand-new meters sit ready in the mechanical room. Then the municipal water inspector walks in, checks the wall behind the main shutoff, and fails the assembly on the spot. The straight pipe run upstream is too short, the backflow preventer sits on the wrong side of the meter, and nobody can produce written approval for the setting.</p>\n<p>That stall happens because the <strong>requirements for water meter installation</strong> never live in a single codebook. A compliant installation has to satisfy overlapping rules for pipework, device accuracy, municipal clearances, permits, tenant billing, and leak response. Miss one layer and you pay twice, once in field rework and again in delayed occupancy or disputed utility bills.</p>\n<p>This guide maps which authority controls each decision across California and major Canadian municipalities, explains how to verify site fit before ordering hardware, and treats billing governance and leak alerts as core installation specifications rather than afterthoughts.</p>\n<h2>Table of Contents</h2>\n<ul>\n<li><a href=\"#water-meter-requirements-at-a-glance\">Water Meter Requirements at a Glance</a><ul>\n<li><a href=\"#how-to-read-the-table-for-your-building\">How to Read the Table for Your Building</a></li>\n</ul>\n</li>\n<li><a href=\"#who-sets-each-rule-and-which-one-controls\">Who Sets Each Rule and Which One Controls</a><ul>\n<li><a href=\"#the-checking-sequence-that-prevents-rework\">The Checking Sequence That Prevents Rework</a></li>\n</ul>\n</li>\n<li><a href=\"#california-metering-mandates-for-new-and-existing-service\">California Metering Mandates for New and Existing Service</a><ul>\n<li><a href=\"#statutory-exemptions-and-potable-water-boundaries\">Statutory Exemptions and Potable Water Boundaries</a></li>\n<li><a href=\"#legacy-connection-deadlines-and-property-scenarios\">Legacy Connection Deadlines and Property Scenarios</a></li>\n</ul>\n</li>\n<li><a href=\"#placement-clearances-and-common-rejection-fixes\">Placement Clearances and Common Rejection Fixes</a><ul>\n<li><a href=\"#eight-inspection-rejections-and-how-to-fix-them-before-rough-in\">Eight Inspection Rejections and How to Fix Them Before Rough-In</a></li>\n</ul>\n</li>\n<li><a href=\"#site-conditions-that-decide-whether-meters-fit\">Site Conditions That Decide Whether Meters Fit</a><ul>\n<li><a href=\"#running-a-documented-site-survey\">Running a Documented Site Survey</a></li>\n</ul>\n</li>\n<li><a href=\"#sizing-testing-and-commissioning-checks\">Sizing, Testing and Commissioning Checks</a><ul>\n<li><a href=\"#seven-steps-from-sizing-to-signed-handover\">Seven Steps from Sizing to Signed Handover</a></li>\n</ul>\n</li>\n<li><a href=\"#tenant-billing-and-data-use-rules\">Tenant Billing and Data Use Rules</a><ul>\n<li><a href=\"#six-billing-and-data-governance-checks\">Six Billing and Data Governance Checks</a></li>\n</ul>\n</li>\n<li><a href=\"#leak-detection-and-alert-requirements-to-plan-for\">Leak Detection and Alert Requirements to Plan For</a><ul>\n<li><a href=\"#turning-meter-data-into-an-actionable-response-plan\">Turning Meter Data into an Actionable Response Plan</a></li>\n</ul>\n</li>\n<li><a href=\"#pre-purchase-documents-and-next-step\">Pre-Purchase Documents and Next Step</a></li>\n</ul>\n<p><a id=\"water-meter-requirements-at-a-glance\"></a></p>\n<h2>Water Meter Requirements at a Glance</h2>\n<p>Match the building to one jurisdiction row before you order a meter. That row names who has to meter, which document has to approve the setting, and which event starts the requirement. The row works like a title block on a permit set: the wrong authority makes every later detail fail review.</p>\n<table>\n<thead>\n<tr>\n<th align=\"left\">Jurisdiction</th>\n<th align=\"left\">Who must meter</th>\n<th align=\"left\">Approval document</th>\n<th align=\"left\">When it applies</th>\n</tr>\n</thead>\n<tbody><tr>\n<td align=\"left\">California, potable water service</td>\n<td align=\"left\">Water purveyors for new service connections</td>\n<td align=\"left\">Utility-approved meter before service activation</td>\n<td align=\"left\">New service before activation; existing connections on the supplier&#39;s own schedule</td>\n</tr>\n<tr>\n<td align=\"left\">California, new multiunit rental</td>\n<td align=\"left\">Newly constructed multiunit and mixed-use rental buildings</td>\n<td align=\"left\">2022 California Plumbing Code</td>\n<td align=\"left\">Hot and cold water to each individual dwelling unit</td>\n</tr>\n<tr>\n<td align=\"left\">Ontario, municipal utility</td>\n<td align=\"left\">Municipal water utilities such as Utilities Kingston</td>\n<td align=\"left\">Written utility approval of meter setting and backflow arrangement</td>\n<td align=\"left\">Before installation</td>\n</tr>\n<tr>\n<td align=\"left\">Regina</td>\n<td align=\"left\">Domestic water service</td>\n<td align=\"left\">City of Regina Water Bylaw 8942 and National Plumbing Code of Canada</td>\n<td align=\"left\">When domestic service is installed under the bylaw, including Section 15408 installation requirements</td>\n</tr>\n<tr>\n<td align=\"left\">Coquitlam</td>\n<td align=\"left\">New and existing domestic service</td>\n<td align=\"left\">City-approved radio-read meter</td>\n<td align=\"left\">Before procurement and prior to horizontal installation</td>\n</tr>\n<tr>\n<td align=\"left\">Calgary</td>\n<td align=\"left\">New properties under the water-utility framework</td>\n<td align=\"left\">Utility Site Servicing Bylaw</td>\n<td align=\"left\">Required for new properties prior to servicing approval</td>\n</tr>\n</tbody></table>\n<p><a id=\"how-to-read-the-table-for-your-building\"></a></p>\n<h3>How to Read the Table for Your Building</h3>\n<p>Start with the municipality, not the building type.</p>\n<p>A second row applies only when unit-level measurement is a separate duty from the utility service meter. A new apartment building in California is the clearest case of two rows running together. The water purveyor still requires an approved service meter before domestic potable water is turned on. The 2022 California Plumbing Code separately requires hot and cold measurement for each rental dwelling unit. Passing one review does not close the other.</p>\n<p>In Canadian cities, the municipal utility row controls the physical setting even when a provincial building code or the National Plumbing Code of Canada is already on the drawing set. A generic mechanical detail copied from a neighbouring town will not set your clearances, radio hardware, or shutoff sequence. Utilities Kingston, Regina, Coquitlam, and Calgary each tie the work to their own approval document, and that document controls field geometry.</p>\n<p>Measurement, tenant billing, and leak alerts are three different decisions, even when they share one pipe. A meter accepted for service volume is not, by that acceptance alone, a lawful basis for charging occupants. Sort out the intended billing model and the local tenant-billing rules before any reading is used on a resident account. Leak sensors belong in the same installation plan as the meters: name who owns the alert, and place sensors in high-risk areas, while access and shutoffs are still being coordinated. Measurement standards control accuracy. Utility specifications control the setting. Billing rules control how data may be charged. Alert ownership controls who acts when water appears where it should not.</p>\n<p><a id=\"who-sets-each-rule-and-which-one-controls\"></a></p>\n<h2>Who Sets Each Rule and Which One Controls</h2>\n<p>A meter assembly that passes a municipal plumbing inspection can still fail a utility field review. That friction happens because five distinct rule layers govern every installation, and the strictest layer always controls the outcome.</p>\n<p>Before laying out the hierarchy, look at how drawings, pipe fittings, and code specifications intersect on a typical mechanical submittal.</p>\n<p><img src=\"https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/fe7ea392-5c2e-4ee6-a599-8a7d9ecaee00/requirements-for-water-meter-installation-plumbing-tools.jpg\" alt=\"A water meter, plumbing blueprint, and pipe fittings displayed on a desk with plumbing code labels.\"></p>\n<p>Every water metering project sits under these five layers, ordered from broad building standards down to how readings get used after handover:</p>\n<ol>\n<li><strong>Plumbing codes</strong> such as the California Plumbing Code or the National Plumbing Code of Canada govern piping materials, fixture protection, and general backflow arrangements. They tell your plumber how to keep potable water safe inside the structure, but they rarely dictate exact utility reading clearances.</li>\n<li><strong>Measurement standards</strong> control whether the meter itself is legally fit to measure water volume. In California, adopted device standards set rules on accuracy, maximum discharge capacity, and approved register units.</li>\n<li><strong>Utility specifications</strong> set the field geometry. Documents like Utilities Kingston&#39;s water meter rules, Coquitlam&#39;s city-approved radio-read meter standard, and the <a href=\"https://www.regina.ca/export/sites/Regina.ca/business-development/land-property-development/.galleries/pdfs/Construction-Specifications/Section-15408-Installation-Requirements-for-Water-Meters-June-2024.pdf\">City of Regina Section 15408 installation specification</a> govern placement near the service entry, horizontal orientation with upward-facing registers, front access envelopes, upstream strainers, and bypass lines.</li>\n<li><strong>Municipal bylaws and permits</strong> provide the legal authority behind those utility drawings. In Western Canada, Regina ties domestic meter and backflow compliance directly to City of Regina Water Bylaw 8942 alongside the National Plumbing Code of Canada, while Calgary requires water meters for new properties under its Utility Site Servicing Bylaw.</li>\n<li><strong>Tenant-billing rules</strong> dictate whether an owner can allocate or invoice water consumption to occupants, how shared loads must be separated, and what disclosures residents must receive.</li>\n</ol>\n<p><a id=\"the-checking-sequence-that-prevents-rework\"></a></p>\n<h3>The Checking Sequence That Prevents Rework</h3>\n<p>When two rules conflict, follow the stricter requirement. A recessed closet might meet minimum plumbing access rules yet still violate a utility&#39;s front-clearance envelope. Likewise, a brass meter body stamped for plumbing code compliance will still be rejected if the municipal bylaw requires a city-supplied radio-read register or a separate servicing permit.</p>\n<p>In Ontario, municipal utility requirements act as the controlling field specification right alongside the Ontario Building Code. To keep field changes off your budget, check the layers in reverse order of how contractors usually think:</p>\n<ul>\n<li><strong>Confirm the water utility first:</strong> Obtain the utility&#39;s current meter detail, approved manufacturer list, and communications requirement before drafting mechanical rooms.</li>\n<li><strong>Verify municipal bylaws and permits next:</strong> Identify every servicing permit, inspection hold point, and backflow test submission required by the city.</li>\n<li><strong>Cross-check the plumbing code:</strong> Ensure pipe supports, isolation valves, and cross-connection controls align with provincial or state plumbing rules without violating the utility&#39;s geometry.</li>\n<li><strong>Validate measurement standards last:</strong> Confirm the selected device meets accuracy, flow-rate, and register-unit rules for your jurisdiction.</li>\n</ul>\n<blockquote>\n<p>No generic CAD detail replaces written approval from the local authority having jurisdiction. Rules shift across municipal boundaries, so confirm the exact meter type, access envelope, valves, and inspection steps in writing before rough-in begins.</p>\n</blockquote>\n<p><a id=\"california-metering-mandates-for-new-and-existing-service\"></a></p>\n<h2>California Metering Mandates for New and Existing Service</h2>\n<p>California treats utility water metering as a statutory prerequisite for domestic service rather than an optional billing add-on. Under <a href=\"https://www.leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=WAT&division=1.&title=&part=&chapter=8.&article=3.5.\">California Water Code Article 3.5</a>, water purveyors that sell, lease, rent, furnish, or deliver water have been required to install a suitable meter as a condition of providing new potable-water service since <strong>January 1, 1992</strong>.</p>\n<p>The statute works like a gate at the service entrance. Until an approved meter sits in place, the utility does not open the valve. Because the law covers nearly any entity furnishing domestic water, developers and property owners should not assume a small private water company or local district is exempt. Check the supplier&#39;s statutory classification early, because a utility will not activate a new domestic service line without that approved meter.</p>\n<p><a id=\"statutory-exemptions-and-potable-water-boundaries\"></a></p>\n<h3>Statutory Exemptions and Potable Water Boundaries</h3>\n<p>The statute sets two narrow boundaries that decide whether the mandate applies to a given property. First, the mandate covers <strong>potable water</strong> specifically. Project teams working on mixed-use campuses, commercial sites, or multifamily developments with separate irrigation or reclaimed-water lines need to distinguish domestic potable service from non-potable systems before mapping compliance obligations.</p>\n<p>Second, the principal statutory exceptions exclude only very small water systems and standalone domestic wells. The statute measures smallness two ways, by the number of service connections used by year-round residents and by the year-round population regularly served, and a community water system has to fall below both of those modest thresholds to escape the mandate. A single well serving one single-family home is also excluded. The practical result: any standard urban multifamily building, condominium project, or commercial property connected to a municipal purveyor sits squarely inside the law, and owners sometimes trip on this because they assume a small landlord-run arrangement counts as a small system.</p>\n<p><a id=\"legacy-connection-deadlines-and-property-scenarios\"></a></p>\n<h3>Legacy Connection Deadlines and Property Scenarios</h3>\n<p>Buildings constructed before 1992 were not left permanently unmetered. California phased in deadlines that pulled legacy connections onto metered service over time, with earlier compliance dates assigned to certain Central Valley Project contractors for qualifying pre-1992 residential and nonagricultural commercial connections, and later deadlines for other urban water suppliers metering municipal and industrial service connections. The controlling date for your building depends on which of those two supplier categories serves the parcel, so the classification question above does double duty.</p>\n<p>Those rollout rules play out differently depending on your building&#39;s age and scope:</p>\n<ul>\n<li><strong>Scenario 1 (New multifamily connection):</strong> Say a developer breaks ground on a 60-unit apartment building with a new domestic water main tie-in. Because this is a new potable connection after 1992, the water purveyor requires a utility-approved service meter before activating water service. Any dwelling-level submeters sit downstream of that master utility connection, and their installation, communications, and tenant-billing rules are a separate layer of requirements covered later in this article.</li>\n<li><strong>Scenario 2 (Legacy mixed-use retrofit):</strong> Say an owner acquires a 1970s mixed-use retail and residential building that still operates on an older flat-rate or legacy service arrangement. Whether the building faces mandatory utility meter retrofitting depends on the water supplier&#39;s classification, its service area, and whether the connection falls under urban municipal and industrial rollout rules.</li>\n</ul>\n<p>One point of confusion worth settling up front: meeting the state metering mandate satisfies the utility&#39;s master meter requirement only. It does not, by itself, authorize per-unit tenant billing, and it does not address leak detection or alert routing. Each of those is governed by its own rule layer, and each has to be planned at installation rather than bolted on afterward.</p>\n<p>Follow a quick four-step check before designing service-entry plumbing in California:</p>\n<ol>\n<li><strong>Identify the exact water purveyor</strong> serving the parcel and confirm whether it is classified as an urban water supplier or a Central Valley Project contractor.</li>\n<li><strong>Test the statutory exemptions</strong> by verifying system connection counts and separating domestic potable lines from non-potable or dedicated fire-protection feeds.</li>\n<li><strong>Confirm the original service connection date</strong> so you know whether you&#39;re dealing with a new-service activation or a pre-1992 legacy retrofit.</li>\n<li><strong>Request the purveyor&#39;s written meter approval</strong> prior to scheduling service activation or trenching the service entrance.</li>\n</ol>\n<p><a id=\"placement-clearances-and-common-rejection-fixes\"></a></p>\n<h2>Placement Clearances and Common Rejection Fixes</h2>\n<p>A meter can be the correct model and still fail inspection because it sits in the wrong place. Utilities publish a dimensional envelope for the same reason a mechanic needs a clear bay: technicians have to read the register, pull a worn body, and test backflow assemblies without climbing over a boiler or opening finished walls. Which document sets that envelope depends on the decision. Municipal meter specifications set location and height. The plumbing code and the manufacturer&#39;s manual set support and straight pipe. The water bylaw sets isolation and backflow sequence. Billing rules and alert ownership sit on top of those physical rules, because a meter that cannot be read, billed, or watched still fails as an installed system.</p>\n<p>The table compares placement and piping figures from three Canadian municipal frameworks that publish numbers. Field detail shifts sharply from one city to the next.</p>\n<table>\n<thead>\n<tr>\n<th align=\"left\">Jurisdiction</th>\n<th align=\"left\">Distance from service entry</th>\n<th align=\"left\">Height or clearance</th>\n<th align=\"left\">Piping requirement</th>\n</tr>\n</thead>\n<tbody><tr>\n<td align=\"left\">Utilities Kingston, Ontario</td>\n<td align=\"left\">Within 1,000 mm of the service-entry point</td>\n<td align=\"left\">305 to 760 mm above finished floor</td>\n<td align=\"left\">Minimum five-pipe-diameter straight run; bypass for meters 1½ inches and larger</td>\n</tr>\n<tr>\n<td align=\"left\">Regina</td>\n<td align=\"left\">Within 2 m of the service entry</td>\n<td align=\"left\">460 mm clearance around the meter; 1 m unobstructed in front</td>\n<td align=\"left\">Backflow and isolation equipment per Water Bylaw 8942</td>\n</tr>\n<tr>\n<td align=\"left\">Coquitlam</td>\n<td align=\"left\">Near the building service entrance as confirmed by the city</td>\n<td align=\"left\">Horizontal, register casing plumb and upward-facing, with full front access</td>\n<td align=\"left\">Upstream strainer equal in size to the meter where specified</td>\n</tr>\n</tbody></table>\n<p>Calgary&#39;s distance, clearance, and piping rules come from the Utility Site Servicing Bylaw. Treat that bylaw as the controlling reference until the utility confirms the room dimensions for the site. Those figures are not published as a single set of comparison numbers, so they are left out of the table.</p>\n<p>Kingston shows how tight a published envelope can be. The Utilities Kingston Water Meter Specifications require the meter to sit horizontally and plumb, register facing upward, within <strong>1,000 mm</strong> of the building service-entry point and <strong>305 to 760 mm</strong> above the finished floor. Piping, fittings, and meter components must be independently supported so the meter body never carries pipe weight. The layout needs at least a <strong>five-pipe-diameter straight run</strong> so turbulence does not skew accuracy. That straight run works like a calm stretch of river before a measuring weir: elbows and tees stir the flow, and a stirred flow fools a turbine or multi-jet register.</p>\n<p>Kingston also sets sequence and service access. Where premises backflow protection is required, the meter generally sits <strong>upstream of the backflow preventer</strong> unless the utility authorises a different layout in writing. For meters <strong>1½ inches and larger</strong>, a valved bypass is mandatory so water can keep flowing while technicians pull or test the meter. Those municipal drawings do not replace the Ontario Building Code or the meter manufacturer&#39;s installation manual. The code governs the building work. The manual governs how that device must be set. The utility specification governs whether the setting will be accepted for service.</p>\n<p>Western cities use the same logic with different rulers. Regina allows a wider distance from the service entrance and still requires a clean 460 mm perimeter plus a full metre of front working room. Isolation and backflow equipment must match Water Bylaw 8942 and the National Plumbing Code of Canada. Coquitlam ties procurement to city-approved radio-read meters, mounted horizontally with upward-facing registers and, where specified, an upstream strainer equal to the meter&#39;s line size. In each case, name the authority before you cut pipe: city meter specification, water bylaw, national or provincial plumbing code, or manufacturer manual.</p>\n<p><a id=\"eight-inspection-rejections-and-how-to-fix-them-before-rough-in\"></a></p>\n<h3>Eight Inspection Rejections and How to Fix Them Before Rough-In</h3>\n<p>Most failed meter inspections trace back to eight avoidable mistakes. A drawing change takes minutes. The same mistake after copper or PEX is joined means days of downtime and a return visit.</p>\n<ol>\n<li><strong>Concealed, unheated, or obstructed meter rooms.</strong> A meter behind a removable panel, in an unheated crawlspace, or above a hot water tank is a common rejection. Reserve a temperature-controlled wall with clear front access, and get written utility sign-off on that room before framing closes.</li>\n<li><strong>Guessing the backflow preventer sequence.</strong> A reduced-pressure zone assembly at the wall penetration, with the meter downstream, may violate the utility&#39;s order of devices. Confirm whether the utility requires the meter upstream of the backflow preventer before pipe is cut. The bylaw or meter specification controls that sequence, not habit on the job.</li>\n<li><strong>Missing isolation valves.</strong> Without full-port shutoff valves immediately upstream and downstream of the meter setting, a failed meter cannot be swapped without draining building risers. Specify isolation valves on both sides of every master meter and submeter.</li>\n<li><strong>Short straight pipe runs.</strong> Elbows, reducers, or tees hard against the inlet create swirl. Check the straight-run length in both the manufacturer&#39;s manual and the utility specification, then lengthen the spool or move the meter along the header.</li>\n<li><strong>Unspecified register units on submittals.</strong> A register in the wrong units holds inspection and breaks tenant billing, because charges follow the units the utility or measurement authority requires. Confirm those units before the purchase order is released. Building-code approval does not choose the billing unit.</li>\n<li><strong>Assuming a plumbing permit covers utility approval.</strong> Building departments check code compliance. They do not check municipal water-utility standards. Submit the meter setting and backflow schematic to the water utility when you apply for the plumbing permit.</li>\n<li><strong>Skipping pre-installation testing.</strong> An untested meter on a live service line violates device-verification rules in many regions. Book factory or third-party testing before installation and keep the calibration certificate with the project records. The testing authority, not the installer, decides whether that certificate is acceptable.</li>\n<li><strong>Leaving leak alerts without an owner.</strong> Remote reading does not control risk if nobody watches continuous-flow alarms. Before the commissioning team leaves, name who receives leak alerts, what “continuous flow” means for that building, and how shutoff is authorized. Alert ownership is an installation requirement in the same way a bypass valve is: if it is undefined, the installation is incomplete.</li>\n</ol>\n<p><a id=\"site-conditions-that-decide-whether-meters-fit\"></a></p>\n<h2>Site Conditions That Decide Whether Meters Fit</h2>\n<p>Regulatory approval tells you what&#39;s permitted on paper, yet physical building geometry decides whether an installation works in the field. That&#39;s especially true in existing apartment buildings, where retrofit feasibility for water submeters depends on whether unit piping can be separated, pipe access, installation space, shutoff coordination, expected flow, communications coverage, and local plumbing and billing requirements.</p>\n<p>Before calling suppliers for pricing, walk the building with seven practical checks in mind.</p>\n<p><img src=\"https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/0e1b99a2-66c8-4dbb-95f2-dd51c0f2c092/requirements-for-water-meter-installation-checklist.jpg\" alt=\"A checklist of seven site conditions that must be confirmed to determine if water meters will fit.\"></p>\n<p>Older residential buildings routinely hide piping layouts that change project design completely. Consider four physical bottlenecks that surface during pre-project walkthroughs:</p>\n<ul>\n<li><strong>Shared vertical risers:</strong> In many mid-century apartment buildings, one hot water riser feeds bathrooms across stacked suites while a second riser feeds kitchens. If each unit&#39;s supply can&#39;t be isolated onto dedicated entry points, a single-meter-per-suite layout won&#39;t work; the design either requires point-of-entry multi-meter configurations or an alternative allocation strategy.</li>\n<li><strong>Tight mechanical alcoves:</strong> A basement utility room crammed with electrical panels and boiler headers leaves no clear wall length for a meter body, unions, and valves. Forcing a meter behind an obstacle violates clearance rules and turns routine maintenance into a demolition job.</li>\n<li><strong>Missing suite isolation valves:</strong> When a building lacks working branch shutoffs at individual units, installing submeters requires shutting down entire vertical stacks or the building main. That means scheduling licensed plumbers and resident water-shutoff notices well ahead of installation day.</li>\n<li><strong>Signal-blocking construction:</strong> Thick poured-concrete parkades, sub-basement meter vaults, and foil-backed insulation kill low-power radio signals. If wireless collectors can&#39;t reach the meters, you&#39;ll need repeaters, wired M-Bus runs, or relocated transceivers planned into the scope from day one.</li>\n</ul>\n<p><a id=\"running-a-documented-site-survey\"></a></p>\n<h3>Running a Documented Site Survey</h3>\n<p>The first step in an Axis water submetering project is a site survey that documents pipe sizes, branches, shared loads, unit count, access, existing meters, communications conditions, and the intended use of the data. Whether you manage a five-unit walk-up or a high-rise condominium, walking the site with a structured checklist prevents guesswork and surprise change orders.</p>\n<p>Document these seven items on paper during your walkthrough:</p>\n<ol>\n<li><strong>Confirm separable suite supplies:</strong> Trace both cold and hot domestic branches to verify whether every dwelling unit is fed independently or shares lines with adjacent suites or common areas.</li>\n<li><strong>Map every existing meter:</strong> Record locations, serial numbers, pipe sizes, and ownership of existing municipal master meters, irrigation meters, or legacy submeters.</li>\n<li><strong>Measure wall clearance and front access:</strong> Use a tape measure, not an eyeball estimate, to confirm room for straight pipe runs, unions, strainers, and technician working clearance.</li>\n<li><strong>Locate working shutoff valves:</strong> Test whether main, riser, and suite isolation valves hold tight before promising short water-interruption windows to residents.</li>\n<li><strong>Test wireless communications:</strong> Run a signal strength check from the deepest basement vault or pipe chase to the proposed gateway or collector location.</li>\n<li><strong>Record expected peak flow:</strong> Note fixture counts, commercial tenants (like salons or restaurants), and booster pump pressures so meters are sized for real demand rather than pipe diameter alone.</li>\n<li><strong>Confirm how readings will be used:</strong> Clarify upfront whether data will support direct occupant billing, cost allocation, common-area tracking, or leak monitoring, since each use carries different accuracy and approval demands.</li>\n</ol>\n<p>A documented site survey turns vague contractor estimates into apples-to-apples comparisons. When every bidder and municipal reviewer looks at the same pipe sizes, shared loads, and access photos, you eliminate field assumptions before a single wrench turns.</p>\n<p><a id=\"sizing-testing-and-commissioning-checks\"></a></p>\n<h2>Sizing, Testing and Commissioning Checks</h2>\n<p>Buying an oversized meter is one of the fastest ways to lose revenue and fail accuracy checks. Pick a meter solely to match a 2-inch supply pipe without checking actual low-flow demand, and slow toilet leaks plus low-flow fixtures pass right through without turning the register. Go too small, and peak morning showers hammer the internal chamber beyond its rated limit.</p>\n<p>A seven-step workflow from initial sizing through formal handover keeps performance compliant from the first fixture draw onward.</p>\n<p><img src=\"https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/956c1f9c-a505-485f-857b-4f21b738f434/requirements-for-water-meter-installation-meter-process.jpg\" alt=\"A four-step infographic illustrating the professional sizing, flow regulation, testing, and commissioning process for water meters.\"></p>\n<p>In California, building design and device accuracy rules reinforce each other directly. For newly constructed multiunit rental housing and mixed-use rental residential/commercial buildings, the <a href=\"https://law.resource.org/pub/us/code/ca/2022_California_Plumbing_Code.pdf\">2022 California Plumbing Code</a> requires submeters or meters for both <strong>potable and reclaimed water, hot and cold</strong>, supplied exclusively to an individual dwelling unit, installed in line with both the plumbing code and the manufacturer&#39;s instructions. That means a new apartment project often needs a utility service meter at the street connection plus unit-level submeters inside the building.</p>\n<p>Outside that specific code trigger, the sizing and testing rules for any given project come from layered authorities: the manufacturer&#39;s rated flow curve and installation instructions, the local plumbing inspector&#39;s placement requirements, and the billing rules of whoever will use the readings. Where peak discharge could exceed a meter&#39;s rated maximum, flow regulation protects accuracy rather than being left as an optional accessory. Meters whose readings will support occupant charges face tighter scrutiny, so confirm how the data will be used before finalizing device selection.</p>\n<p><a id=\"seven-steps-from-sizing-to-signed-handover\"></a></p>\n<h3>Seven Steps from Sizing to Signed Handover</h3>\n<p>Good installation practices don&#39;t end when the plumber tightens the last union. In our install and commission step, we use qualified trades, verify flow direction and meter identity, test communications, and confirm every meter is assigned to the correct unit. Walking through a formal <a href=\"https://www.axismeter.com/blog/equipment-commissioning-checklist\">equipment commissioning checklist</a> ensures nothing slips between mechanical completion and the first billing cycle:</p>\n<ol>\n<li><strong>Size each meter to expected flow range:</strong> Match minimum, normal, and maximum fixture demand against the manufacturer&#39;s curve, adding flow regulation if peak discharge could exceed the meter&#39;s rating. The fixture counts, commercial tenants, and booster pump pressures recorded during the site survey drive this calculation, so use those figures rather than pipe diameter alone.</li>\n<li><strong>Complete pre-installation testing:</strong> Verify factory or qualified-lab test certificates before putting any meter onto the water line. A meter that arrives without documentation stalls the whole commissioning file, because accuracy evidence can&#39;t be reconstructed after the line is pressurized.</li>\n<li><strong>Verify local placement geometry:</strong> Confirm horizontal orientation, upward register alignment, straight pipe runs, independent pipe supports, and valve access match the approved drawing.</li>\n<li><strong>Confirm flow direction:</strong> Check the directional arrow cast into every meter housing against actual water movement before pressurising the line. This takes thirty seconds per meter and prevents the single most common cause of corrupted opening reads.</li>\n<li><strong>Pair meter serial numbers to exact suites:</strong> Record the physical meter serial number, electronic transceiver ID, and hot/cold line designation against the legal unit number. In buildings with hot and cold submeters per suite, one transposition error doubles the record-keeping burden downstream.</li>\n<li><strong>Run a live remote read test:</strong> Flow water through a fixture inside the suite while confirming the remote head-end platform registers the pulse or encoded read accurately. Because readings are collected remotely without entering every suite, this test is the only proof that the communications chain works end to end.</li>\n<li><strong>File a signed commissioning report:</strong> Archive test certificates, flow-verification logs, unit-mapping tables, and installation photos in a permanent property compliance binder.</li>\n</ol>\n<p>To see how mechanical setting checks, valve placement, and commissioning inspections fit together on an active job site, watch the installation walkthrough below.</p>\n<iframe width=\"100%\" style=\"aspect-ratio: 16 / 9;\" src=\"https://www.youtube.com/embed/X8Vhl66dO44\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" allowfullscreen></iframe>\n\n<blockquote>\n<p><strong>Avoid the two costliest commissioning errors:</strong> Reversed flow direction produces garbage volume readings (or runs mechanical dials backward), while a single mismatched meter-to-unit assignment sends one tenant&#39;s water bill to their neighbour. A signed, verified commissioning file is your primary defence if an occupant ever challenges a statement.</p>\n</blockquote>\n<p><a id=\"tenant-billing-and-data-use-rules\"></a></p>\n<h2>Tenant Billing and Data Use Rules</h2>\n<p>A meter reading measures consumption; permission to charge a tenant comes from the applicable billing rules. Before configuring occupant accounts, establish which utility tariff, provincial or state landlord-tenant requirements, and municipal bylaws govern the property.</p>\n<p>Treat the billing configuration like a calculation with an audit trail: each charge should connect a permitted rate to a validated reading and the correct occupant account. Include data access and leak-alert ownership in that setup, so collecting a reading or generating an alert has a defined purpose and recipient.</p>\n<p><a id=\"six-billing-and-data-governance-checks\"></a></p>\n<h3>Six Billing and Data Governance Checks</h3>\n<p>Record these six decisions in the property&#39;s commissioning file before tenant billing begins.</p>\n<ol>\n<li><p><strong>Classify each meter&#39;s role.</strong> Identify utility-owned master service meters, dwelling submeters, and common-area deduction meters. Document whether dwelling readings cover hot water, cold water, or both. Where master meters and unit submeters coexist, explain how the billing ledger reconciles their readings and accounts for shared consumption.</p>\n</li>\n<li><p><strong>Identify the rules that permit billing.</strong> Review the local utility tariff, applicable landlord-tenant legislation, and municipal bylaws before choosing direct submeter billing or an allocation method. Record the controlling document and relevant provision for the property rather than assuming ownership permits rebilling. The operational guide to <a href=\"https://www.axismeter.com/blog/how-to-bill-tenants-for-utilities\">how to bill tenants for utilities</a> can help organise the billing workflow around those requirements. Axis Meter Solutions reviews the intended billing model and applicable requirements before implementing tenant billing based on water submeter readings.</p>\n</li>\n<li><p><strong>Define the calculation before issuing statements.</strong> Record the reading cycle, water and wastewater rates, permitted administrative fees, and treatment of common-area loads. Specify how laundry rooms, landscaping, and mechanical makeup water enter or are excluded from the calculation under the applicable billing method. Keep the formula with the tariff and lease provisions that support it.</p>\n</li>\n<li><p><strong>Audit the account-to-meter mapping.</strong> Cross-check the signed commissioning map against the property management software. Each billing account should reference the meter serial number and hot/cold register assigned to that suite. Keep this check separate from general accounts-receivable guidance on <a href=\"https://blog.loopfour.ai/blog/b2b-billing-mistakes/\">avoiding invoicing mistakes in B2B</a>: the property-specific task is confirming which meter supplies each account&#39;s readings.</p>\n</li>\n<li><p><strong>Assign data access and alert ownership.</strong> Document who may view consumption records and leak logs, how long records are retained, and how residents are informed about remote collection. Name the recipient responsible for reviewing leak alerts. Access to billing data and responsibility for responding to an alert should each be explicit.</p>\n</li>\n<li><p><strong>Retain the basis for every charge.</strong> File applicable utility permissions, lease addenda, rate formulas, data-access decisions, and meter-mapping sign-offs together. This gives property staff a traceable record when a resident questions a reading, rate, or allocation.</p>\n</li>\n</ol>\n<p>Confirm local requirements before purchasing or installing meters or using their readings for occupant billing. Hardware selection and billing permission are separate project decisions; both need to be settled before the system is used for charges.</p>\n<p><a id=\"leak-detection-and-alert-requirements-to-plan-for\"></a></p>\n<h2>Leak Detection and Alert Requirements to Plan For</h2>\n<p>A braided toilet supply line splits inside a vacant third-floor apartment on Friday night. The meter system emails a continuous-flow alert within the hour, but the inbox belongs to a property manager who works Monday to Friday, so water pours through two ceilings all weekend. The meter did its job perfectly. The installation failed anyway, because nobody planned the response layer.</p>\n<p>That scenario is why leak detection belongs in the installation requirements conversation rather than the operations budget. Public Canadian utility data shows how large the gap between basic metering and active leak detection really is: even where conventional meters are already installed across a city, water loss stays high because periodic reads only tell you water disappeared weeks after the fact.</p>\n<p><img src=\"https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/bbaf22ab-77f7-41c6-b32c-0680813876af/requirements-for-water-meter-installation-water-loss.jpg\" alt=\"Infographic showing water loss statistics for Calgary and the Town of Olds during the year 2025.\"></p>\n<p>According to the <a href=\"https://www.calgary.ca/water/programs/managing-water-loss.html\">City of Calgary&#39;s managing water loss programme</a>, leaks accounted for <strong>23% of water loss in 2025</strong>, prompting the city to expand advanced metering infrastructure (AMI) so higher-frequency data can catch customer-side leaks earlier. Calgary&#39;s AMI rollout is projected to reach the entire city by <strong>2030</strong>, reflecting a clear industry shift away from periodic manual meter reads toward continuous networked monitoring. Other Alberta utilities have reported similar water loss uncovered through meter-replacement programmes, including leaks on service lines and inside homes that periodic reads had never flagged.</p>\n<table>\n<thead>\n<tr>\n<th align=\"left\">Utility</th>\n<th align=\"left\">Reported figure</th>\n<th align=\"left\">What the metering found</th>\n<th align=\"left\">Year</th>\n</tr>\n</thead>\n<tbody><tr>\n<td align=\"left\">City of Calgary</td>\n<td align=\"left\">Leaks accounted for 23% of water loss</td>\n<td align=\"left\">Customer-side leaks identified earlier through more frequent AMI data</td>\n<td align=\"left\">2025</td>\n</tr>\n<tr>\n<td align=\"left\">Town of Olds</td>\n<td align=\"left\">Water loss at a level comparable to other Alberta utilities</td>\n<td align=\"left\">Service-line, watermain and in-home leaks uncovered during meter replacement</td>\n<td align=\"left\">2025</td>\n</tr>\n</tbody></table>\n<p>Here is the key distinction most specifications miss. A conventional meter measures total volume, nothing more. It doesn&#39;t distinguish a running flapper valve from normal Saturday laundry, it doesn&#39;t route an alarm to an on-call technician at 2 a.m., and it doesn&#39;t authorise anyone to shut a valve. Each of those three functions is controlled by a different rule layer: measurement accuracy falls to the utility and plumbing code, alert routing falls to your own operational design, and shutoff authority is shaped by tenancy law. Treating them as one &quot;metering&quot; decision is how buildings end up compliant on paper and exposed in practice.</p>\n<p>Consider the second common failure. An owner installs point-of-use moisture sensors under kitchen sinks while leaving the suite&#39;s aging water heater pan unmonitored, missing the single highest-volume leak risk in the unit. Sensor placement is an installation decision, and it has to be made before walls close up, not after the first flood.</p>\n<p><a id=\"turning-meter-data-into-an-actionable-response-plan\"></a></p>\n<h3>Turning Meter Data into an Actionable Response Plan</h3>\n<p>Specify leak monitoring and operational response right alongside pipework and backflow drawings. Building a structured programme around purpose-built <a href=\"https://www.axismeter.com/solutions/leak-detection\">leak detection solutions</a> requires six concrete decisions before commissioning, each governed by its own layer of rules:</p>\n<ol>\n<li><strong>Set minimum read frequency:</strong> Monthly or bi-monthly reads catch slow drips far too late to prevent mould or swollen subfloors. Specify hourly or tighter interval logging so abnormal continuous flow surfaces within hours rather than billing cycles. This decision is controlled by your metering system design, since the plumbing code says nothing about how often you read.</li>\n<li><strong>Define continuous-flow thresholds:</strong> Establish what volume and duration trigger an alert (for example, uninterrupted flow over a set multi-hour window) and document how false alarms, such as a resident filling a large tub or running overnight humidifiers, get screened out. Thresholds are an operational setting, but they only work if the meter hardware can report at the interval you chose in step one.</li>\n<li><strong>Place sensors in high-risk zones:</strong> Combine meter flow monitoring with moisture sensors beneath water heaters, behind washing machines, inside riser closets, and near mechanical rooms where catastrophic floods begin. Sensor locations should be marked on the installation drawings so they are coordinated with pipework rather than improvised after handover.</li>\n<li><strong>Assign a named alert owner:</strong> Every alarm needs a primary recipient and a backup contact, never a generic office inbox. Specify separate daytime and after-hours escalation paths so weekend alerts reach on-call maintenance immediately.</li>\n<li><strong>Define the shutoff procedure:</strong> Document who has authority to close suite isolation valves or trigger remote shutoffs, and test valve accessibility during commissioning so staff aren&#39;t hunting for seized shutoffs during an emergency. Authority to interrupt a tenant&#39;s water supply is constrained by tenancy rules in most jurisdictions, so this procedure needs legal review, not just a maintenance manual.</li>\n<li><strong>Establish suite-entry and privacy rules:</strong> Align emergency entry protocols with local residential tenancy laws and condominium bylaws so building staff know exactly what notice and documentation are required before entering an occupied unit to stop an active leak. Emergency entry provisions typically differ from routine inspection notice, so confirm which provision applies to an active leak before the first one happens.</li>\n</ol>\n<blockquote>\n<p>A water meter installation can pass every municipal plumbing and utility inspection and still leave a building exposed to six-figure water damage if nobody owns the alerts or knows how to shut the line down.</p>\n</blockquote>\n<p><a id=\"pre-purchase-documents-and-next-step\"></a></p>\n<h2>Pre-Purchase Documents and Next Step</h2>\n<p>Don&#39;t sign a hardware purchase order or let a plumber cut into a domestic water riser until your compliance binder holds five verified documents:</p>\n<ul>\n<li><strong>The utility&#39;s written meter specification for the building:</strong> Confirm exact approved models, radio-read or AMI requirements, straight-run lengths, strainer rules, and bypass thresholds.</li>\n<li><strong>Applicable municipal bylaws and the full permit list:</strong> List every servicing permit, plumbing permit, and utility inspection hold point required before activation.</li>\n<li><strong>Written confirmation of any metering exemption:</strong> If you believe a small-system or legacy rule excludes your property, get that determination in writing rather than assuming it applies.</li>\n<li><strong>Written approval of the meter setting and backflow arrangement:</strong> Secure sign-off on wall clearances, floor height, and upstream/downstream backflow sequencing before rough-in.</li>\n<li><strong>Documented tenant-billing and data-use rules:</strong> Record tariff permissions, rate formulas, common-area separation, privacy notices, and leak-alert escalation protocols.</li>\n</ul>\n<p>Compare those five documents against your jurisdiction&#39;s requirements and verify that the regulatory trigger and timing fit your exact property type. Remember that operational installation guidance is never a substitute for legal advice, so local rules must always be confirmed before meters are purchased, installed, or used for occupant billing. At Axis Meter Solutions, we confirm jurisdiction-specific availability, equipment approvals, installation requirements, and tenant-billing rules before any project proceeds, and across Canada we verify the intended use of readings and property-specific rules prior to implementation.</p>\n<p>Your single next step is straightforward: contact your local water utility today and request the written meter specification for your building before a single meter is ordered.</p>\n<hr>\n<p>If you&#39;re planning a water submetering or utility-compliant metering rollout for a multifamily, condominium, mixed-use, or commercial property, our team coordinates site surveys, municipal approvals, qualified installation, commissioning, tenant billing, and 24/7 leak detection under one turnkey programme. We verify local equipment approvals, installation rules, and occupant-billing requirements for your exact municipality across Canada and the United States before work begins. Visit <a href=\"https://axismeter.com\">Axis Meter Solutions</a> to review your building&#39;s requirements and map out a compliant installation plan.</p>",
+  "tags": [
+    "water meter installation",
+    "water meter requirements",
+    "water meter permits",
+    "submeter installation",
+    "meter placement rules"
+  ],
+  "title": "Requirements for Water Meter Installation by Region",
+  "updatedAt": "2026-12-13T09:07:45.227Z"
+}
