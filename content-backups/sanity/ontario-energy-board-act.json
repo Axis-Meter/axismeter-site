@@ -1,0 +1,3569 @@
+{
+  "_createdAt": "2026-12-17T08:54:10Z",
+  "_id": "outrank-a7c20074-6dfb-4be5-b5a5-98812055e23a",
+  "_rev": "LjEMw1zoDB0tCbFf6nePu0",
+  "_type": "blogPost",
+  "_updatedAt": "2026-12-17T08:54:10Z",
+  "author": "Axis Meter Solutions",
+  "body": [
+    {
+      "_key": "7f0faeca1c22",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "792aa963bb52",
+          "_type": "span",
+          "marks": [],
+          "text": "If a multi-unit building in Ontario uses a licensed unit sub-meter provider, do its tenants automatically receive the same day-to-day protections as customers billed directly by a local hydro utility? Many property owners assume the answer is yes. Once they see an Ontario Energy Board licence number on a service contract, they treat electricity billing as completely hands-off, much like municipal water or direct utility hydro."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "489c943779d8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "bb3e068263d9",
+          "_type": "span",
+          "marks": [],
+          "text": "That assumption creates costly blind spots. The "
+        },
+        {
+          "_key": "183cb96ba132",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Ontario Energy Board Act"
+        },
+        {
+          "_key": "8dbe3238088e",
+          "_type": "span",
+          "marks": [],
+          "text": " does bring unit sub-metering inside Ontario's regulated electricity sector, yet the practical relationship inside a sub-metered apartment, condo, or mixed-use building runs through multiple parties and overlapping rules. Knowing where statutory oversight stops and where your own operational controls begin is the difference between clean, predictable utility recovery and avoidable tenant disputes."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1c32c217b2e4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c8869c9f23f0",
+          "_type": "span",
+          "marks": [],
+          "text": "Building that clarity takes a step-by-step look at the statute, the regulation that defines sub-metering, the documented gap in resident protections, and the Code amendments that took effect in 2025. From there, you can turn those legal obligations into a concrete building audit that protects both your residents and your operating budget."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f4e6cc1a610d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9ff43a63f3c3",
+          "_type": "span",
+          "marks": [],
+          "text": "Table of Contents"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "d8a59beb0e5b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "facdb3cbb168",
+          "_type": "span",
+          "marks": [
+            "6e8de07d258e"
+          ],
+          "text": "What the Ontario Energy Board Act Covers"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "6e8de07d258e",
+          "_type": "link",
+          "href": "#what-the-ontario-energy-board-act-covers"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "9e547c6ecbb7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9331c44c10ba",
+          "_type": "span",
+          "marks": [
+            "a495206a3acb"
+          ],
+          "text": "Core Provisions That Govern Electricity Sub-Metering"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "a495206a3acb",
+          "_type": "link",
+          "href": "#core-provisions-that-govern-electricity-sub-metering"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "e995c3387201",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f3384619369f",
+          "_type": "span",
+          "marks": [
+            "72aaa842517b"
+          ],
+          "text": "Public-Interest Objectives Behind Rate and Service Oversight"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "72aaa842517b",
+          "_type": "link",
+          "href": "#public-interest-objectives-behind-rate-and-service-oversight"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "ded7947d5866",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7a04a2d64a80",
+          "_type": "span",
+          "marks": [
+            "b6565133be2c"
+          ],
+          "text": "Who Holds Which Role in a Sub-Metered Building"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "b6565133be2c",
+          "_type": "link",
+          "href": "#who-holds-which-role-in-a-sub-metered-building"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "9271cbf82abf",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ebada74012aa",
+          "_type": "span",
+          "marks": [
+            "d41d7b727ee8"
+          ],
+          "text": "Why Metering and Billing Form One Regulated Chain"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "d41d7b727ee8",
+          "_type": "link",
+          "href": "#why-metering-and-billing-form-one-regulated-chain"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "a04965e3d4a7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "42ba48550d9d",
+          "_type": "span",
+          "marks": [
+            "9c33ca458e19"
+          ],
+          "text": "How Responsibilities Divide Across Five Parties"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "9c33ca458e19",
+          "_type": "link",
+          "href": "#how-responsibilities-divide-across-five-parties"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "f11765dfb726",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "568da3aa3a5c",
+          "_type": "span",
+          "marks": [
+            "9ad400947edd"
+          ],
+          "text": "Protections Sub-Metered Tenants Actually Get"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "9ad400947edd",
+          "_type": "link",
+          "href": "#protections-sub-metered-tenants-actually-get"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "c46c7484aa5a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d4016b6496b6",
+          "_type": "span",
+          "marks": [
+            "2ef2e4cd14fa"
+          ],
+          "text": "What Complaint Records Reveal About the Protection Gap"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "2ef2e4cd14fa",
+          "_type": "link",
+          "href": "#what-complaint-records-reveal-about-the-protection-gap"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "b8a4d4aa2889",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7f5eb7b3c4c6",
+          "_type": "span",
+          "marks": [
+            "fecb1f36882e"
+          ],
+          "text": "Three Written Questions to Ask Before Any Dispute Starts"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "fecb1f36882e",
+          "_type": "link",
+          "href": "#three-written-questions-to-ask-before-any-dispute-starts"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "3e966da3fb25",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "75fad1f83864",
+          "_type": "span",
+          "marks": [
+            "ab6cf66fa1cb"
+          ],
+          "text": "What Changed in 2025 and What Operators Must Update"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "ab6cf66fa1cb",
+          "_type": "link",
+          "href": "#what-changed-in-2025-and-what-operators-must-update"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "d667459b622f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "86410fbe5112",
+          "_type": "span",
+          "marks": [
+            "368869c48f82"
+          ],
+          "text": "Where the August 2025 Code Rules Tighten Requirements"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "368869c48f82",
+          "_type": "link",
+          "href": "#where-the-august-2025-code-rules-tighten-requirements"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "1735eb8a2d98",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8bee28e51072",
+          "_type": "span",
+          "marks": [
+            "b8a588762281"
+          ],
+          "text": "Operational Updates Building Teams Must Put in Place"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "b8a588762281",
+          "_type": "link",
+          "href": "#operational-updates-building-teams-must-put-in-place"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "cb7b72c5d14e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1b799e10cfd0",
+          "_type": "span",
+          "marks": [
+            "6892280505b6"
+          ],
+          "text": "A Sub-Metered Building Under the Act in Practice"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "6892280505b6",
+          "_type": "link",
+          "href": "#a-sub-metered-building-under-the-act-in-practice"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "efffb637e8f0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5b3ad3068d21",
+          "_type": "span",
+          "marks": [
+            "aacf34bd81be"
+          ],
+          "text": "From Disputed Estimate to Corrected Invoice"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "aacf34bd81be",
+          "_type": "link",
+          "href": "#from-disputed-estimate-to-corrected-invoice"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "c94d4abc9f25",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9206f4ab3d5a",
+          "_type": "span",
+          "marks": [
+            "35ec21ef5c04"
+          ],
+          "text": "Navigating Arrears Notices and OEB Escalation"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "35ec21ef5c04",
+          "_type": "link",
+          "href": "#navigating-arrears-notices-and-oeb-escalation"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "1192a1431b1d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ded4645a07e9",
+          "_type": "span",
+          "marks": [
+            "c991150218fc"
+          ],
+          "text": "How to Audit a Sub-Metering Arrangement Step by Step"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "c991150218fc",
+          "_type": "link",
+          "href": "#how-to-audit-a-sub-metering-arrangement-step-by-step"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "15cc08937244",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "79f1702afc10",
+          "_type": "span",
+          "marks": [
+            "e4a72266973e"
+          ],
+          "text": "Steps One Through Four Verifying Licences, Terms, and Bills"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "e4a72266973e",
+          "_type": "link",
+          "href": "#steps-one-through-four-verifying-licences-terms-and-bills"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "e8de3de34473",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c7f1a4322607",
+          "_type": "span",
+          "marks": [
+            "ed5cbeaa0f9d"
+          ],
+          "text": "Steps Five Through Seven Updating Policies and Keeping Evidence"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "ed5cbeaa0f9d",
+          "_type": "link",
+          "href": "#steps-five-through-seven-updating-policies-and-keeping-evidence"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "e3310fe77827",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a54f156bfde7",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f0d78cc3373c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0e3c0d279d44",
+          "_type": "span",
+          "marks": [],
+          "text": "What the Ontario Energy Board Act Covers"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "8e5fa8a25941",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "abb4ad57101f",
+          "_type": "span",
+          "marks": [],
+          "text": "The "
+        },
+        {
+          "_key": "41f2964c1f50",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Ontario Energy Board Act, 1998"
+        },
+        {
+          "_key": "326ef6174fbe",
+          "_type": "span",
+          "marks": [],
+          "text": " is the provincial statute that establishes the Ontario Energy Board (OEB) and sets the legal framework for electricity in Ontario. Under the "
+        },
+        {
+          "_key": "8784ef6ee92e",
+          "_type": "span",
+          "marks": [
+            "1712fb3b11a4"
+          ],
+          "text": "Ontario Energy Board Act, 1998"
+        },
+        {
+          "_key": "8184030e8015",
+          "_type": "span",
+          "marks": [],
+          "text": ", electricity oversight sits in Part V, starting with "
+        },
+        {
+          "_key": "6416fe11a7fd",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "section 56"
+        },
+        {
+          "_key": "4919bca7a21b",
+          "_type": "span",
+          "marks": [],
+          "text": " on statutory definitions and "
+        },
+        {
+          "_key": "9b888b328f2f",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "section 57"
+        },
+        {
+          "_key": "da469069a86b",
+          "_type": "span",
+          "marks": [],
+          "text": " on licensing. Those two sections form the legal floor for every regulated electricity activity in the province, including suite-level billing in multi-unit buildings."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "1712fb3b11a4",
+          "_type": "link",
+          "href": "https://www.ontario.ca/laws/statute/98o15/v36"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "7a0f1208edd9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "83827a39b032",
+          "_type": "span",
+          "marks": [],
+          "text": "Section 57 establishes two foundational rules. First, no person may carry out an activity that requires an electricity licence unless they hold a valid licence issued by the OEB. Second, the same section authorises the OEB to approve or set \"just and reasonable\" rates for electricity transmission, distribution, prescribed activities, and certain retailing obligations."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "184d2bd6cfe5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d77876ff915f",
+          "_type": "span",
+          "marks": [],
+          "text": "For property owners, that statutory structure carries one immediate takeaway: unit sub-meter providers don't operate in an open private billing market. They work inside a regulated electricity framework overseen by a provincial regulator with licensing, rate-setting, and compliance powers. The concept map below outlines the six core functions the Act assigns to the OEB."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8d95d599ad2e",
+      "_type": "externalImage",
+      "alt": "A diagram illustrating the key functions covered by the Ontario Energy Board Act of 1998 in Ontario.",
+      "url": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/cf4c9083-7a77-4089-9acf-c3d15efb62d4/ontario-energy-board-act-regulatory-functions.jpg"
+    },
+    {
+      "_key": "de50a4f96a3f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b3729b6e46e4",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "40f2b0d32f4f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ba9567014ce8",
+          "_type": "span",
+          "marks": [],
+          "text": "Core Provisions That Govern Electricity Sub-Metering"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "a009a8384485",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "350a108ea3b8",
+          "_type": "span",
+          "marks": [],
+          "text": "When a billing issue, contract question, or tenant complaint arises, knowing which statutory provision applies saves hours of guesswork. Each part of the Act does a distinct job, from defining technical terms to authorising the OEB to update binding rules for sub-meter providers."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "277603903a75",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "66328aca10be",
+          "_type": "span",
+          "marks": [],
+          "text": "Provision"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0f7ce0b932ad",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2b7f0e29ca8a",
+          "_type": "span",
+          "marks": [],
+          "text": "What It Covers"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e7dc4f728173",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2467b7e2739e",
+          "_type": "span",
+          "marks": [],
+          "text": "Why It Matters for Sub-Metering"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e4e4d9752a72",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e1693867a26f",
+          "_type": "span",
+          "marks": [],
+          "text": "Section 56"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "303c803a318e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9f2707783c95",
+          "_type": "span",
+          "marks": [],
+          "text": "Definitions used in Part V of the Act"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2b047a23af05",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "77c65f91cfbb",
+          "_type": "span",
+          "marks": [],
+          "text": "Defines the electricity terms that licensing and billing rules rely on"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "167ba9281ddd",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5d31406eff2e",
+          "_type": "span",
+          "marks": [],
+          "text": "Section 57"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "70c664636a27",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6c8c888e0503",
+          "_type": "span",
+          "marks": [],
+          "text": "Licensing requirement"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d1f33d806a10",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3dff595076d6",
+          "_type": "span",
+          "marks": [],
+          "text": "No person may carry out licensable activity without an OEB licence"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c921a0a67956",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b040fe060f08",
+          "_type": "span",
+          "marks": [],
+          "text": "Section 57"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8cc4c0b7f34b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f499a797fd65",
+          "_type": "span",
+          "marks": [],
+          "text": "Just and reasonable rates"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1e6659422fc0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9b023aa632d9",
+          "_type": "span",
+          "marks": [],
+          "text": "The OEB approves or sets rates for transmission, distribution and prescribed activities"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a0099dda4c2b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "17364e83145d",
+          "_type": "span",
+          "marks": [],
+          "text": "Consumer protection objective"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2b2afc92cabd",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "93106e712a45",
+          "_type": "span",
+          "marks": [],
+          "text": "Protects consumers on electricity prices, service adequacy and reliability"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "902ad5e9dc4b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6e2615223248",
+          "_type": "span",
+          "marks": [],
+          "text": "Sets the public-interest test that applies to billing and service"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "22e9669c8562",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6670b0e98b2b",
+          "_type": "span",
+          "marks": [],
+          "text": "Section 70.2"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "607d8157e8ff",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1d2477697cfd",
+          "_type": "span",
+          "marks": [],
+          "text": "Authority to amend the Unit Sub-Metering Code"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "686b086a0584",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "bbeec4eccbd6",
+          "_type": "span",
+          "marks": [],
+          "text": "Source of the 2025 billing and consumer-protection changes covered later"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "974d8dadc4b7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ce0cc5ba5df1",
+          "_type": "span",
+          "marks": [],
+          "text": "Reading that table from top to bottom shows how regulatory authority travels down to an individual apartment bill. "
+        },
+        {
+          "_key": "b793a0b92cbf",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Section 56"
+        },
+        {
+          "_key": "c833e8499cc9",
+          "_type": "span",
+          "marks": [],
+          "text": " anchors the vocabulary so providers and building owners aren't arguing over what counts as electricity distribution or metering. "
+        },
+        {
+          "_key": "6acfd137f4dd",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Section 57"
+        },
+        {
+          "_key": "385d7a62b40a",
+          "_type": "span",
+          "marks": [],
+          "text": " gates entry into the market through licensing and holds regulated rates to a just-and-reasonable standard."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1e211453a856",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6328a899645a",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Section 70.2"
+        },
+        {
+          "_key": "faf9601890ba",
+          "_type": "span",
+          "marks": [],
+          "text": " is the provision that gives the OEB power to amend the "
+        },
+        {
+          "_key": "960d7d244b07",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Unit Sub-Metering Code"
+        },
+        {
+          "_key": "642bbc7de6fa",
+          "_type": "span",
+          "marks": [],
+          "text": ", which sets the operational rules licensed providers must follow when billing suites, handling arrears, and communicating with occupants. Because the Code can be amended under section 70.2, compliance isn't static. A contract signed five years ago can still fall out of step with updated OEB rules if notice templates and billing workflows aren't refreshed."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9f73ec944f01",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "985671e2e830",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "520ee0c6be4b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f591b750cfa7",
+          "_type": "span",
+          "marks": [],
+          "text": "Public-Interest Objectives Behind Rate and Service Oversight"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "42391e5d39f6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0a779178b1b5",
+          "_type": "span",
+          "marks": [],
+          "text": "Alongside licensing and Code authority, the Act gives the OEB an explicit statutory mandate. Its objectives include protecting consumers regarding electricity prices as well as the adequacy, reliability, and quality of electricity service. The statute also directs the regulator to promote economic efficiency and cost-effectiveness, advance conservation and demand management, facilitate a smart grid, and support renewable electricity consistent with Ontario policy."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "693689ace528",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c72cb703ed92",
+          "_type": "span",
+          "marks": [],
+          "text": "Why does a property manager need to care about broad policy objectives? Because those objectives shape how the OEB interprets complaints and writes binding Code amendments. When billing accuracy, service reliability, or conservation signals break down at the suite level, the OEB evaluates provider conduct against that consumer-protection mandate."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8679a2fd5671",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1db3a035ce0c",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Statute check:"
+        },
+        {
+          "_key": "0529506c7e88",
+          "_type": "span",
+          "marks": [],
+          "text": " Before digging into a billing dispute or contract clause, identify which part of the Act governs your question. Licensing questions sit under section 57, while service standards, arrears agreements, and billing rules flow through the Unit Sub-Metering Code under section 70.2."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "0f1b4c372d82",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0180c5cb40ea",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ddc0594eb81e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "477f33f6ce11",
+          "_type": "span",
+          "marks": [],
+          "text": "Who Holds Which Role in a Sub-Metered Building"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "e93a52bb8320",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "04e78d337218",
+          "_type": "span",
+          "marks": [],
+          "text": "A resident calls the front desk about a high electricity bill. The desk points to the installer. The installer points to the hydro utility. The utility says the bulk meter is fine and stops there. That loop is common, and Ontario law treats it as one regulated activity rather than two separate jobs."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "130e5400777f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a1a31e254f66",
+          "_type": "span",
+          "marks": [],
+          "text": "Under "
+        },
+        {
+          "_key": "6fb644cc4ce5",
+          "_type": "span",
+          "marks": [
+            "891b2b580f21"
+          ],
+          "text": "Ontario Regulation 389/10"
+        },
+        {
+          "_key": "899aff44e03e",
+          "_type": "span",
+          "marks": [],
+          "text": ", \"unit sub-metering\" includes providing and maintaining unit sub-meters in a multi-unit complex, billing and collecting payment for the electricity consumed there, and performing associated or ancillary activities."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "891b2b580f21",
+          "_type": "link",
+          "href": "https://www.ontario.ca/laws/regulation/100389/v4"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "a486584d1e39",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2ea869a4a9f7",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2e62c8db7c90",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5f284950cc68",
+          "_type": "span",
+          "marks": [],
+          "text": "Why Metering and Billing Form One Regulated Chain"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "237cb462e143",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "82fd967a7d44",
+          "_type": "span",
+          "marks": [],
+          "text": "That definition ties the work into a single compliance chain. Meter deployment, ongoing maintenance, consumption data, invoicing, and collections are one regulated service. They are not informal chores a property manager can split off at will."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "59435b7a59a9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4d203ed8330f",
+          "_type": "span",
+          "marks": [],
+          "text": "A restaurant kitchen works the same way. One coordinated team takes the order, cooks the dish, checks the plate, and prints the bill. If the front desk invents half the invoice while a vendor only installs hardware, nobody can show what landed on the resident's statement. Ontario Regulation 389/10 closes that gap by prohibiting anyone from billing a consumer for suite electricity consumption unless the billing complies with the Ontario Energy Board Act, the Electricity Act, applicable regulations, and OEB codes or orders."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3190d21ec9a9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "10414ba6656c",
+          "_type": "span",
+          "marks": [],
+          "text": "For a building owner, practical oversight means four controls from the provider before bills go out:"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "cf3b4fd37ec8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2dba7c9dd7d4",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Documented meter commissioning:"
+        },
+        {
+          "_key": "b635543fbc1b",
+          "_type": "span",
+          "marks": [],
+          "text": " Every suite meter should have a dated commissioning record showing it is wired to the right unit and recording consumption accurately."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3cefeb2c2132",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6b72edb4be94",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Auditable consumption-to-invoice calculations:"
+        },
+        {
+          "_key": "c4db000bd21f",
+          "_type": "span",
+          "marks": [],
+          "text": " Any monthly invoice should trace back to start and end meter readings, applicable rates, and approved charges."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c8a03418a0ec",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ecfaec1bd886",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Defined correction procedures:"
+        },
+        {
+          "_key": "6df8b3ce9cf3",
+          "_type": "span",
+          "marks": [],
+          "text": " Written workflows should spell out how estimated reads, misassigned meters, or rate errors are investigated and adjusted."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5f9b984475b7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "beaa0ad9e8f2",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Aligned Conditions of Service:"
+        },
+        {
+          "_key": "50a03b59fe55",
+          "_type": "span",
+          "marks": [],
+          "text": " The provider's written service rules for occupants should match its OEB licence obligations, including disconnection notices, payment arrangements, and dispute paths."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2742cffcf72d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "093ae204e00a",
+          "_type": "span",
+          "marks": [],
+          "text": "Ontario Regulation 389/10 also limits unnecessary hardware cost. Unit sub-metering systems generally do not have to interface with the Independent Electricity System Operator's (IESO) smart-meter data repository unless a specific OEB order or code requires that integration. Building systems can stay focused on accurate local metering and compliant billing, without copying wholesale market infrastructure."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8834720d36b2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3bbb6f888c54",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2ce465bbe599",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "bb96269a6a67",
+          "_type": "span",
+          "marks": [],
+          "text": "How Responsibilities Divide Across Five Parties"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "7baf87b0d5c0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4aab4099e658",
+          "_type": "span",
+          "marks": [],
+          "text": "Five actors touch electricity inside a sub-metered property. Confusion starts when a resident asks the wrong one for help. The table below separates legal footing from day-to-day duty."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5e1591a9320e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4d8be2baea98",
+          "_type": "span",
+          "marks": [],
+          "text": "Party"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "afed9d13f5ea",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a81385f2c457",
+          "_type": "span",
+          "marks": [],
+          "text": "Legal Footing"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ba3277390e45",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "69e145a4061f",
+          "_type": "span",
+          "marks": [],
+          "text": "Main Responsibility"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1b3961a165ed",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "726c8e0064cf",
+          "_type": "span",
+          "marks": [],
+          "text": "Ontario Energy Board"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "65949a0875fe",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1d70ee8e633c",
+          "_type": "span",
+          "marks": [],
+          "text": "Ontario Energy Board Act"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8d40a34d13b9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "89423b031073",
+          "_type": "span",
+          "marks": [],
+          "text": "Licenses providers and sets the rules for electricity service"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5fe41e949602",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "afdbfd17f61f",
+          "_type": "span",
+          "marks": [],
+          "text": "Unit sub-meter provider"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d65ac83dd01b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7dfc73344ad5",
+          "_type": "span",
+          "marks": [],
+          "text": "OEB licence and Unit Sub-Metering Code"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e56d90dc743b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "13bf91b2ef54",
+          "_type": "span",
+          "marks": [],
+          "text": "Provides and maintains unit sub-meters, bills and collects payment"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8d28d73e801e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "bae1e3bafb05",
+          "_type": "span",
+          "marks": [],
+          "text": "Building owner or landlord"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ddb79ca5fc47",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3c34f3638335",
+          "_type": "span",
+          "marks": [],
+          "text": "Lease or service contract"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b6a1828a9f26",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "bde8ff59a85a",
+          "_type": "span",
+          "marks": [],
+          "text": "Arranges the provider and shares building information with it"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e399fc7de580",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "cdd70dc94f40",
+          "_type": "span",
+          "marks": [],
+          "text": "Local distribution company"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f8ab8032b8ba",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6bf2483f33f6",
+          "_type": "span",
+          "marks": [],
+          "text": "Distribution licence"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b1a84cb04c36",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "eeaa1ff2c627",
+          "_type": "span",
+          "marks": [],
+          "text": "Supplies the building's bulk electricity service"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5bc7b5feff04",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5a2306ad3056",
+          "_type": "span",
+          "marks": [],
+          "text": "Tenant or unit occupant"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "53f9c355d7cf",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "eeac5ecd22ca",
+          "_type": "span",
+          "marks": [],
+          "text": "Tenancy agreement"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "126ae9464674",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7ef8d31e941c",
+          "_type": "span",
+          "marks": [],
+          "text": "Pays for suite consumption as billed under the provider's conditions of service"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8265f41b8d15",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e2dc9e65a4d2",
+          "_type": "span",
+          "marks": [],
+          "text": "The "
+        },
+        {
+          "_key": "7c6ba415a783",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "local distribution company"
+        },
+        {
+          "_key": "d049dc591891",
+          "_type": "span",
+          "marks": [],
+          "text": " (the regional hydro utility) stops at the building's bulk meter. Once electricity enters the building's internal distribution system, the "
+        },
+        {
+          "_key": "c4e59fa67f6a",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "unit sub-meter provider"
+        },
+        {
+          "_key": "a2814acdf70b",
+          "_type": "span",
+          "marks": [],
+          "text": " handles suite measurement, invoicing, and collections under its OEB licence. The "
+        },
+        {
+          "_key": "3875517455bd",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "building owner or landlord"
+        },
+        {
+          "_key": "e4b10de5dabe",
+          "_type": "span",
+          "marks": [],
+          "text": " sets up the provider agreement, keeps tenancy and suite occupancy details current, and makes sure lease terms state who pays for suite electricity."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "786aa180d5ab",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c07be883609c",
+          "_type": "span",
+          "marks": [],
+          "text": "That split is the gap owners miss. An OEB licence puts the provider under the Act and the Unit Sub-Metering Code. It does not place the suite occupant in the same direct customer relationship the local utility has with a home served on its own account. Notices, arrears, and disputes follow the provider's conditions of service and the owner's contract, not a standard utility account in the resident's name."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7278803fe114",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ef17cabdd948",
+          "_type": "span",
+          "marks": [],
+          "text": "Property developers, owners, condominium, strata, or co-operative corporations, or their authorized agents, contract with a licensed unit sub-meter provider for meter reading, billing, and collection services. The provider manages the regulatory approvals and certifications for the installation. Route each resident question to the party that holds that lane: bulk supply to the utility, suite bills and meter faults to the licensed provider, and lease wording or occupancy updates to the owner."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5643b6d27d7d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6ebf4dc811d6",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d654c0958c87",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "bd8ce2f6ab20",
+          "_type": "span",
+          "marks": [],
+          "text": "Protections Sub-Metered Tenants Actually Get"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "9b34e2477205",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "26d4eac5c3e3",
+          "_type": "span",
+          "marks": [],
+          "text": "Does the Ontario Energy Board Act give unit-sub-metered residents the same practical protections as direct customers of a local distribution company? The honest answer is no, not automatically."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "66abaf92cdaa",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b77fe2a41cf1",
+          "_type": "span",
+          "marks": [],
+          "text": "Unit sub-meter providers (USMPs) hold OEB licences and operate under the Ontario Energy Board Act, the "
+        },
+        {
+          "_key": "4c0088329391",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Energy Consumer Protection Act"
+        },
+        {
+          "_key": "578b7998ee9d",
+          "_type": "span",
+          "marks": [],
+          "text": ", and the "
+        },
+        {
+          "_key": "fd83c33af201",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Unit Sub-Metering Code"
+        },
+        {
+          "_key": "3703b9302871",
+          "_type": "span",
+          "marks": [],
+          "text": ". Yet unlike a local hydro utility that serves a homeowner directly under a standard utility relationship, a USMP operates through layered contractual arrangements involving building owners, landlords, property managers, or condominium corporations. Think of the difference this way: a direct utility customer holds the keys to the whole relationship, while a sub-metered tenant is one step removed, dealing with a provider whose primary contract sits with the building. That extra layer changes how notices, arrears, and billing disputes play out in real buildings."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2b02f618207f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c7a0d0038c32",
+          "_type": "span",
+          "marks": [],
+          "text": "Licensing a provider puts that company under Ontario Energy Board oversight, yet it doesn't automatically replicate the direct legal relationship a resident has with a local hydro utility."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "dcec77d62053",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3a1de41b84e8",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e49d68073311",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "751f6b5bfa19",
+          "_type": "span",
+          "marks": [],
+          "text": "What Complaint Records Reveal About the Protection Gap"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "ac4624efb158",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3362cde4496c",
+          "_type": "span",
+          "marks": [],
+          "text": "Public oversight figures show why property owners can't assume every resident receives an identical utility experience. According to the "
+        },
+        {
+          "_key": "1af6dc76b18d",
+          "_type": "span",
+          "marks": [
+            "b9a58ba9106b"
+          ],
+          "text": "Ontario Energy Board's consumer protection overview"
+        },
+        {
+          "_key": "3f2709603d18",
+          "_type": "span",
+          "marks": [],
+          "text": ", the Auditor General found that USMP customers represented about "
+        },
+        {
+          "_key": "85e3f9b09d58",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "7%"
+        },
+        {
+          "_key": "eb40c90eca5d",
+          "_type": "span",
+          "marks": [],
+          "text": " of Ontario electricity customers in 2021, yet they generated "
+        },
+        {
+          "_key": "4aab3b246367",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "33%"
+        },
+        {
+          "_key": "4a27d4670bc6",
+          "_type": "span",
+          "marks": [],
+          "text": " of electricity-related complaints received by the OEB that year. The same Auditor General review identified approximately "
+        },
+        {
+          "_key": "b5736c7a8579",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "100"
+        },
+        {
+          "_key": "dbe6cdecfe55",
+          "_type": "span",
+          "marks": [],
+          "text": " USMP customer complaints involving winter disconnections from 2016/17 through 2021/22, accounting for roughly "
+        },
+        {
+          "_key": "268c5ced1e36",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "12%"
+        },
+        {
+          "_key": "a0badca9a883",
+          "_type": "span",
+          "marks": [],
+          "text": " of all USMP complaints during that span."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "b9a58ba9106b",
+          "_type": "link",
+          "href": "https://oeb.ca/consumer-information-and-protection/oebs-consumer-protection-role/understanding-electricity-unit"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "0bf8888a42fb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b4d728f26caf",
+          "_type": "span",
+          "marks": [],
+          "text": "Measure"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "effd8f944463",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9b1b2c4bf1b4",
+          "_type": "span",
+          "marks": [],
+          "text": "Period"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "08e092727f42",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ece741562016",
+          "_type": "span",
+          "marks": [],
+          "text": "Figure"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "297e16f9899f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "da2dfd5781d9",
+          "_type": "span",
+          "marks": [],
+          "text": "Unit sub-meter provider customers as a share of Ontario electricity customers"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "36a661e370c8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3168eb35892d",
+          "_type": "span",
+          "marks": [],
+          "text": "2021"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "594b41418eac",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "bf7e68edfbbb",
+          "_type": "span",
+          "marks": [],
+          "text": "About 7%"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0f839a63ced8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "99ef9ea0fd82",
+          "_type": "span",
+          "marks": [],
+          "text": "Unit sub-meter provider customers' share of electricity-related complaints to the OEB"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d33fe27cd676",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "673fef7fa30f",
+          "_type": "span",
+          "marks": [],
+          "text": "2021"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c3a306a422a9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d9d0ff0187e9",
+          "_type": "span",
+          "marks": [],
+          "text": "33%"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a6a45e9642b6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "bc5e0368fd62",
+          "_type": "span",
+          "marks": [],
+          "text": "Winter disconnection complaints from unit sub-meter provider customers"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "79f3ba5ef1b0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "96548d8d7cb6",
+          "_type": "span",
+          "marks": [],
+          "text": "2016/17 to 2021/22"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "77eab7f3d55d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "051a4cb8ee19",
+          "_type": "span",
+          "marks": [],
+          "text": "About 100, roughly 12% of unit sub-meter provider complaints"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "03e5515461a5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "552d921fa683",
+          "_type": "span",
+          "marks": [],
+          "text": "A small slice of customers producing a third of complaints is not isolated bad luck. It is a structural signal."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b86da5356432",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b585ad5bfacc",
+          "_type": "span",
+          "marks": [],
+          "text": "Reading the Act on its own doesn't tell a building manager or a tenant who sends out a disconnection notice, who negotiates an arrears payment plan, who signs off on cutting power, who fixes a meter read error, or where a dispute escalates when a landlord, an exempt distributor, and a USMP all have roles in the same property. Each of those steps lives in a different document: the provider's Conditions of Service, the building's service contract, or the lease. None of them sits in one obvious place a resident can consult."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8d4937a1f51b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ceb90e09bd94",
+          "_type": "span",
+          "marks": [],
+          "text": "This gap hits "
+        },
+        {
+          "_key": "6e163f8601d7",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "affordable housing"
+        },
+        {
+          "_key": "4eac60076dd5",
+          "_type": "span",
+          "marks": [],
+          "text": " and "
+        },
+        {
+          "_key": "2e88ff376919",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "vulnerable tenants"
+        },
+        {
+          "_key": "d6cc5bb2246f",
+          "_type": "span",
+          "marks": [],
+          "text": " hardest. Standard summaries of \"OEB regulation\" make it sound as though every residential electricity account carries identical safeguards, leaving tenants surprised when disconnection timing, security deposit rules, or billing adjustments behave differently than they expected. When electricity billing disputes spill over into rent arrears or lease compliance, property managers also risk landing before Ontario's tenancy tribunal, which makes understanding how utility rules intersect with "
+        },
+        {
+          "_key": "ea7ce646d88d",
+          "_type": "span",
+          "marks": [
+            "6e2e8b7780b3"
+          ],
+          "text": "Landlord and Tenant Board procedures"
+        },
+        {
+          "_key": "037e2d88bbbe",
+          "_type": "span",
+          "marks": [],
+          "text": " important for avoiding preventable hearings."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "6e2e8b7780b3",
+          "_type": "link",
+          "href": "https://www.axismeter.com/blog/landlord-and-tenant-board"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "ca42a8d7da33",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "271ae3e600cf",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2e7fcd5e0c8e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "fe4b2d236118",
+          "_type": "span",
+          "marks": [],
+          "text": "Three Written Questions to Ask Before Any Dispute Starts"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "aed0f550ed04",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "dada2952aebe",
+          "_type": "span",
+          "marks": [],
+          "text": "Rather than waiting for an angry phone call in January, get clear written answers from your sub-metering provider or building owner up front. Ask these three questions and keep the replies on file:"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "47e6a4541355",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b6a1cbd162df",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Who issues disconnection notices and makes the disconnection decision?"
+        },
+        {
+          "_key": "adbcc88cda5b",
+          "_type": "span",
+          "marks": [],
+          "text": " Confirm whether the provider handles the entire notice sequence under its Conditions of Service, whether building management receives advance notice, and what lawful demand steps apply before electricity can be interrupted. Under Axis Meter's approach, for example, disconnection or limitation of electricity delivery to a unit follows lawful demand and notice for unpaid electricity charges, so you want that sequence spelled out in writing rather than assumed."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9acec440487b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "de64ccfd862e",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "What exact arrears payment arrangement applies when a resident falls behind?"
+        },
+        {
+          "_key": "cf846fd87b6f",
+          "_type": "span",
+          "marks": [],
+          "text": " Ask for the written eligibility criteria, down-payment terms, and repayment schedule options so your leasing or community housing staff can share accurate facts with struggling households."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e2bab4a0be4b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "94be025d1d74",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "How does an unresolved billing dispute escalate to the Ontario Energy Board?"
+        },
+        {
+          "_key": "b883f5263bc1",
+          "_type": "span",
+          "marks": [],
+          "text": " Verify the provider's internal complaint timeline, the exact wording printed on bills and notices, and the OEB contact information residents receive if an issue isn't settled internally."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "800102d052ee",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8dc1db8a3df2",
+          "_type": "span",
+          "marks": [],
+          "text": "Getting those three answers in writing closes the gap between what the statute says in theory and how your building operates when a household runs into trouble. The answers also give you something concrete to hand residents on move-in day, which is when expectations are set and most later disputes are prevented."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e1be8c716222",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4459b985ac06",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "4314a3ca0765",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "201f208ff9a4",
+          "_type": "span",
+          "marks": [],
+          "text": "What Changed in 2025 and What Operators Must Update"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "90fc9626b7ed",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aadfdbcbd7bc",
+          "_type": "span",
+          "marks": [],
+          "text": "High-level guides to the Ontario Energy Board Act often treat it as a static licensing law from the late 1990s. That misses the most important compliance shift for Ontario multi-unit buildings in years. On "
+        },
+        {
+          "_key": "41d82890b3f2",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "March 17, 2025"
+        },
+        {
+          "_key": "d6821d393721",
+          "_type": "span",
+          "marks": [],
+          "text": ", acting under section 70.2 of the Act, the OEB issued final amendments to the Unit Sub-Metering Code, with the new rules taking effect on "
+        },
+        {
+          "_key": "489bc016611b",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "August 18, 2025"
+        },
+        {
+          "_key": "d8b665e2b141",
+          "_type": "span",
+          "marks": [],
+          "text": ", as documented in the "
+        },
+        {
+          "_key": "3a8a74d881c6",
+          "_type": "span",
+          "marks": [
+            "896bb484cd26"
+          ],
+          "text": "OEB's 2025-2026 compliance and Unit Sub-Metering Code reporting"
+        },
+        {
+          "_key": "904de1b9835b",
+          "_type": "span",
+          "marks": [],
+          "text": "."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "896bb484cd26",
+          "_type": "link",
+          "href": "https://www.rds.oeb.ca/CMWebDrawer/Record/892666/File/document"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "348734b544dc",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "eadb291ede30",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a058e048606f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ab86cce965b7",
+          "_type": "span",
+          "marks": [],
+          "text": "Where the August 2025 Code Rules Tighten Requirements"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "4e12ea0ea075",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1ddac816cc2d",
+          "_type": "span",
+          "marks": [],
+          "text": "The 2025 amendments target three friction points that repeatedly surface in sub-metered properties: "
+        },
+        {
+          "_key": "f1be21be8b53",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "reconnection charges"
+        },
+        {
+          "_key": "d9085ed7e91d",
+          "_type": "span",
+          "marks": [],
+          "text": ", "
+        },
+        {
+          "_key": "c069858cb51e",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "arrears payment agreements"
+        },
+        {
+          "_key": "c23deaf8eef3",
+          "_type": "span",
+          "marks": [],
+          "text": ", and "
+        },
+        {
+          "_key": "f0c96db4596b",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "clearer information on how customers can contact the OEB to complain"
+        },
+        {
+          "_key": "f870e3c3eed4",
+          "_type": "span",
+          "marks": [],
+          "text": ". In addition, the OEB's 2025-2026 reporting confirms that the amended Code requires unit sub-meter providers to enhance consumer awareness of the protections available to them."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b0cfb97dd12a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "47dd46949daf",
+          "_type": "span",
+          "marks": [],
+          "text": "Treating those changes as a minor footnote on an invoice is a mistake. Look at why the regulator acted: in 2024, billing errors, rates, and equal-billing concerns were the single largest USMP complaint category with "
+        },
+        {
+          "_key": "7e186a6db4e1",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "142"
+        },
+        {
+          "_key": "e3aaf92145e3",
+          "_type": "span",
+          "marks": [],
+          "text": " complaints, followed by "
+        },
+        {
+          "_key": "52f5620ab408",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "31"
+        },
+        {
+          "_key": "9261a8f13661",
+          "_type": "span",
+          "marks": [],
+          "text": " disconnection complaints. Those numbers point straight to operational breakdowns in invoicing accuracy, arrears handling, and resident communication, not just missing boilerplate text."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f483d1ca4559",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "105c41aef180",
+          "_type": "span",
+          "marks": [],
+          "text": "If your building still hands new tenants an onboarding packet drafted in 2022, or if your provider hasn't confirmed that its notices and reconnection policies match the August 18, 2025 effective date, your operation is exposed."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b5a04467c57b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "716bf48e4287",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8ce3e91fadee",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "363e93b76c3d",
+          "_type": "span",
+          "marks": [],
+          "text": "Operational Updates Building Teams Must Put in Place"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "a19ae3bf75e4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0700f2a4b578",
+          "_type": "span",
+          "marks": [],
+          "text": "Translating the 2025 Code amendments into daily property operations requires reviewing four concrete documents with your licensed provider:"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1c2c7e411612",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e982f16ec27a",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Updated bill language:"
+        },
+        {
+          "_key": "e749d9813d57",
+          "_type": "span",
+          "marks": [],
+          "text": " Confirm that monthly statements display clear, plain-language charges, accurate rate disclosures, and OEB complaint contact details that match the amended Unit Sub-Metering Code."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "544fb153b71e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5b4a945f484f",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Revised payment-plan notices:"
+        },
+        {
+          "_key": "7c66550195d6",
+          "_type": "span",
+          "marks": [],
+          "text": " Verify that arrears notices spell out the current arrears payment agreement terms so residents know how to set up structured repayment before disconnection becomes a threat."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5ad2d07b3f47",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "313fcf572a38",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Written reconnection policy:"
+        },
+        {
+          "_key": "b7a39751ee6f",
+          "_type": "span",
+          "marks": [],
+          "text": " Keep a current written schedule stating any applicable reconnection charge and the conditions under which power is restored after payment or an approved arrangement."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "72cff29bf259",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "eec3e6e2b05c",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Proactive tenant communications:"
+        },
+        {
+          "_key": "dfcbb3704d40",
+          "_type": "span",
+          "marks": [],
+          "text": " Refresh move-in welcome sheets, portal FAQs, and notice templates so occupants learn about their consumer protections and OEB escalation options before a billing problem starts."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1a0d2e754fed",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7d56ebb3fcb0",
+          "_type": "span",
+          "marks": [],
+          "text": "Alongside those front-facing documents, you also need disciplined complaint logs and recurring audit evidence so you can prove those workflows work in practice, not just on paper."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "60c1244eaf8f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6a202a6976a4",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Template check:"
+        },
+        {
+          "_key": "dad071a8a3ea",
+          "_type": "span",
+          "marks": [],
+          "text": " Pull a live resident invoice, an arrears notice, and your reconnection fee sheet today, and read them line by line against the amended Unit Sub-Metering Code."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "ace9b657c9c0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a807481c3c05",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9348b68e6fd2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3e2b71c992be",
+          "_type": "span",
+          "marks": [],
+          "text": "A Sub-Metered Building Under the Act in Practice"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "17f0b86dc79b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7c3ba000639c",
+          "_type": "span",
+          "marks": [],
+          "text": "Consider a hypothetical 40-unit rental apartment building in Ontario where the owner has engaged a licensed unit sub-meter provider to handle suite electricity. One winter morning, a tenant in one suite opens their monthly electricity bill, sees an unusually high estimated charge, and walks straight into the property management office to dispute it. Watching how the file moves from that first conversation to resolution shows how every statutory rule fits together."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d748bedaccca",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "19c4cfaae059",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "32ecab99eb34",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5efce04d5e6c",
+          "_type": "span",
+          "marks": [],
+          "text": "From Disputed Estimate to Corrected Invoice"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "7346058a6695",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7398f98dfabb",
+          "_type": "span",
+          "marks": [],
+          "text": "First, the governing rules kick in before anyone touches a calculator. The provider issuing that tenant's bill must hold an active OEB licence under "
+        },
+        {
+          "_key": "797298c6cefe",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "section 57"
+        },
+        {
+          "_key": "3ed57de61d73",
+          "_type": "span",
+          "marks": [],
+          "text": ", and the invoice itself must comply with "
+        },
+        {
+          "_key": "df3d3c28b1ac",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Ontario Regulation 389/10"
+        },
+        {
+          "_key": "6e05aa8280d0",
+          "_type": "span",
+          "marks": [],
+          "text": " and the "
+        },
+        {
+          "_key": "9a3fe3c0bcca",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Unit Sub-Metering Code"
+        },
+        {
+          "_key": "af540d7f9789",
+          "_type": "span",
+          "marks": [],
+          "text": ". That means neither the owner nor the provider can brush off an unexplained estimate as \"just how private billing works.\""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ec819b83abab",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e2db2bec906e",
+          "_type": "span",
+          "marks": [],
+          "text": "Second, the tenant asks the property manager why the bill jumped, and the manager instinctively replies that the sub-metering company handles all billing. Here is where buildings often stumble. The tenant's right to a written explanation and review depends on the provider's "
+        },
+        {
+          "_key": "4d1ebd9b8824",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Conditions of Service"
+        },
+        {
+          "_key": "2a1d83185539",
+          "_type": "span",
+          "marks": [],
+          "text": ", and a casual shrug at the leasing desk creates frustration and lost time. Instead, the manager logs the inquiry and forwards the tenant's question to the provider in writing the same day, copying the tenant so everyone shares the same start date."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2ff781d9a7cb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2c39ff149740",
+          "_type": "span",
+          "marks": [],
+          "text": "Third, the provider checks the meter read log, compares it against the physical meter identifier for that suite, and confirms a billing error caused by a missed automated reading followed by an inaccurate estimate. Under its documented correction procedure, the provider cancels the inflated estimate, applies the actual verified read, and issues a corrected statement showing the credit. Reliable hardware underpins this step: deploying "
+        },
+        {
+          "_key": "a5ca0a8facaa",
+          "_type": "span",
+          "marks": [
+            "fcf593b5d9fb"
+          ],
+          "text": "Measurement Canada approved meters"
+        },
+        {
+          "_key": "9d7cf41314ad",
+          "_type": "span",
+          "marks": [],
+          "text": " alongside proper commissioning records gives both the resident and the provider an objective basis to confirm true consumption rather than arguing over guesswork."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "fcf593b5d9fb",
+          "_type": "link",
+          "href": "https://www.axismeter.com/blog/measurement-canada-approved-meters"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "1e4bd2f6b696",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "da0d82136e8d",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9f3fd9731c3f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b1c8fedc5a35",
+          "_type": "span",
+          "marks": [],
+          "text": "Navigating Arrears Notices and OEB Escalation"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "ba7d3828d631",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "72ec10630aa5",
+          "_type": "span",
+          "marks": [],
+          "text": "Two months later, a separate hurdle appears. The same tenant misses a paycheque, leaves the corrected balance unpaid, and receives a formal arrears notice. At this decision point, the "
+        },
+        {
+          "_key": "91adb966e790",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "2025 Unit Sub-Metering Code amendments"
+        },
+        {
+          "_key": "28f13f4e9f16",
+          "_type": "span",
+          "marks": [],
+          "text": " govern what happens next. The notice must clearly outline the tenant's option to enter an "
+        },
+        {
+          "_key": "db027a9d16fd",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "arrears payment agreement"
+        },
+        {
+          "_key": "e385a01b6008",
+          "_type": "span",
+          "marks": [],
+          "text": " and explain any "
+        },
+        {
+          "_key": "affa46b2b930",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "reconnection charge"
+        },
+        {
+          "_key": "75eda4709e7e",
+          "_type": "span",
+          "marks": [],
+          "text": " that would apply if service were interrupted."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ceb7b733c682",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "49b3b61ab559",
+          "_type": "span",
+          "marks": [],
+          "text": "In our own Ontario electricity sub-metering operations, we may disconnect, terminate, or limit electricity delivery to a suite for unpaid electricity or electricity-related charges only after lawful demand and notice, until those charges are paid in full. Making sure those notice steps, payment-plan terms, and reconnection rules are crystal clear protects vulnerable residents from sudden shut-offs while giving owners a lawful, predictable collections process."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "517e45509625",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5e7b53644290",
+          "_type": "span",
+          "marks": [],
+          "text": "Finally, suppose the tenant still disagrees with a late fee on the arrears notice and isn't sure where to turn next. Because the amended Code requires enhanced consumer awareness and clearer OEB contact details, the tenant finds the provider's escalation path and the Ontario Energy Board's complaint channel printed directly on the notice and invoice. No one has to hunt through provincial websites to figure out who regulates the bill."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "da5aa7734cbd",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8f3d2d29b691",
+          "_type": "span",
+          "marks": [],
+          "text": "Put every resident inquiry, billing correction, and payment-plan offer in writing with clear dates. When a landlord, a provider, and a regulator all touch the same file, a dated paper trail resolves disputes that verbal assurances only prolong."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "3cebc54c61d8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "bb8e9a4a7b5f",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a4602e0812b8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "dad8d1fd48bf",
+          "_type": "span",
+          "marks": [],
+          "text": "How to Audit a Sub-Metering Arrangement Step by Step"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "9f333b87f059",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e32fba9346a0",
+          "_type": "span",
+          "marks": [],
+          "text": "Whether you're onboarding a new multi-unit property or reviewing a sub-metering contract you inherited years ago, a structured annual audit turns statutory compliance into a repeatable checklist. The six-step visual overview below maps out the core verification flow before we break down the full seven-step audit sequence for Ontario property teams."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a70b69346ec6",
+      "_type": "externalImage",
+      "alt": "A six-step infographic detailing the process for auditing a sub-metering arrangement under Ontario Energy Board guidelines.",
+      "url": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/360ca5bd-995d-47cc-9115-a21215e79eb4/ontario-energy-board-act-sub-metering-audit.jpg"
+    },
+    {
+      "_key": "b9d93aed2afc",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "59a35ac72cdc",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "28609f36979f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e56e58427998",
+          "_type": "span",
+          "marks": [],
+          "text": "Steps One Through Four Verifying Licences, Terms, and Bills"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "78e0e8845ddd",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "eae3b1dc5d53",
+          "_type": "span",
+          "marks": [],
+          "text": "Start with the foundational records that prove your provider has legal authority to bill your suites and that the math on each invoice holds up."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5823eaf1d300",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "46bfb514b319",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Confirm the provider's OEB licence on the official register."
+        },
+        {
+          "_key": "9c5849591034",
+          "_type": "span",
+          "marks": [],
+          "text": " Look up the company on the Ontario Energy Board register and record its exact licence number, because carrying out licensable electricity activity without a licence violates section 57. Ask in writing which utilities and jurisdictions that licence covers: our own OEB licence, "
+        },
+        {
+          "_key": "ec772b69f7c8",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "ES-2022-0268"
+        },
+        {
+          "_key": "f7e3602b1c80",
+          "_type": "span",
+          "marks": [],
+          "text": ", can be verified directly on the OEB register and applies strictly to electricity unit sub-metering in Ontario, while water, gas, and projects outside Ontario are reviewed separately for each jurisdiction. "
+        },
+        {
+          "_key": "d6528934c849",
+          "_type": "span",
+          "marks": [
+            "em"
+          ],
+          "text": "Common slip:"
+        },
+        {
+          "_key": "e4dc00cddac6",
+          "_type": "span",
+          "marks": [],
+          "text": " accepting a sales rep's verbal assurance without checking the register or the scope of the licence."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2aefae563dcb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "57d23b7bd907",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Review the Conditions of Service before anything is signed."
+        },
+        {
+          "_key": "981403a04629",
+          "_type": "span",
+          "marks": [],
+          "text": " Request the provider's current Conditions of Service and verify that its arrears rules, disconnection steps, reconnection terms, security deposit handling, and complaint routes align with OEB requirements. For instance, our security deposit policy for electricity sub-metering in Ontario is structured to match Ontario Energy Board requirements, and our customer agreements also spell out reasonable-notice access rights so technicians can maintain meters without conflict. "
+        },
+        {
+          "_key": "696c6a25c49c",
+          "_type": "span",
+          "marks": [
+            "em"
+          ],
+          "text": "Common slip:"
+        },
+        {
+          "_key": "3a7210fbc919",
+          "_type": "span",
+          "marks": [],
+          "text": " executing a multi-year building agreement without reading the disconnection and deposit clauses attached to resident accounts."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "4dc31791cc3d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3ec1fcbf97c8",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Collect unit-by-unit commissioning records."
+        },
+        {
+          "_key": "996e1fca5aa2",
+          "_type": "span",
+          "marks": [],
+          "text": " Every individual suite sub-meter needs a documented commissioning file listing the suite number, meter serial identifier, and installation date. If a resident ever claims they're paying for a neighbour's stove or hallway lighting, those unit-level records resolve the question in minutes. "
+        },
+        {
+          "_key": "787d1e3ed725",
+          "_type": "span",
+          "marks": [
+            "em"
+          ],
+          "text": "Common slip:"
+        },
+        {
+          "_key": "6d1df14a8609",
+          "_type": "span",
+          "marks": [],
+          "text": " filing away a single site-wide completion certificate that doesn't tie individual serial numbers to specific suites."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3f02293fe113",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "15e8cf21de5d",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Recalculate a sample of three to five live bills from scratch."
+        },
+        {
+          "_key": "8e3c24b9d9ae",
+          "_type": "span",
+          "marks": [],
+          "text": " Pull recent invoices across different unit types and manually trace each bill from the opening and closing meter readings through the kilowatt-hour usage, electricity rates, delivery or fixed charges, and taxes. Because billing errors, rates, and equal-billing issues sit at the top of OEB complaints, line-by-line testing catches template glitches early. "
+        },
+        {
+          "_key": "9bdc01a02c1e",
+          "_type": "span",
+          "marks": [
+            "em"
+          ],
+          "text": "Common slip:"
+        },
+        {
+          "_key": "fc486ffcb77f",
+          "_type": "span",
+          "marks": [],
+          "text": " glancing only at the bottom-line dollar total to see if it \"looks reasonable.\""
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "abc4f7c4c97e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7f406ddd8339",
+          "_type": "span",
+          "marks": [],
+          "text": "If you'd like a quick visual walkthrough of how sub-metering oversight and compliance checks fit together for property operators, the video below breaks down the core concepts in plain language."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8b4ec652c3df",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ca31cdde653b",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e3b19076dde8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "521320925c4b",
+          "_type": "span",
+          "marks": [],
+          "text": "Steps Five Through Seven Updating Policies and Keeping Evidence"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "b0414365a070",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1f118abbc8a8",
+          "_type": "span",
+          "marks": [],
+          "text": "Once licences, contracts, and invoice math pass inspection, verify that your ongoing resident-facing policies and record-keeping habits reflect current OEB rules."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b1ce576b7fcc",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "fa2d871b98ef",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Match disconnection, arrears, and reconnection procedures to the 2025 Code amendments."
+        },
+        {
+          "_key": "e66fd858dcd4",
+          "_type": "span",
+          "marks": [],
+          "text": " Place your provider's current arrears payment agreement notice, disconnection warning, and reconnection fee sheet side by side with the amended Unit Sub-Metering Code that took effect on August 18, 2025. Confirm that OEB complaint contact details and consumer-protection disclosures appear clearly on both invoices and notices. "
+        },
+        {
+          "_key": "a6ab36dd3639",
+          "_type": "span",
+          "marks": [
+            "em"
+          ],
+          "text": "Common slip:"
+        },
+        {
+          "_key": "a47d2367791f",
+          "_type": "span",
+          "marks": [],
+          "text": " continuing to circulate move-in handouts or notice templates written before August 18, 2025."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "4758fcbae403",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2eb1d0216a00",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Maintain a dated complaint log with clear outcomes."
+        },
+        {
+          "_key": "9a0909927809",
+          "_type": "span",
+          "marks": [],
+          "text": " Build a central log recording every suite electricity complaint, the date it arrived, who forwarded it to the provider, the written response issued to the resident, the final resolution, and whether the occupant received OEB escalation details. When an owner can pull a clean timeline for any individual suite in seconds, recurring systemic issues jump out immediately. "
+        },
+        {
+          "_key": "57b40c5764f7",
+          "_type": "span",
+          "marks": [
+            "em"
+          ],
+          "text": "Common slip:"
+        },
+        {
+          "_key": "fd0b6191845a",
+          "_type": "span",
+          "marks": [],
+          "text": " writing down incoming tenant complaints while never logging how or when each file closed."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d6b0cd08e007",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9b4f109b0da3",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Archive your audit evidence and repeat the check annually."
+        },
+        {
+          "_key": "4d69a46bce66",
+          "_type": "span",
+          "marks": [],
+          "text": " Store licence screenshots, commissioning sheets, recalculated sample bills, updated Conditions of Service, and complaint summaries in one compliance folder, then calendar a repeat bill sample at least once every twelve months. Structuring that folder with a repeatable "
+        },
+        {
+          "_key": "d623ec60ce77",
+          "_type": "span",
+          "marks": [
+            "fb84061f2119"
+          ],
+          "text": "sub-metering compliance plan template"
+        },
+        {
+          "_key": "da8c0269342b",
+          "_type": "span",
+          "marks": [],
+          "text": " keeps staff turnover from wiping out institutional knowledge. "
+        },
+        {
+          "_key": "b868fe951b6a",
+          "_type": "span",
+          "marks": [
+            "em"
+          ],
+          "text": "Common slip:"
+        },
+        {
+          "_key": "1c793fa47251",
+          "_type": "span",
+          "marks": [],
+          "text": " running one thorough audit during initial installation and never checking the invoices again."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [
+        {
+          "_key": "fb84061f2119",
+          "_type": "link",
+          "href": "https://www.axismeter.com/blog/compliance-plan-template"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "9423071346dc",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "797ce433394a",
+          "_type": "span",
+          "marks": [],
+          "text": "What does a clean audit look like when you finish step seven? Every sampled bill traces cleanly back to a verified meter reading for the right suite, every arrears or reconnection notice follows an up-to-date written procedure aligned with the 2025 Code, and every resident complaint ends with a documented outcome and a clear escalation record."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0d185f50539c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "64f0dee20f20",
+          "_type": "span",
+          "marks": [],
+          "text": "Managing Ontario electricity sub-metering under the Ontario Energy Board Act takes more than installing hardware; it requires OEB-licensed execution, accurate commissioning, and tenant billing workflows built to stay aligned with the Unit Sub-Metering Code. As an OEB-licensed unit sub-meter provider (licence ES-2022-0268), Axis Meter Solutions handles equipment, Measurement Canada approved metering, regulatory approvals, ongoing maintenance, and compliant resident billing for multi-family, condominium, mixed-use, and commercial properties. Visit "
+        },
+        {
+          "_key": "a90fd0d0ab37",
+          "_type": "span",
+          "marks": [
+            "0beb9a717132"
+          ],
+          "text": "Axis Meter Solutions"
+        },
+        {
+          "_key": "99dfc5458855",
+          "_type": "span",
+          "marks": [],
+          "text": " to review how our turnkey sub-metering program can keep your building compliant and your utility recovery accurate."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "0beb9a717132",
+          "_type": "link",
+          "href": "https://axismeter.com"
+        }
+      ],
+      "style": "normal"
+    }
+  ],
+  "category": "Electricity",
+  "excerpt": "Learn what the Ontario Energy Board Act covers, how it regulates electricity unit sub-metering, and what property operators must check to stay compliant.",
+  "featuredImageUrl": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/d4f918c0-949f-4f03-b26c-b2604ab06caa/ontario-energy-board-act-electrical-infrastructure.jpg",
+  "noIndex": false,
+  "outrankId": "a7c20074-6dfb-4be5-b5a5-98812055e23a",
+  "publishedAt": "2026-12-17T08:54:05.737231+00:00",
+  "slug": {
+    "_type": "slug",
+    "current": "ontario-energy-board-act"
+  },
+  "source": "outrank",
+  "sourceHtml": "<p>If a multi-unit building in Ontario uses a licensed unit sub-meter provider, do its tenants automatically receive the same day-to-day protections as customers billed directly by a local hydro utility? Many property owners assume the answer is yes. Once they see an Ontario Energy Board licence number on a service contract, they treat electricity billing as completely hands-off, much like municipal water or direct utility hydro.</p>\n<p>That assumption creates costly blind spots. The <strong>Ontario Energy Board Act</strong> does bring unit sub-metering inside Ontario&#39;s regulated electricity sector, yet the practical relationship inside a sub-metered apartment, condo, or mixed-use building runs through multiple parties and overlapping rules. Knowing where statutory oversight stops and where your own operational controls begin is the difference between clean, predictable utility recovery and avoidable tenant disputes.</p>\n<p>Building that clarity takes a step-by-step look at the statute, the regulation that defines sub-metering, the documented gap in resident protections, and the Code amendments that took effect in 2025. From there, you can turn those legal obligations into a concrete building audit that protects both your residents and your operating budget.</p>\n<h2>Table of Contents</h2>\n<ul>\n<li><a href=\"#what-the-ontario-energy-board-act-covers\">What the Ontario Energy Board Act Covers</a><ul>\n<li><a href=\"#core-provisions-that-govern-electricity-sub-metering\">Core Provisions That Govern Electricity Sub-Metering</a></li>\n<li><a href=\"#public-interest-objectives-behind-rate-and-service-oversight\">Public-Interest Objectives Behind Rate and Service Oversight</a></li>\n</ul>\n</li>\n<li><a href=\"#who-holds-which-role-in-a-sub-metered-building\">Who Holds Which Role in a Sub-Metered Building</a><ul>\n<li><a href=\"#why-metering-and-billing-form-one-regulated-chain\">Why Metering and Billing Form One Regulated Chain</a></li>\n<li><a href=\"#how-responsibilities-divide-across-five-parties\">How Responsibilities Divide Across Five Parties</a></li>\n</ul>\n</li>\n<li><a href=\"#protections-sub-metered-tenants-actually-get\">Protections Sub-Metered Tenants Actually Get</a><ul>\n<li><a href=\"#what-complaint-records-reveal-about-the-protection-gap\">What Complaint Records Reveal About the Protection Gap</a></li>\n<li><a href=\"#three-written-questions-to-ask-before-any-dispute-starts\">Three Written Questions to Ask Before Any Dispute Starts</a></li>\n</ul>\n</li>\n<li><a href=\"#what-changed-in-2025-and-what-operators-must-update\">What Changed in 2025 and What Operators Must Update</a><ul>\n<li><a href=\"#where-the-august-2025-code-rules-tighten-requirements\">Where the August 2025 Code Rules Tighten Requirements</a></li>\n<li><a href=\"#operational-updates-building-teams-must-put-in-place\">Operational Updates Building Teams Must Put in Place</a></li>\n</ul>\n</li>\n<li><a href=\"#a-sub-metered-building-under-the-act-in-practice\">A Sub-Metered Building Under the Act in Practice</a><ul>\n<li><a href=\"#from-disputed-estimate-to-corrected-invoice\">From Disputed Estimate to Corrected Invoice</a></li>\n<li><a href=\"#navigating-arrears-notices-and-oeb-escalation\">Navigating Arrears Notices and OEB Escalation</a></li>\n</ul>\n</li>\n<li><a href=\"#how-to-audit-a-sub-metering-arrangement-step-by-step\">How to Audit a Sub-Metering Arrangement Step by Step</a><ul>\n<li><a href=\"#steps-one-through-four-verifying-licences-terms-and-bills\">Steps One Through Four Verifying Licences, Terms, and Bills</a></li>\n<li><a href=\"#steps-five-through-seven-updating-policies-and-keeping-evidence\">Steps Five Through Seven Updating Policies and Keeping Evidence</a></li>\n</ul>\n</li>\n</ul>\n<p><a id=\"what-the-ontario-energy-board-act-covers\"></a></p>\n<h2>What the Ontario Energy Board Act Covers</h2>\n<p>The <strong>Ontario Energy Board Act, 1998</strong> is the provincial statute that establishes the Ontario Energy Board (OEB) and sets the legal framework for electricity in Ontario. Under the <a href=\"https://www.ontario.ca/laws/statute/98o15/v36\">Ontario Energy Board Act, 1998</a>, electricity oversight sits in Part V, starting with <strong>section 56</strong> on statutory definitions and <strong>section 57</strong> on licensing. Those two sections form the legal floor for every regulated electricity activity in the province, including suite-level billing in multi-unit buildings.</p>\n<p>Section 57 establishes two foundational rules. First, no person may carry out an activity that requires an electricity licence unless they hold a valid licence issued by the OEB. Second, the same section authorises the OEB to approve or set &quot;just and reasonable&quot; rates for electricity transmission, distribution, prescribed activities, and certain retailing obligations.</p>\n<p>For property owners, that statutory structure carries one immediate takeaway: unit sub-meter providers don&#39;t operate in an open private billing market. They work inside a regulated electricity framework overseen by a provincial regulator with licensing, rate-setting, and compliance powers. The concept map below outlines the six core functions the Act assigns to the OEB.</p>\n<p><img src=\"https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/cf4c9083-7a77-4089-9acf-c3d15efb62d4/ontario-energy-board-act-regulatory-functions.jpg\" alt=\"A diagram illustrating the key functions covered by the Ontario Energy Board Act of 1998 in Ontario.\"></p>\n<p><a id=\"core-provisions-that-govern-electricity-sub-metering\"></a></p>\n<h3>Core Provisions That Govern Electricity Sub-Metering</h3>\n<p>When a billing issue, contract question, or tenant complaint arises, knowing which statutory provision applies saves hours of guesswork. Each part of the Act does a distinct job, from defining technical terms to authorising the OEB to update binding rules for sub-meter providers.</p>\n<table>\n<thead>\n<tr>\n<th align=\"left\">Provision</th>\n<th align=\"left\">What It Covers</th>\n<th align=\"left\">Why It Matters for Sub-Metering</th>\n</tr>\n</thead>\n<tbody><tr>\n<td align=\"left\">Section 56</td>\n<td align=\"left\">Definitions used in Part V of the Act</td>\n<td align=\"left\">Defines the electricity terms that licensing and billing rules rely on</td>\n</tr>\n<tr>\n<td align=\"left\">Section 57</td>\n<td align=\"left\">Licensing requirement</td>\n<td align=\"left\">No person may carry out licensable activity without an OEB licence</td>\n</tr>\n<tr>\n<td align=\"left\">Section 57</td>\n<td align=\"left\">Just and reasonable rates</td>\n<td align=\"left\">The OEB approves or sets rates for transmission, distribution and prescribed activities</td>\n</tr>\n<tr>\n<td align=\"left\">Consumer protection objective</td>\n<td align=\"left\">Protects consumers on electricity prices, service adequacy and reliability</td>\n<td align=\"left\">Sets the public-interest test that applies to billing and service</td>\n</tr>\n<tr>\n<td align=\"left\">Section 70.2</td>\n<td align=\"left\">Authority to amend the Unit Sub-Metering Code</td>\n<td align=\"left\">Source of the 2025 billing and consumer-protection changes covered later</td>\n</tr>\n</tbody></table>\n<p>Reading that table from top to bottom shows how regulatory authority travels down to an individual apartment bill. <strong>Section 56</strong> anchors the vocabulary so providers and building owners aren&#39;t arguing over what counts as electricity distribution or metering. <strong>Section 57</strong> gates entry into the market through licensing and holds regulated rates to a just-and-reasonable standard.</p>\n<p><strong>Section 70.2</strong> is the provision that gives the OEB power to amend the <strong>Unit Sub-Metering Code</strong>, which sets the operational rules licensed providers must follow when billing suites, handling arrears, and communicating with occupants. Because the Code can be amended under section 70.2, compliance isn&#39;t static. A contract signed five years ago can still fall out of step with updated OEB rules if notice templates and billing workflows aren&#39;t refreshed.</p>\n<p><a id=\"public-interest-objectives-behind-rate-and-service-oversight\"></a></p>\n<h3>Public-Interest Objectives Behind Rate and Service Oversight</h3>\n<p>Alongside licensing and Code authority, the Act gives the OEB an explicit statutory mandate. Its objectives include protecting consumers regarding electricity prices as well as the adequacy, reliability, and quality of electricity service. The statute also directs the regulator to promote economic efficiency and cost-effectiveness, advance conservation and demand management, facilitate a smart grid, and support renewable electricity consistent with Ontario policy.</p>\n<p>Why does a property manager need to care about broad policy objectives? Because those objectives shape how the OEB interprets complaints and writes binding Code amendments. When billing accuracy, service reliability, or conservation signals break down at the suite level, the OEB evaluates provider conduct against that consumer-protection mandate.</p>\n<blockquote>\n<p><strong>Statute check:</strong> Before digging into a billing dispute or contract clause, identify which part of the Act governs your question. Licensing questions sit under section 57, while service standards, arrears agreements, and billing rules flow through the Unit Sub-Metering Code under section 70.2.</p>\n</blockquote>\n<p><a id=\"who-holds-which-role-in-a-sub-metered-building\"></a></p>\n<h2>Who Holds Which Role in a Sub-Metered Building</h2>\n<p>A resident calls the front desk about a high electricity bill. The desk points to the installer. The installer points to the hydro utility. The utility says the bulk meter is fine and stops there. That loop is common, and Ontario law treats it as one regulated activity rather than two separate jobs.</p>\n<p>Under <a href=\"https://www.ontario.ca/laws/regulation/100389/v4\">Ontario Regulation 389/10</a>, &quot;unit sub-metering&quot; includes providing and maintaining unit sub-meters in a multi-unit complex, billing and collecting payment for the electricity consumed there, and performing associated or ancillary activities.</p>\n<p><a id=\"why-metering-and-billing-form-one-regulated-chain\"></a></p>\n<h3>Why Metering and Billing Form One Regulated Chain</h3>\n<p>That definition ties the work into a single compliance chain. Meter deployment, ongoing maintenance, consumption data, invoicing, and collections are one regulated service. They are not informal chores a property manager can split off at will.</p>\n<p>A restaurant kitchen works the same way. One coordinated team takes the order, cooks the dish, checks the plate, and prints the bill. If the front desk invents half the invoice while a vendor only installs hardware, nobody can show what landed on the resident&#39;s statement. Ontario Regulation 389/10 closes that gap by prohibiting anyone from billing a consumer for suite electricity consumption unless the billing complies with the Ontario Energy Board Act, the Electricity Act, applicable regulations, and OEB codes or orders.</p>\n<p>For a building owner, practical oversight means four controls from the provider before bills go out:</p>\n<ul>\n<li><strong>Documented meter commissioning:</strong> Every suite meter should have a dated commissioning record showing it is wired to the right unit and recording consumption accurately.</li>\n<li><strong>Auditable consumption-to-invoice calculations:</strong> Any monthly invoice should trace back to start and end meter readings, applicable rates, and approved charges.</li>\n<li><strong>Defined correction procedures:</strong> Written workflows should spell out how estimated reads, misassigned meters, or rate errors are investigated and adjusted.</li>\n<li><strong>Aligned Conditions of Service:</strong> The provider&#39;s written service rules for occupants should match its OEB licence obligations, including disconnection notices, payment arrangements, and dispute paths.</li>\n</ul>\n<p>Ontario Regulation 389/10 also limits unnecessary hardware cost. Unit sub-metering systems generally do not have to interface with the Independent Electricity System Operator&#39;s (IESO) smart-meter data repository unless a specific OEB order or code requires that integration. Building systems can stay focused on accurate local metering and compliant billing, without copying wholesale market infrastructure.</p>\n<p><a id=\"how-responsibilities-divide-across-five-parties\"></a></p>\n<h3>How Responsibilities Divide Across Five Parties</h3>\n<p>Five actors touch electricity inside a sub-metered property. Confusion starts when a resident asks the wrong one for help. The table below separates legal footing from day-to-day duty.</p>\n<table>\n<thead>\n<tr>\n<th align=\"left\">Party</th>\n<th align=\"left\">Legal Footing</th>\n<th align=\"left\">Main Responsibility</th>\n</tr>\n</thead>\n<tbody><tr>\n<td align=\"left\">Ontario Energy Board</td>\n<td align=\"left\">Ontario Energy Board Act</td>\n<td align=\"left\">Licenses providers and sets the rules for electricity service</td>\n</tr>\n<tr>\n<td align=\"left\">Unit sub-meter provider</td>\n<td align=\"left\">OEB licence and Unit Sub-Metering Code</td>\n<td align=\"left\">Provides and maintains unit sub-meters, bills and collects payment</td>\n</tr>\n<tr>\n<td align=\"left\">Building owner or landlord</td>\n<td align=\"left\">Lease or service contract</td>\n<td align=\"left\">Arranges the provider and shares building information with it</td>\n</tr>\n<tr>\n<td align=\"left\">Local distribution company</td>\n<td align=\"left\">Distribution licence</td>\n<td align=\"left\">Supplies the building&#39;s bulk electricity service</td>\n</tr>\n<tr>\n<td align=\"left\">Tenant or unit occupant</td>\n<td align=\"left\">Tenancy agreement</td>\n<td align=\"left\">Pays for suite consumption as billed under the provider&#39;s conditions of service</td>\n</tr>\n</tbody></table>\n<p>The <strong>local distribution company</strong> (the regional hydro utility) stops at the building&#39;s bulk meter. Once electricity enters the building&#39;s internal distribution system, the <strong>unit sub-meter provider</strong> handles suite measurement, invoicing, and collections under its OEB licence. The <strong>building owner or landlord</strong> sets up the provider agreement, keeps tenancy and suite occupancy details current, and makes sure lease terms state who pays for suite electricity.</p>\n<p>That split is the gap owners miss. An OEB licence puts the provider under the Act and the Unit Sub-Metering Code. It does not place the suite occupant in the same direct customer relationship the local utility has with a home served on its own account. Notices, arrears, and disputes follow the provider&#39;s conditions of service and the owner&#39;s contract, not a standard utility account in the resident&#39;s name.</p>\n<p>Property developers, owners, condominium, strata, or co-operative corporations, or their authorized agents, contract with a licensed unit sub-meter provider for meter reading, billing, and collection services. The provider manages the regulatory approvals and certifications for the installation. Route each resident question to the party that holds that lane: bulk supply to the utility, suite bills and meter faults to the licensed provider, and lease wording or occupancy updates to the owner.</p>\n<p><a id=\"protections-sub-metered-tenants-actually-get\"></a></p>\n<h2>Protections Sub-Metered Tenants Actually Get</h2>\n<p>Does the Ontario Energy Board Act give unit-sub-metered residents the same practical protections as direct customers of a local distribution company? The honest answer is no, not automatically.</p>\n<p>Unit sub-meter providers (USMPs) hold OEB licences and operate under the Ontario Energy Board Act, the <strong>Energy Consumer Protection Act</strong>, and the <strong>Unit Sub-Metering Code</strong>. Yet unlike a local hydro utility that serves a homeowner directly under a standard utility relationship, a USMP operates through layered contractual arrangements involving building owners, landlords, property managers, or condominium corporations. Think of the difference this way: a direct utility customer holds the keys to the whole relationship, while a sub-metered tenant is one step removed, dealing with a provider whose primary contract sits with the building. That extra layer changes how notices, arrears, and billing disputes play out in real buildings.</p>\n<blockquote>\n<p>Licensing a provider puts that company under Ontario Energy Board oversight, yet it doesn&#39;t automatically replicate the direct legal relationship a resident has with a local hydro utility.</p>\n</blockquote>\n<p><a id=\"what-complaint-records-reveal-about-the-protection-gap\"></a></p>\n<h3>What Complaint Records Reveal About the Protection Gap</h3>\n<p>Public oversight figures show why property owners can&#39;t assume every resident receives an identical utility experience. According to the <a href=\"https://oeb.ca/consumer-information-and-protection/oebs-consumer-protection-role/understanding-electricity-unit\">Ontario Energy Board&#39;s consumer protection overview</a>, the Auditor General found that USMP customers represented about <strong>7%</strong> of Ontario electricity customers in 2021, yet they generated <strong>33%</strong> of electricity-related complaints received by the OEB that year. The same Auditor General review identified approximately <strong>100</strong> USMP customer complaints involving winter disconnections from 2016/17 through 2021/22, accounting for roughly <strong>12%</strong> of all USMP complaints during that span.</p>\n<table>\n<thead>\n<tr>\n<th align=\"left\">Measure</th>\n<th align=\"left\">Period</th>\n<th align=\"left\">Figure</th>\n</tr>\n</thead>\n<tbody><tr>\n<td align=\"left\">Unit sub-meter provider customers as a share of Ontario electricity customers</td>\n<td align=\"left\">2021</td>\n<td align=\"left\">About 7%</td>\n</tr>\n<tr>\n<td align=\"left\">Unit sub-meter provider customers&#39; share of electricity-related complaints to the OEB</td>\n<td align=\"left\">2021</td>\n<td align=\"left\">33%</td>\n</tr>\n<tr>\n<td align=\"left\">Winter disconnection complaints from unit sub-meter provider customers</td>\n<td align=\"left\">2016/17 to 2021/22</td>\n<td align=\"left\">About 100, roughly 12% of unit sub-meter provider complaints</td>\n</tr>\n</tbody></table>\n<p>A small slice of customers producing a third of complaints is not isolated bad luck. It is a structural signal.</p>\n<p>Reading the Act on its own doesn&#39;t tell a building manager or a tenant who sends out a disconnection notice, who negotiates an arrears payment plan, who signs off on cutting power, who fixes a meter read error, or where a dispute escalates when a landlord, an exempt distributor, and a USMP all have roles in the same property. Each of those steps lives in a different document: the provider&#39;s Conditions of Service, the building&#39;s service contract, or the lease. None of them sits in one obvious place a resident can consult.</p>\n<p>This gap hits <strong>affordable housing</strong> and <strong>vulnerable tenants</strong> hardest. Standard summaries of &quot;OEB regulation&quot; make it sound as though every residential electricity account carries identical safeguards, leaving tenants surprised when disconnection timing, security deposit rules, or billing adjustments behave differently than they expected. When electricity billing disputes spill over into rent arrears or lease compliance, property managers also risk landing before Ontario&#39;s tenancy tribunal, which makes understanding how utility rules intersect with <a href=\"https://www.axismeter.com/blog/landlord-and-tenant-board\">Landlord and Tenant Board procedures</a> important for avoiding preventable hearings.</p>\n<p><a id=\"three-written-questions-to-ask-before-any-dispute-starts\"></a></p>\n<h3>Three Written Questions to Ask Before Any Dispute Starts</h3>\n<p>Rather than waiting for an angry phone call in January, get clear written answers from your sub-metering provider or building owner up front. Ask these three questions and keep the replies on file:</p>\n<ol>\n<li><strong>Who issues disconnection notices and makes the disconnection decision?</strong> Confirm whether the provider handles the entire notice sequence under its Conditions of Service, whether building management receives advance notice, and what lawful demand steps apply before electricity can be interrupted. Under Axis Meter&#39;s approach, for example, disconnection or limitation of electricity delivery to a unit follows lawful demand and notice for unpaid electricity charges, so you want that sequence spelled out in writing rather than assumed.</li>\n<li><strong>What exact arrears payment arrangement applies when a resident falls behind?</strong> Ask for the written eligibility criteria, down-payment terms, and repayment schedule options so your leasing or community housing staff can share accurate facts with struggling households.</li>\n<li><strong>How does an unresolved billing dispute escalate to the Ontario Energy Board?</strong> Verify the provider&#39;s internal complaint timeline, the exact wording printed on bills and notices, and the OEB contact information residents receive if an issue isn&#39;t settled internally.</li>\n</ol>\n<p>Getting those three answers in writing closes the gap between what the statute says in theory and how your building operates when a household runs into trouble. The answers also give you something concrete to hand residents on move-in day, which is when expectations are set and most later disputes are prevented.</p>\n<p><a id=\"what-changed-in-2025-and-what-operators-must-update\"></a></p>\n<h2>What Changed in 2025 and What Operators Must Update</h2>\n<p>High-level guides to the Ontario Energy Board Act often treat it as a static licensing law from the late 1990s. That misses the most important compliance shift for Ontario multi-unit buildings in years. On <strong>March 17, 2025</strong>, acting under section 70.2 of the Act, the OEB issued final amendments to the Unit Sub-Metering Code, with the new rules taking effect on <strong>August 18, 2025</strong>, as documented in the <a href=\"https://www.rds.oeb.ca/CMWebDrawer/Record/892666/File/document\">OEB&#39;s 2025-2026 compliance and Unit Sub-Metering Code reporting</a>.</p>\n<p><a id=\"where-the-august-2025-code-rules-tighten-requirements\"></a></p>\n<h3>Where the August 2025 Code Rules Tighten Requirements</h3>\n<p>The 2025 amendments target three friction points that repeatedly surface in sub-metered properties: <strong>reconnection charges</strong>, <strong>arrears payment agreements</strong>, and <strong>clearer information on how customers can contact the OEB to complain</strong>. In addition, the OEB&#39;s 2025-2026 reporting confirms that the amended Code requires unit sub-meter providers to enhance consumer awareness of the protections available to them.</p>\n<p>Treating those changes as a minor footnote on an invoice is a mistake. Look at why the regulator acted: in 2024, billing errors, rates, and equal-billing concerns were the single largest USMP complaint category with <strong>142</strong> complaints, followed by <strong>31</strong> disconnection complaints. Those numbers point straight to operational breakdowns in invoicing accuracy, arrears handling, and resident communication, not just missing boilerplate text.</p>\n<p>If your building still hands new tenants an onboarding packet drafted in 2022, or if your provider hasn&#39;t confirmed that its notices and reconnection policies match the August 18, 2025 effective date, your operation is exposed.</p>\n<p><a id=\"operational-updates-building-teams-must-put-in-place\"></a></p>\n<h3>Operational Updates Building Teams Must Put in Place</h3>\n<p>Translating the 2025 Code amendments into daily property operations requires reviewing four concrete documents with your licensed provider:</p>\n<ul>\n<li><strong>Updated bill language:</strong> Confirm that monthly statements display clear, plain-language charges, accurate rate disclosures, and OEB complaint contact details that match the amended Unit Sub-Metering Code.</li>\n<li><strong>Revised payment-plan notices:</strong> Verify that arrears notices spell out the current arrears payment agreement terms so residents know how to set up structured repayment before disconnection becomes a threat.</li>\n<li><strong>Written reconnection policy:</strong> Keep a current written schedule stating any applicable reconnection charge and the conditions under which power is restored after payment or an approved arrangement.</li>\n<li><strong>Proactive tenant communications:</strong> Refresh move-in welcome sheets, portal FAQs, and notice templates so occupants learn about their consumer protections and OEB escalation options before a billing problem starts.</li>\n</ul>\n<p>Alongside those front-facing documents, you also need disciplined complaint logs and recurring audit evidence so you can prove those workflows work in practice, not just on paper.</p>\n<blockquote>\n<p><strong>Template check:</strong> Pull a live resident invoice, an arrears notice, and your reconnection fee sheet today, and read them line by line against the amended Unit Sub-Metering Code.</p>\n</blockquote>\n<p><a id=\"a-sub-metered-building-under-the-act-in-practice\"></a></p>\n<h2>A Sub-Metered Building Under the Act in Practice</h2>\n<p>Consider a hypothetical 40-unit rental apartment building in Ontario where the owner has engaged a licensed unit sub-meter provider to handle suite electricity. One winter morning, a tenant in one suite opens their monthly electricity bill, sees an unusually high estimated charge, and walks straight into the property management office to dispute it. Watching how the file moves from that first conversation to resolution shows how every statutory rule fits together.</p>\n<p><a id=\"from-disputed-estimate-to-corrected-invoice\"></a></p>\n<h3>From Disputed Estimate to Corrected Invoice</h3>\n<p>First, the governing rules kick in before anyone touches a calculator. The provider issuing that tenant&#39;s bill must hold an active OEB licence under <strong>section 57</strong>, and the invoice itself must comply with <strong>Ontario Regulation 389/10</strong> and the <strong>Unit Sub-Metering Code</strong>. That means neither the owner nor the provider can brush off an unexplained estimate as &quot;just how private billing works.&quot;</p>\n<p>Second, the tenant asks the property manager why the bill jumped, and the manager instinctively replies that the sub-metering company handles all billing. Here is where buildings often stumble. The tenant&#39;s right to a written explanation and review depends on the provider&#39;s <strong>Conditions of Service</strong>, and a casual shrug at the leasing desk creates frustration and lost time. Instead, the manager logs the inquiry and forwards the tenant&#39;s question to the provider in writing the same day, copying the tenant so everyone shares the same start date.</p>\n<p>Third, the provider checks the meter read log, compares it against the physical meter identifier for that suite, and confirms a billing error caused by a missed automated reading followed by an inaccurate estimate. Under its documented correction procedure, the provider cancels the inflated estimate, applies the actual verified read, and issues a corrected statement showing the credit. Reliable hardware underpins this step: deploying <a href=\"https://www.axismeter.com/blog/measurement-canada-approved-meters\">Measurement Canada approved meters</a> alongside proper commissioning records gives both the resident and the provider an objective basis to confirm true consumption rather than arguing over guesswork.</p>\n<p><a id=\"navigating-arrears-notices-and-oeb-escalation\"></a></p>\n<h3>Navigating Arrears Notices and OEB Escalation</h3>\n<p>Two months later, a separate hurdle appears. The same tenant misses a paycheque, leaves the corrected balance unpaid, and receives a formal arrears notice. At this decision point, the <strong>2025 Unit Sub-Metering Code amendments</strong> govern what happens next. The notice must clearly outline the tenant&#39;s option to enter an <strong>arrears payment agreement</strong> and explain any <strong>reconnection charge</strong> that would apply if service were interrupted.</p>\n<p>In our own Ontario electricity sub-metering operations, we may disconnect, terminate, or limit electricity delivery to a suite for unpaid electricity or electricity-related charges only after lawful demand and notice, until those charges are paid in full. Making sure those notice steps, payment-plan terms, and reconnection rules are crystal clear protects vulnerable residents from sudden shut-offs while giving owners a lawful, predictable collections process.</p>\n<p>Finally, suppose the tenant still disagrees with a late fee on the arrears notice and isn&#39;t sure where to turn next. Because the amended Code requires enhanced consumer awareness and clearer OEB contact details, the tenant finds the provider&#39;s escalation path and the Ontario Energy Board&#39;s complaint channel printed directly on the notice and invoice. No one has to hunt through provincial websites to figure out who regulates the bill.</p>\n<blockquote>\n<p>Put every resident inquiry, billing correction, and payment-plan offer in writing with clear dates. When a landlord, a provider, and a regulator all touch the same file, a dated paper trail resolves disputes that verbal assurances only prolong.</p>\n</blockquote>\n<p><a id=\"how-to-audit-a-sub-metering-arrangement-step-by-step\"></a></p>\n<h2>How to Audit a Sub-Metering Arrangement Step by Step</h2>\n<p>Whether you&#39;re onboarding a new multi-unit property or reviewing a sub-metering contract you inherited years ago, a structured annual audit turns statutory compliance into a repeatable checklist. The six-step visual overview below maps out the core verification flow before we break down the full seven-step audit sequence for Ontario property teams.</p>\n<p><img src=\"https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/360ca5bd-995d-47cc-9115-a21215e79eb4/ontario-energy-board-act-sub-metering-audit.jpg\" alt=\"A six-step infographic detailing the process for auditing a sub-metering arrangement under Ontario Energy Board guidelines.\"></p>\n<p><a id=\"steps-one-through-four-verifying-licences-terms-and-bills\"></a></p>\n<h3>Steps One Through Four Verifying Licences, Terms, and Bills</h3>\n<p>Start with the foundational records that prove your provider has legal authority to bill your suites and that the math on each invoice holds up.</p>\n<ol>\n<li><p><strong>Confirm the provider&#39;s OEB licence on the official register.</strong> Look up the company on the Ontario Energy Board register and record its exact licence number, because carrying out licensable electricity activity without a licence violates section 57. Ask in writing which utilities and jurisdictions that licence covers: our own OEB licence, <strong>ES-2022-0268</strong>, can be verified directly on the OEB register and applies strictly to electricity unit sub-metering in Ontario, while water, gas, and projects outside Ontario are reviewed separately for each jurisdiction. <em>Common slip:</em> accepting a sales rep&#39;s verbal assurance without checking the register or the scope of the licence.</p>\n</li>\n<li><p><strong>Review the Conditions of Service before anything is signed.</strong> Request the provider&#39;s current Conditions of Service and verify that its arrears rules, disconnection steps, reconnection terms, security deposit handling, and complaint routes align with OEB requirements. For instance, our security deposit policy for electricity sub-metering in Ontario is structured to match Ontario Energy Board requirements, and our customer agreements also spell out reasonable-notice access rights so technicians can maintain meters without conflict. <em>Common slip:</em> executing a multi-year building agreement without reading the disconnection and deposit clauses attached to resident accounts.</p>\n</li>\n<li><p><strong>Collect unit-by-unit commissioning records.</strong> Every individual suite sub-meter needs a documented commissioning file listing the suite number, meter serial identifier, and installation date. If a resident ever claims they&#39;re paying for a neighbour&#39;s stove or hallway lighting, those unit-level records resolve the question in minutes. <em>Common slip:</em> filing away a single site-wide completion certificate that doesn&#39;t tie individual serial numbers to specific suites.</p>\n</li>\n<li><p><strong>Recalculate a sample of three to five live bills from scratch.</strong> Pull recent invoices across different unit types and manually trace each bill from the opening and closing meter readings through the kilowatt-hour usage, electricity rates, delivery or fixed charges, and taxes. Because billing errors, rates, and equal-billing issues sit at the top of OEB complaints, line-by-line testing catches template glitches early. <em>Common slip:</em> glancing only at the bottom-line dollar total to see if it &quot;looks reasonable.&quot;</p>\n</li>\n</ol>\n<p>If you&#39;d like a quick visual walkthrough of how sub-metering oversight and compliance checks fit together for property operators, the video below breaks down the core concepts in plain language.</p>\n<iframe width=\"100%\" style=\"aspect-ratio: 16 / 9;\" src=\"https://www.youtube.com/embed/jEXsE6joNZQ\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" allowfullscreen></iframe>\n\n<p><a id=\"steps-five-through-seven-updating-policies-and-keeping-evidence\"></a></p>\n<h3>Steps Five Through Seven Updating Policies and Keeping Evidence</h3>\n<p>Once licences, contracts, and invoice math pass inspection, verify that your ongoing resident-facing policies and record-keeping habits reflect current OEB rules.</p>\n<ol start=\"5\">\n<li><p><strong>Match disconnection, arrears, and reconnection procedures to the 2025 Code amendments.</strong> Place your provider&#39;s current arrears payment agreement notice, disconnection warning, and reconnection fee sheet side by side with the amended Unit Sub-Metering Code that took effect on August 18, 2025. Confirm that OEB complaint contact details and consumer-protection disclosures appear clearly on both invoices and notices. <em>Common slip:</em> continuing to circulate move-in handouts or notice templates written before August 18, 2025.</p>\n</li>\n<li><p><strong>Maintain a dated complaint log with clear outcomes.</strong> Build a central log recording every suite electricity complaint, the date it arrived, who forwarded it to the provider, the written response issued to the resident, the final resolution, and whether the occupant received OEB escalation details. When an owner can pull a clean timeline for any individual suite in seconds, recurring systemic issues jump out immediately. <em>Common slip:</em> writing down incoming tenant complaints while never logging how or when each file closed.</p>\n</li>\n<li><p><strong>Archive your audit evidence and repeat the check annually.</strong> Store licence screenshots, commissioning sheets, recalculated sample bills, updated Conditions of Service, and complaint summaries in one compliance folder, then calendar a repeat bill sample at least once every twelve months. Structuring that folder with a repeatable <a href=\"https://www.axismeter.com/blog/compliance-plan-template\">sub-metering compliance plan template</a> keeps staff turnover from wiping out institutional knowledge. <em>Common slip:</em> running one thorough audit during initial installation and never checking the invoices again.</p>\n</li>\n</ol>\n<p>What does a clean audit look like when you finish step seven? Every sampled bill traces cleanly back to a verified meter reading for the right suite, every arrears or reconnection notice follows an up-to-date written procedure aligned with the 2025 Code, and every resident complaint ends with a documented outcome and a clear escalation record.</p>\n<hr>\n<p>Managing Ontario electricity sub-metering under the Ontario Energy Board Act takes more than installing hardware; it requires OEB-licensed execution, accurate commissioning, and tenant billing workflows built to stay aligned with the Unit Sub-Metering Code. As an OEB-licensed unit sub-meter provider (licence ES-2022-0268), Axis Meter Solutions handles equipment, Measurement Canada approved metering, regulatory approvals, ongoing maintenance, and compliant resident billing for multi-family, condominium, mixed-use, and commercial properties. Visit <a href=\"https://axismeter.com\">Axis Meter Solutions</a> to review how our turnkey sub-metering program can keep your building compliant and your utility recovery accurate.</p>",
+  "tags": [
+    "Ontario Energy Board Act",
+    "unit sub-metering",
+    "Ontario electricity regulation",
+    "OEB compliance",
+    "electricity submetering"
+  ],
+  "title": "Ontario Energy Board Act Explained for Property Owners",
+  "updatedAt": "2026-12-17T08:54:09.386Z"
+}
