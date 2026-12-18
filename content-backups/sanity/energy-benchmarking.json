@@ -1,0 +1,3401 @@
+{
+  "_createdAt": "2026-12-18T09:03:08Z",
+  "_id": "outrank-36a2998d-df8b-42ae-8b16-30b21548756c",
+  "_rev": "NLbfUvmUUbpVew4aE49a5a",
+  "_type": "blogPost",
+  "_updatedAt": "2026-12-18T09:03:08Z",
+  "author": "Axis Meter Solutions",
+  "body": [
+    {
+      "_key": "6e286de1d900",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "67e3a05cad01",
+          "_type": "span",
+          "marks": [],
+          "text": "The January utility statement lands on your desk and the total is higher than last year. You know the number. What you don't know is whether it's a bad number. Two buildings of identical size can post nearly the same bill and deserve completely different verdicts, and one of them might be performing well while the other burns money on a fan that runs all night."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5aa46aaecc6b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "906da5f5939e",
+          "_type": "span",
+          "marks": [],
+          "text": "Energy benchmarking is how you find out which one you're looking at. It takes the bills you already pay, converts them into a figure that can be compared fairly, and sets that figure beside similar buildings and beside your own building's history. Here is the working version: what each metric means, how to produce a number you can defend, and where a score will mislead you if you treat it as an answer instead of a first question."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3b338443f87a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f038ce243bea",
+          "_type": "span",
+          "marks": [],
+          "text": "Table of Contents"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "e4d3a82d682c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "51f695021fac",
+          "_type": "span",
+          "marks": [
+            "9a07a2653822"
+          ],
+          "text": "What Energy Benchmarking Means for Your Building"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "9a07a2653822",
+          "_type": "link",
+          "href": "#what-energy-benchmarking-means-for-your-building"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "6a20d79e8061",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "00d0a5e6e620",
+          "_type": "span",
+          "marks": [
+            "43947ed6f19d"
+          ],
+          "text": "What Benchmarking Measures and What It Doesn't"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "43947ed6f19d",
+          "_type": "link",
+          "href": "#what-benchmarking-measures-and-what-it-doesnt"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "944450e4f222",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e2de1b91e747",
+          "_type": "span",
+          "marks": [
+            "27b2c6f077fe"
+          ],
+          "text": "The Metrics That Matter and What Each Number Tells You"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "27b2c6f077fe",
+          "_type": "link",
+          "href": "#the-metrics-that-matter-and-what-each-number-tells-you"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "cb6f4201cc41",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3c238122306d",
+          "_type": "span",
+          "marks": [
+            "215568a5d4a2"
+          ],
+          "text": "Site Energy and Source Energy Disagree for Good Reason"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "215568a5d4a2",
+          "_type": "link",
+          "href": "#site-energy-and-source-energy-disagree-for-good-reason"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "6981aac2e70e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e3ff52e2fca5",
+          "_type": "span",
+          "marks": [
+            "c1601bfdbe16"
+          ],
+          "text": "Normalizing, Scoring, and the Canadian Framework"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "c1601bfdbe16",
+          "_type": "link",
+          "href": "#normalizing-scoring-and-the-canadian-framework"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "8fba86d63dc2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "fd7f2f5a3220",
+          "_type": "span",
+          "marks": [
+            "e3e7d7ba6ed2"
+          ],
+          "text": "Benchmarking When Tenants Hold the Utility Accounts"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "e3e7d7ba6ed2",
+          "_type": "link",
+          "href": "#benchmarking-when-tenants-hold-the-utility-accounts"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "9bea3e7229a8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "55fc0fcff5b6",
+          "_type": "span",
+          "marks": [
+            "fa5302ce8f4c"
+          ],
+          "text": "The Three Gaps to Close"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "fa5302ce8f4c",
+          "_type": "link",
+          "href": "#the-three-gaps-to-close"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "5f212a7419d3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5bf32bcb22c4",
+          "_type": "span",
+          "marks": [
+            "86d392bd69d0"
+          ],
+          "text": "What to Request From Each Utility"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "86d392bd69d0",
+          "_type": "link",
+          "href": "#what-to-request-from-each-utility"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "37e93e7d50c9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ca60a1eaa32c",
+          "_type": "span",
+          "marks": [
+            "da35b7f7c29e"
+          ],
+          "text": "How to Benchmark a Building Step by Step"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "da35b7f7c29e",
+          "_type": "link",
+          "href": "#how-to-benchmark-a-building-step-by-step"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "d1c9a7d5de28",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c99ff80bace9",
+          "_type": "span",
+          "marks": [
+            "7f29ea100226"
+          ],
+          "text": "Reading Scores for Smaller and Atypical Buildings"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "7f29ea100226",
+          "_type": "link",
+          "href": "#reading-scores-for-smaller-and-atypical-buildings"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "0c806a62ab1f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "75fbfb24c2a3",
+          "_type": "span",
+          "marks": [
+            "175dbb9bcbf5"
+          ],
+          "text": "Ontario Examples and Where Benchmarking Leads"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "175dbb9bcbf5",
+          "_type": "link",
+          "href": "#ontario-examples-and-where-benchmarking-leads"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "20260c84b928",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1beb6e56146e",
+          "_type": "span",
+          "marks": [
+            "6437da787b41"
+          ],
+          "text": "Three Illustrative Cases Built on the 2024 Medians"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "6437da787b41",
+          "_type": "link",
+          "href": "#three-illustrative-cases-built-on-the-2024-medians"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "866416c00295",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2e728aa671b0",
+          "_type": "span",
+          "marks": [
+            "f3751e57234e"
+          ],
+          "text": "Confirm Your Benchmark Before You Plan Upgrades"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "f3751e57234e",
+          "_type": "link",
+          "href": "#confirm-your-benchmark-before-you-plan-upgrades"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "a2e0256a277c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8c914baf5598",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "17685cb48060",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "beb1be64b1c8",
+          "_type": "span",
+          "marks": [],
+          "text": "What Energy Benchmarking Means for Your Building"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "50832ffebd07",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "028f656df5c5",
+          "_type": "span",
+          "marks": [],
+          "text": "Two six-storey rental buildings sit on the same street, built in the same decade, with the same number of suites. Nothing in the paperwork separates them except the bills. One costs noticeably more to run each heating season, and you can't tell whether the cause is a tired boiler, tenants who pay their own gas so the actual consumption never appears on your statements, or a winter that was markedly colder. Benchmarking exists to untangle exactly this kind of knot, and the tenant-held accounts in that list are a first warning: a score built on incomplete consumption data can make a healthy building look wasteful or a wasteful one look fine."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "aaf5d8e0ed1c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3c7cf7a7eae4",
+          "_type": "span",
+          "marks": [],
+          "text": "The image below captures the idea: a single building held up against its peers, with the comparison doing the work."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "147ccc1d161d",
+      "_type": "externalImage",
+      "alt": "A man stands between two apartment buildings holding a report card, representing energy benchmarking of residential properties.",
+      "url": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/4eb7af21-7018-40e1-b94f-81c9f6e86b1a/energy-benchmarking-apartment-audit.jpg"
+    },
+    {
+      "_key": "686d1566bbe2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "112f1d057d75",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "dab470b868d4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c62206f33547",
+          "_type": "span",
+          "marks": [],
+          "text": "What Benchmarking Measures and What It Doesn't"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "fec81449960e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7b2ee01b3f1a",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Energy benchmarking"
+        },
+        {
+          "_key": "78f38cdd0c03",
+          "_type": "span",
+          "marks": [],
+          "text": " is the practice of measuring a building's annual energy and water use, adjusting it for size and conditions, then comparing the result against a reference group and against the building's own past. The adjustment matters as much as the measurement. Without it, an older building with electric baseboard heat will always look worse than a newer one on a heat pump, and you'll draw the wrong conclusion."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1909eeb3c874",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "360eef3b9676",
+          "_type": "span",
+          "marks": [],
+          "text": "The scale of the sector is why this matters to anyone paying the bills. Natural Resources Canada's "
+        },
+        {
+          "_key": "5261b83a53b6",
+          "_type": "span",
+          "marks": [
+            "55d44a185b66"
+          ],
+          "text": "building energy-use surveys"
+        },
+        {
+          "_key": "5d46363238a7",
+          "_type": "span",
+          "marks": [],
+          "text": " note that the commercial buildings sector expanded by 22% between 1990 and 2010 and consumed approximately 1,057 petajoules of energy annually, about 12% of Canada's total energy use. The same program records that an NRCan study in 2011 found only 38% of respondents practised energy benchmarking, while by 2021 16,400 Canadian buildings were having their energy use benchmarked through ENERGY STAR Portfolio Manager, covering 185 million square metres of floor space."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "55d44a185b66",
+          "_type": "link",
+          "href": "https://natural-resources.canada.ca/energy-efficiency/energy-star/building-energy-use-surveys"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "c50a882ecb1c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b0ba1f623ac9",
+          "_type": "span",
+          "marks": [],
+          "text": "A single mark tells a student nothing on its own. It means something beside the class average and beside last term's result."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "10c78d7c8ff1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1a718f41c289",
+          "_type": "span",
+          "marks": [],
+          "text": "Your building's energy number behaves the same way. A benchmark is a measurement and comparison exercise. An "
+        },
+        {
+          "_key": "cea0d891a15e",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "energy audit"
+        },
+        {
+          "_key": "0558afcce274",
+          "_type": "span",
+          "marks": [],
+          "text": " is a physical investigation: someone walks the roof, tests the boiler, reads the controls and prices the fixes. Benchmarking tells you which building or which load deserves an audit. Audits tell you what to change. Owners who skip the first step often pay for the second on the wrong building, which is why the score should be read as a screening result rather than a diagnosis. A poor score tells you where to look. It cannot tell you what is broken, and in a building with atypical geometry, unusual operating hours or tenant-held meters, it may not even tell you the truth about where the problem sits."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "960266cae456",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "55cd58c3e9d9",
+          "_type": "span",
+          "marks": [],
+          "text": "If your organisation has set a carbon target, the building baseline becomes input to a wider plan, and guidance such as "
+        },
+        {
+          "_key": "5283ee02fe6a",
+          "_type": "span",
+          "marks": [
+            "6d0a83fcc3fb"
+          ],
+          "text": "credible UK net zero strategy"
+        },
+        {
+          "_key": "6b0c962a944c",
+          "_type": "span",
+          "marks": [],
+          "text": " is useful for understanding how property-level consumption feeds that reporting."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "6d0a83fcc3fb",
+          "_type": "link",
+          "href": "https://esgconsulting.co.uk/services/net-zero-strategy"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "20a3b21be106",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a13f494791a3",
+          "_type": "span",
+          "marks": [],
+          "text": "What you end up with is a starting number, a method you can repeat every year, and a shortlist of buildings or loads worth investigating first."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "51d9bd91cbab",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f3cde12235b0",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "656b30e52b7e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e75ba4ff7818",
+          "_type": "span",
+          "marks": [],
+          "text": "The Metrics That Matter and What Each Number Tells You"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "d609bde90f53",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5c33db87639c",
+          "_type": "span",
+          "marks": [],
+          "text": "A benchmark produces a small family of figures, and each one answers a different question. Here they are together before the three that cause the most confusion get explained."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "08d699e9fa78",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ab8cc97e1cb4",
+          "_type": "span",
+          "marks": [],
+          "text": "Metric"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "67c1f522e79c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "eaed3d4e0182",
+          "_type": "span",
+          "marks": [],
+          "text": "What it measures"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ab112629deae",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "695fe8c72b6a",
+          "_type": "span",
+          "marks": [],
+          "text": "Unit (Canada)"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "73109d8ccd3d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0b59326f367d",
+          "_type": "span",
+          "marks": [],
+          "text": "Used for"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1dc5aba07b85",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "86052e652c07",
+          "_type": "span",
+          "marks": [],
+          "text": "Site EUI"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "25afb0629502",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "adce3a4dacda",
+          "_type": "span",
+          "marks": [],
+          "text": "Energy used at the building per unit of floor area"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "902f50f40720",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ae0f46a1a394",
+          "_type": "span",
+          "marks": [],
+          "text": "kWh/m² per year"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "fa19606fbd90",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8beb8b308aec",
+          "_type": "span",
+          "marks": [],
+          "text": "Comparing one building's bills over time"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a1b3b8f04203",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9be539688218",
+          "_type": "span",
+          "marks": [],
+          "text": "Source EUI"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ff9575c0c5ea",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b01f870cc737",
+          "_type": "span",
+          "marks": [],
+          "text": "Site energy plus losses at generation and transmission"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "83f7e1377516",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "540155290789",
+          "_type": "span",
+          "marks": [],
+          "text": "kWh/m² per year"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a50fa9620bbb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d88ebf6cb11d",
+          "_type": "span",
+          "marks": [],
+          "text": "Comparing buildings with different fuel mixes"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "58b2cd40fc78",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c4a3f161102d",
+          "_type": "span",
+          "marks": [],
+          "text": "Weather-normalized EUI"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6cf642bd7d68",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5ade24cf2d24",
+          "_type": "span",
+          "marks": [],
+          "text": "Site EUI adjusted to typical heating and cooling degree days"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1f7626eafe07",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ec632191bb9a",
+          "_type": "span",
+          "marks": [],
+          "text": "kWh/m² per year"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0afece882adf",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b856a450d2b7",
+          "_type": "span",
+          "marks": [],
+          "text": "Tracking performance across different years"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0b494ebdd4f3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "da13628d515e",
+          "_type": "span",
+          "marks": [],
+          "text": "GHG intensity"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "4f7e485681c0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5452fd60f185",
+          "_type": "span",
+          "marks": [],
+          "text": "Greenhouse-gas emissions per unit of floor area"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "dc27abb73069",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "820d6899e86e",
+          "_type": "span",
+          "marks": [],
+          "text": "kgCO2e/m² per year"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "00fecc693582",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7ca03e4323d5",
+          "_type": "span",
+          "marks": [],
+          "text": "Carbon reporting and target tracking"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "be65690c6fbc",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0fd33b45729f",
+          "_type": "span",
+          "marks": [],
+          "text": "Water use intensity"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "deec57c3376a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9f1249bcc5b2",
+          "_type": "span",
+          "marks": [],
+          "text": "Water used per unit of floor area"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "578631d2b3a9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "173efeead00b",
+          "_type": "span",
+          "marks": [],
+          "text": "L/m² per year"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ac284e47c912",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "407061bf8d5b",
+          "_type": "span",
+          "marks": [],
+          "text": "Spotting leaks and water outliers"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "acd7d6378a6c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0921506dbfb6",
+          "_type": "span",
+          "marks": [],
+          "text": "ENERGY STAR score"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a38e06e6860b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "479f73e3e5fa",
+          "_type": "span",
+          "marks": [],
+          "text": "Percentile rank among comparable buildings"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1cdeaf2e3e0c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "03de0bcf0625",
+          "_type": "span",
+          "marks": [],
+          "text": "1 to 100 (unitless)"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7e586fcc5bd7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c2c6c76dbf03",
+          "_type": "span",
+          "marks": [],
+          "text": "Screening; 75 or higher qualifies for certification"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5c71b22d12e6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2bcc01286da8",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b5f5a85ac13b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a1f009161fd2",
+          "_type": "span",
+          "marks": [],
+          "text": "Site Energy and Source Energy Disagree for Good Reason"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "06079fd2db83",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "63cb5386918f",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "EUI"
+        },
+        {
+          "_key": "a9f0357f3503",
+          "_type": "span",
+          "marks": [],
+          "text": ", or energy use intensity, is annual energy divided by floor area, usually gross floor area. "
+        },
+        {
+          "_key": "5ff56683ec2c",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Site EUI"
+        },
+        {
+          "_key": "05c7280da8bf",
+          "_type": "span",
+          "marks": [],
+          "text": " counts only what crosses your meter. "
+        },
+        {
+          "_key": "3250fd49d5c8",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Source EUI"
+        },
+        {
+          "_key": "0dbdfc509c98",
+          "_type": "span",
+          "marks": [],
+          "text": " adds the losses burned off at a generating station and shed along a transmission line, which never appear on your bill but are real energy nonetheless."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e7a09d7501ae",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ca52ab71cb8c",
+          "_type": "span",
+          "marks": [],
+          "text": "That distinction changes rankings. An electrically heated building looks efficient on site energy and less impressive on source energy, while a gas-heated neighbour moves the other way. Compare like with like, or you'll argue about the fuel mix instead of the performance."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "07bc6384c376",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f2a449c0a07f",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "933e873b7818",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ae9eb3b07752",
+          "_type": "span",
+          "marks": [],
+          "text": "Normalizing, Scoring, and the Canadian Framework"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "474437cdf38b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0ecd69c4124d",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Weather normalization"
+        },
+        {
+          "_key": "edc678aec9d4",
+          "_type": "span",
+          "marks": [],
+          "text": " adjusts your EUI to what a typical year would have produced, using heating and cooling degree days. Without it, a cold winter reads as operational failure and a mild one reads as a successful retrofit. Normalization removes the weather, not the behaviour, so run hours, occupancy and vacancy still sit in the number."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c4855284a12d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d2e8e2323a3b",
+          "_type": "span",
+          "marks": [],
+          "text": "Canada's national framework reached a useful milestone in 2013, when Natural Resources Canada launched the "
+        },
+        {
+          "_key": "9d01dae58f9d",
+          "_type": "span",
+          "marks": [
+            "13d07e2e96c5"
+          ],
+          "text": "Canadian adaptation of ENERGY STAR Portfolio Manager"
+        },
+        {
+          "_key": "12aa545512eb",
+          "_type": "span",
+          "marks": [],
+          "text": ". The platform was customized with a bilingual interface, Canadian weather data, Canadian postal codes, metric units and performance scores based on Canadian building data. The ENERGY STAR score ranges from 1 to 100 and ranks an eligible building against comparable Canadian properties, with 75 or higher qualifying a building to apply for certification. The underlying benchmarks use Statistics Canada's Survey of Commercial and Institutional Energy Use, so climate, building type, operating conditions and regional patterns are already in the comparison."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "13d07e2e96c5",
+          "_type": "link",
+          "href": "https://natural-resources.canada.ca/energy-efficiency/energy-star/energy-benchmarking-energy-starr-portfolio-managerr"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "419f3c10f367",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "56c7ffb90763",
+          "_type": "span",
+          "marks": [],
+          "text": "Watch the units before you compare anything. Portfolio Manager works in metric, some provincial datasets publish per square foot, and a figure copied from the wrong column makes a perfectly good building look terrible."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "29dda3c5fa70",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6727ec5b5b30",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Practical rule:"
+        },
+        {
+          "_key": "4ef8b7deed54",
+          "_type": "span",
+          "marks": [],
+          "text": " Choose one intensity metric for year-over-year tracking, and use the 1 to 100 score only as a screening signal that tells you where to look first."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "a94687cf78b1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "683597a000ac",
+          "_type": "span",
+          "marks": [],
+          "text": "Greenhouse-gas intensity is the figure that travels furthest, since carbon targets, lender questionnaires and disclosure requests all draw on it. If you're assembling that material, this overview of "
+        },
+        {
+          "_key": "f99d11286bce",
+          "_type": "span",
+          "marks": [
+            "08e9095fc8b1"
+          ],
+          "text": "ESG reporting"
+        },
+        {
+          "_key": "6b9b388ffd28",
+          "_type": "span",
+          "marks": [],
+          "text": " explains how building-level data fits into it."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "08e9095fc8b1",
+          "_type": "link",
+          "href": "https://www.axismeter.com/blog/esg-reporting"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "97a8f45a9f4b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "89c27aa00688",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5f276c5544b8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4baef490f779",
+          "_type": "span",
+          "marks": [],
+          "text": "Benchmarking When Tenants Hold the Utility Accounts"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "ee4ca8f36f6a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4265d310ed0e",
+          "_type": "span",
+          "marks": [],
+          "text": "The most common reason a benchmark stalls isn't laziness. It's that the owner doesn't hold the accounts. In plenty of multifamily, mixed-use and condominium buildings, residents are billed directly, meters sit in tenants' names, and the owner sees only the corridor lights, the elevators and the make-up air unit. Benchmarking, however, needs whole-building consumption across every relevant fuel."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b49992ae65f6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1ecdc37dbc77",
+          "_type": "span",
+          "marks": [],
+          "text": "The instinct is to go and collect unit-by-unit history from every resident. That instinct is wrong twice over: it runs straight into privacy expectations, and it's operationally fragile, because accounts change hands, suites sit vacant and people move mid-winter."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d8178fcaef2d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d629a810c00a",
+          "_type": "span",
+          "marks": [],
+          "text": "Canadian guidance identifies incomplete tenant-consumption data as a major barrier for multi-tenant and multifamily properties, and it recommends aggregated monthly data at the building level while explicitly avoiding disclosure of individual tenant consumption, as set out in "
+        },
+        {
+          "_key": "5e2e990c7f80",
+          "_type": "span",
+          "marks": [
+            "26e8e269d8a6"
+          ],
+          "text": "Natural Resources Canada's guidance on utilities providing whole-building energy data"
+        },
+        {
+          "_key": "70f8cefca98f",
+          "_type": "span",
+          "marks": [],
+          "text": ". The practical work is aggregation and reconciliation, not surveillance."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "26e8e269d8a6",
+          "_type": "link",
+          "href": "https://natural-resources.canada.ca/energy-efficiency/energy-star/guidance-utilities-providing-whole-building-energy-data-enable-benchmarking-energy-starr-portfolio-managerr"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "7c63ba0d2955",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "195bd3a497f6",
+          "_type": "span",
+          "marks": [],
+          "text": "Whole-building benchmarking is possible without exposing a single resident's usage. The job is data governance, not data collection from tenants."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "b985db48b560",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7cfd8c91d046",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b6d17de8e150",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4f3b59b16e25",
+          "_type": "span",
+          "marks": [],
+          "text": "The Three Gaps to Close"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "133e0dfc38a1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "35588a22dafb",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Missing accounts."
+        },
+        {
+          "_key": "6a3901b14655",
+          "_type": "span",
+          "marks": [],
+          "text": " Some units have never been enrolled, some were closed between tenants, and some meters belong to a commercial tenant whose utility contract you've never seen."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "08e90be6196f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8389eef74ece",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Vacancy and move-in periods."
+        },
+        {
+          "_key": "06b61769b0f4",
+          "_type": "span",
+          "marks": [],
+          "text": " An empty suite in February still gets heated, but a vacant-account gap in the dataset reads as zero consumption and drags your intensity down."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6d67f6681dff",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6198905e9ccd",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Common-area loads."
+        },
+        {
+          "_key": "884b6e7f2090",
+          "_type": "span",
+          "marks": [],
+          "text": " Corridor lighting, parking ventilation, elevators, laundry and domestic hot water often sit on the owner's own meter and must be separated before you can see what's driving the number."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7de89c6cc12d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c8bc7360ffcb",
+          "_type": "span",
+          "marks": [],
+          "text": "Building type"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c5bf64055524",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e97cc03c9dd6",
+          "_type": "span",
+          "marks": [],
+          "text": "Loads to separate"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "950893ca2dbb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "030f3db5cdab",
+          "_type": "span",
+          "marks": [],
+          "text": "Common data gap"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "27b54639da0d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "fdb9f4c48bb7",
+          "_type": "span",
+          "marks": [],
+          "text": "Low-rise rental (under four storeys)"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e0d0ff762a39",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c2b11b66d2c6",
+          "_type": "span",
+          "marks": [],
+          "text": "Common-area electricity and water"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f3aade177c2d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f1270b84d31d",
+          "_type": "span",
+          "marks": [],
+          "text": "Tenant bills held by residents, not the owner"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9201e63340f0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8df7b727b397",
+          "_type": "span",
+          "marks": [],
+          "text": "Mid- or high-rise multifamily"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0e3bf3b1236d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ca42259a3162",
+          "_type": "span",
+          "marks": [],
+          "text": "Common areas, parking ventilation, domestic hot water"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "14947e6995b0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "fd1ef9aa569d",
+          "_type": "span",
+          "marks": [],
+          "text": "Vacant suites and move-in periods"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7bead93e148d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6748e7ae006b",
+          "_type": "span",
+          "marks": [],
+          "text": "Mixed-use with retail"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e6541821ce15",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ef29e6c32e6c",
+          "_type": "span",
+          "marks": [],
+          "text": "Retail tenant loads, residential suites, shared heating"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b681a67a4f64",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a73dcab5fa9f",
+          "_type": "span",
+          "marks": [],
+          "text": "Retail accounts billed separately"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "545fc501f15b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "28704e864f52",
+          "_type": "span",
+          "marks": [],
+          "text": "Condominium or strata"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9b8b9331b479",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "de14398453aa",
+          "_type": "span",
+          "marks": [],
+          "text": "Shared plant, amenities, residential units"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c021b0ef1a1d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aa7aff85cdcf",
+          "_type": "span",
+          "marks": [],
+          "text": "Unit meters owned by individual owners"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "08f4b8c91c79",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aa88e2173bc2",
+          "_type": "span",
+          "marks": [],
+          "text": "Student or affordable housing"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "4806efc4fa7e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "593c73ac90bb",
+          "_type": "span",
+          "marks": [],
+          "text": "Common areas and shared heating"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5533e1f12328",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f3025653679e",
+          "_type": "span",
+          "marks": [],
+          "text": "Seasonal occupancy gaps"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e4c8a995140d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e0d6def3ae34",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c56fa7bca4ca",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5d3964b8c358",
+          "_type": "span",
+          "marks": [],
+          "text": "What to Request From Each Utility"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "8d672f18dc61",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2da20422c7a0",
+          "_type": "span",
+          "marks": [],
+          "text": "Ask for "
+        },
+        {
+          "_key": "6e70885008aa",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "twelve consecutive months of whole-building totals for every fuel"
+        },
+        {
+          "_key": "eb449a879076",
+          "_type": "span",
+          "marks": [],
+          "text": ", not a single annual summary, because monthly data is where vacancies and spikes become visible. Ask for the "
+        },
+        {
+          "_key": "b20eaf41ceff",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "account list"
+        },
+        {
+          "_key": "0f350e5a77b5",
+          "_type": "span",
+          "marks": [],
+          "text": " alongside the totals so you can count meters against suites and spot a missing unit. Record the "
+        },
+        {
+          "_key": "ec8d1297de24",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "billing period start and end dates"
+        },
+        {
+          "_key": "68e3784c2f09",
+          "_type": "span",
+          "marks": [],
+          "text": " for every read, since a 28-day cycle and a 35-day cycle should not both be treated as a month. Flag any "
+        },
+        {
+          "_key": "613b87b09154",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "estimated reads"
+        },
+        {
+          "_key": "a450e7344d9d",
+          "_type": "span",
+          "marks": [],
+          "text": ", and request the "
+        },
+        {
+          "_key": "78331dd2a5f6",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "common-area meters separately"
+        },
+        {
+          "_key": "150ae7c43879",
+          "_type": "span",
+          "marks": [],
+          "text": " so shared loads don't blur into tenant consumption."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "31f625533da4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "adb28dd0941d",
+          "_type": "span",
+          "marks": [],
+          "text": "Once those records are flowing, a rolling "
+        },
+        {
+          "_key": "ea201b38d2f9",
+          "_type": "span",
+          "marks": [
+            "d6a91867067e"
+          ],
+          "text": "energy monitoring"
+        },
+        {
+          "_key": "434aea4cd60b",
+          "_type": "span",
+          "marks": [],
+          "text": " routine keeps the picture current between annual reports, so a February anomaly surfaces in March rather than next summer. When the diagnosis eventually points at the envelope rather than operations, "
+        },
+        {
+          "_key": "13dbe764a182",
+          "_type": "span",
+          "marks": [
+            "29ff19560936"
+          ],
+          "text": "Equity Building Materials on apartment retrofits"
+        },
+        {
+          "_key": "742310beb5e3",
+          "_type": "span",
+          "marks": [],
+          "text": " explains what that work involves and what it should address."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "d6a91867067e",
+          "_type": "link",
+          "href": "https://www.axismeter.com/blog/energy-monitoring"
+        },
+        {
+          "_key": "29ff19560936",
+          "_type": "link",
+          "href": "https://equityvinyl.com/689/apartment-building-window-replacement/"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "8b667b2da1a7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e37eebc4220a",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7f0c15662a3f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "64b2af32b7ef",
+          "_type": "span",
+          "marks": [],
+          "text": "How to Benchmark a Building Step by Step"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "f5560c6c98f9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f0f3144c0963",
+          "_type": "span",
+          "marks": [],
+          "text": "The sequence below produces a benchmark you can take to a budget meeting. Follow the numbered steps even if your utility data is messy, because the messiness gets exposed at the end rather than hidden in the middle."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "71bc3b3ed7de",
+      "_type": "externalImage",
+      "alt": "A step-by-step infographic illustrating the process of benchmarking building energy usage and performance.",
+      "url": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/620eb7e4-c900-4369-ac1c-69e2b85b55fa/energy-benchmarking-process-guide.jpg"
+    },
+    {
+      "_key": "a1d499d5dbc2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "bc0808b7c0b2",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Collect twelve full months of utility data."
+        },
+        {
+          "_key": "974f97a5193c",
+          "_type": "span",
+          "marks": [],
+          "text": " Pull electricity, gas, water and thermal bills for every meter, noting the billing period for each and how many meters each bill covers. "
+        },
+        {
+          "_key": "b26ec9ce710e",
+          "_type": "span",
+          "marks": [
+            "em"
+          ],
+          "text": "Common error:"
+        },
+        {
+          "_key": "b4302f1e668b",
+          "_type": "span",
+          "marks": [],
+          "text": " accepting an eleven-month year because one bill never arrived, which inflates intensity."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f8ba05307aae",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5a7d009ab7cd",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Confirm every fuel is present and convert to common units."
+        },
+        {
+          "_key": "03ca22a33070",
+          "_type": "span",
+          "marks": [],
+          "text": " Gas arrives in cubic metres or gigajoules, electricity in kilowatt-hours, and floor area in square metres or square feet. "
+        },
+        {
+          "_key": "983ed5200aa8",
+          "_type": "span",
+          "marks": [
+            "em"
+          ],
+          "text": "Common error:"
+        },
+        {
+          "_key": "98ce871ab077",
+          "_type": "span",
+          "marks": [],
+          "text": " mixing units mid-calculation and publishing a figure that's wrong by a factor of ten."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "fbac8c7f3779",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f99efed3bc90",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Calculate site EUI and sanity-check it."
+        },
+        {
+          "_key": "197d6b7046ce",
+          "_type": "span",
+          "marks": [],
+          "text": " Divide total annual energy by gross floor area, then compare that figure against your own bill totals and against last year. "
+        },
+        {
+          "_key": "709190ec1ab0",
+          "_type": "span",
+          "marks": [
+            "em"
+          ],
+          "text": "Common error:"
+        },
+        {
+          "_key": "47d1cf8a093e",
+          "_type": "span",
+          "marks": [],
+          "text": " using rentable rather than gross floor area, which makes the building look better than it is."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9a9d996b9a2b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "bfbd0e084f59",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Weather-normalize."
+        },
+        {
+          "_key": "497401d1d5fe",
+          "_type": "span",
+          "marks": [],
+          "text": " Compare the year's heating and cooling degree days with the long-term average and adjust the EUI accordingly. "
+        },
+        {
+          "_key": "808297bddfb0",
+          "_type": "span",
+          "marks": [
+            "em"
+          ],
+          "text": "Common error:"
+        },
+        {
+          "_key": "09412993d5a9",
+          "_type": "span",
+          "marks": [],
+          "text": " normalizing only the gas and leaving electric heating untouched in an electrically heated building."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2b2a4445bb70",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aa09925f654e",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Separate tenant, common-area and non-residential loads."
+        },
+        {
+          "_key": "041ca7331116",
+          "_type": "span",
+          "marks": [],
+          "text": " You can't trace an outlier to a cooktop, a parking fan or a retail unit until the loads are split. "
+        },
+        {
+          "_key": "26ba6b16c7b9",
+          "_type": "span",
+          "marks": [
+            "em"
+          ],
+          "text": "Common error:"
+        },
+        {
+          "_key": "519d074b5114",
+          "_type": "span",
+          "marks": [],
+          "text": " lumping retail or amenity space into the residential total and then wondering why the number won't fall."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "93559467d01b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5a0f79ded76f",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Enter the whole-building totals in Portfolio Manager or an equivalent tool."
+        },
+        {
+          "_key": "2ff48a7e3e9c",
+          "_type": "span",
+          "marks": [],
+          "text": " Record the score, the percentile, and any data-quality warnings the platform raises rather than just the headline figure. "
+        },
+        {
+          "_key": "574abce7f8dd",
+          "_type": "span",
+          "marks": [
+            "em"
+          ],
+          "text": "Common error:"
+        },
+        {
+          "_key": "ca99ecca8fc4",
+          "_type": "span",
+          "marks": [],
+          "text": " ignoring the tool's warnings about incomplete periods or missing fuel types."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d3cb14d97a92",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5b8798f7fd44",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Repeat annually with the same method."
+        },
+        {
+          "_key": "e641da6e8812",
+          "_type": "span",
+          "marks": [],
+          "text": " The trend carries the information; a single year carries an anecdote. "
+        },
+        {
+          "_key": "e63a55a4a03f",
+          "_type": "span",
+          "marks": [
+            "em"
+          ],
+          "text": "Common error:"
+        },
+        {
+          "_key": "21a71548d585",
+          "_type": "span",
+          "marks": [],
+          "text": " switching tools or boundaries between years and breaking the comparison without realising it."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ed4fa8bfc7f9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "70c95a59eb8c",
+          "_type": "span",
+          "marks": [],
+          "text": "A valid benchmark has three marks: every fuel and billing period is complete, the method is documented well enough that a colleague could reproduce it, and the baseline can be rerun next year without renegotiating what counts. If you prefer to see the process demonstrated, this short walkthrough covers the same sequence of collection, normalization and comparison."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "cfed7beeca46",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7e9466b64198",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "bacbca08ef75",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9d466ec558f2",
+          "_type": "span",
+          "marks": [],
+          "text": "Reading Scores for Smaller and Atypical Buildings"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "80fe7a33981d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "70001f1eed40",
+          "_type": "span",
+          "marks": [],
+          "text": "A three-storey walk-up with a side entrance and separately metered suites can use less energy than the tower next door and still come back with no score. The peer group behind that score was built for a different kind of building. Wide coverage is not the same thing as a fair comparison."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6868fef8b7cf",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "34b59233fcf9",
+          "_type": "span",
+          "marks": [],
+          "text": "Canada now has national benchmarking based on actual Canadian commercial and institutional energy data, including median site and source energy-use intensities for more than 80 building types, as described in "
+        },
+        {
+          "_key": "52de91e32bb0",
+          "_type": "span",
+          "marks": [
+            "e07800e41f0d"
+          ],
+          "text": "Natural Resources Canada's national building energy benchmarking initiative"
+        },
+        {
+          "_key": "c3896b1c4d31",
+          "_type": "span",
+          "marks": [],
+          "text": ". That catalogue is wide. A percentile still only ranks a building against others the model was built to compare."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "e07800e41f0d",
+          "_type": "link",
+          "href": "https://natural-resources.canada.ca/energy-efficiency/energy-star/buildings/natural-resources-canada-s-national-building-energy-benchmarking-initiative"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "cb8f15e19ebd",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "307c11d79569",
+          "_type": "span",
+          "marks": [],
+          "text": "Portfolio Manager's multifamily score applies only to qualifying commercial housing with a common entrance, interior access and multiple residential units. Properties outside those criteria may need submetering, and they are excluded from certification applications. That leaves a large share of Canadian stock without a score: low-rise walk-ups, student residences, small condominium buildings, mixed-use assets and affordable housing. An atypical shape, a mixed use, or tenant-held utility accounts can pull the same trick. The figure looks precise while the comparison underneath it is incomplete."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5ab448b17824",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e6d83f3eddad",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "When no score appears:"
+        },
+        {
+          "_key": "09a6d6b8ba13",
+          "_type": "span",
+          "marks": [],
+          "text": " Treat it as a data situation, not a failure. Compare a weather-normalized, area-normalized EUI against provincial or national medians instead."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "06ea985ac18b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6a4d026c5995",
+          "_type": "span",
+          "marks": [],
+          "text": "Where a building type has no published medians for your region, Natural Resources Canada publishes "
+        },
+        {
+          "_key": "9252e348e1c5",
+          "_type": "span",
+          "marks": [
+            "3a4e226dce7c"
+          ],
+          "text": "benchmarking data snapshots"
+        },
+        {
+          "_key": "dd64605d026e",
+          "_type": "span",
+          "marks": [],
+          "text": " by province, territory, municipality and building type. NRCan cautions that buildings registered in Portfolio Manager are not a randomly selected sample and should not automatically be treated as statistically representative. Use those distributions for patterns and screening, not as proof that a building is efficient."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "3a4e226dce7c",
+          "_type": "link",
+          "href": "https://natural-resources.canada.ca/energy-efficiency/energy-star/energy-benchmarking-data-snapshots"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "aa22e23b054b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d71aa0e867aa",
+          "_type": "span",
+          "marks": [],
+          "text": "Score or result"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3908dcf859d6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0829c6ef99e2",
+          "_type": "span",
+          "marks": [],
+          "text": "What it signals"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "cd68ea44df86",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "039b60c7fb1f",
+          "_type": "span",
+          "marks": [],
+          "text": "Next check before spending"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0609128bc9af",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aeb7801632bc",
+          "_type": "span",
+          "marks": [],
+          "text": "75 or higher"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "cd88f72ae47f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "829ef0d1ef80",
+          "_type": "span",
+          "marks": [],
+          "text": "Ranks better than about three-quarters of comparable buildings and is eligible to apply for ENERGY STAR certification"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "49f078ce9754",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "73df9c9f6023",
+          "_type": "span",
+          "marks": [],
+          "text": "Confirm all fuels and billing periods are complete"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0480fe75166a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b4ba3db3913e",
+          "_type": "span",
+          "marks": [],
+          "text": "50 to 74"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6385b2c9e255",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9fbedaa64b1d",
+          "_type": "span",
+          "marks": [],
+          "text": "Above the median but below the certification threshold"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e929744f3407",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "71e08de8cb53",
+          "_type": "span",
+          "marks": [],
+          "text": "Check whether vacancy or occupancy change explains the gap"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "647b0c804031",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5b1520533303",
+          "_type": "span",
+          "marks": [],
+          "text": "1 to 49"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "647e712f5698",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4803ca10aa82",
+          "_type": "span",
+          "marks": [],
+          "text": "Below the median against comparable buildings"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "900839847c4d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5ffc2fd95450",
+          "_type": "span",
+          "marks": [],
+          "text": "Normalize for weather and heating type, then separate common-area and retail loads"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5a33f85a6e7b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4b02e22459d0",
+          "_type": "span",
+          "marks": [],
+          "text": "No score available"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "864a51ba14d0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0c246bd63be2",
+          "_type": "span",
+          "marks": [],
+          "text": "Building falls outside the multifamily or commercial peer group"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c628b252d45c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "63ecaf0f11ba",
+          "_type": "span",
+          "marks": [],
+          "text": "Compare normalized EUI with provincial or national medians instead"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a598f832f931",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "590e97ec7560",
+          "_type": "span",
+          "marks": [],
+          "text": "A score works like a smoke alarm. It says something may be off. It does not name the room, the fuel, or whether the cause is the equipment or the way the building is occupied."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "68b642a6ed55",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f92d8b9da6ec",
+          "_type": "span",
+          "marks": [],
+          "text": "The working approach is benchmark plus diagnosis. Use the score, or the missing score, as a screening signal, then look underneath it before you price a retrofit. A low-rise walk-up with electric baseboard heat and three vacant suites will post a high intensity with entirely sound equipment. A strong energy rank can still sit beside a leaking toilet, an uncontrolled peak, or a water bill nobody has questioned. When tenants hold their own utility accounts, the bill the owner sees can omit the largest loads, so the intensity looks tidy while the building as a whole is not. A low score is not proof of operational failure, and a high score does not show that water, peak demand or leak risk is under control."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6c8f8f996308",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6f0093b2ba9e",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d0b672d838c6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "365875c3a576",
+          "_type": "span",
+          "marks": [],
+          "text": "Ontario Examples and Where Benchmarking Leads"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "dac505ffd630",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e470eeb35e3e",
+          "_type": "span",
+          "marks": [],
+          "text": "Ontario makes the exercise concrete because it publishes the numbers. The province's "
+        },
+        {
+          "_key": "11685dbe6300",
+          "_type": "span",
+          "marks": [
+            "f4040bb8e725"
+          ],
+          "text": "Energy and Water Usage of Large Buildings dataset"
+        },
+        {
+          "_key": "c5f1b8b89991",
+          "_type": "span",
+          "marks": [],
+          "text": " covers buildings larger than 50,000 square feet for the 2024 reporting year and reports energy-use intensity, water-use intensity and greenhouse-gas-emissions intensity. The reference points are published too: in 2024, the median weather-normalized site-energy intensity was 20.9 ekWh per square foot for large Ontario office buildings and 20.4 ekWh per square foot for multi-unit residential buildings, according to an "
+        },
+        {
+          "_key": "ecf04b4491b8",
+          "_type": "span",
+          "marks": [
+            "d5ad210c94c7"
+          ],
+          "text": "analysis of Ontario's 2024 benchmarking dataset"
+        },
+        {
+          "_key": "727ab6a11f4f",
+          "_type": "span",
+          "marks": [],
+          "text": "."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "f4040bb8e725",
+          "_type": "link",
+          "href": "https://data.ontario.ca/dataset/energy-and-water-usage-of-large-buildings-in-ontario"
+        },
+        {
+          "_key": "d5ad210c94c7",
+          "_type": "link",
+          "href": "https://thenextlevelconsulting.ca/ontario-building-energy-benchmarks/"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "81b4ce177b5c",
+      "_type": "externalImage",
+      "alt": "An infographic showing Ontario's 2024 energy and water benchmarking requirements and the benefits of tracking building performance.",
+      "url": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/44ca2246-48d3-4488-bf65-c37630e43645/energy-benchmarking-ontario-data.jpg"
+    },
+    {
+      "_key": "0d8ee28bf708",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "978de7c1d354",
+          "_type": "span",
+          "marks": [],
+          "text": "The national data collection behind these comparisons, "
+        },
+        {
+          "_key": "4caf6e6ac844",
+          "_type": "span",
+          "marks": [
+            "85036d692c63"
+          ],
+          "text": "Statistics Canada's 2024 Survey of Commercial and Institutional Energy Use"
+        },
+        {
+          "_key": "95cdb2c9cfa2",
+          "_type": "span",
+          "marks": [],
+          "text": ", collects building-level information on energy demand, energy consumption and building characteristics with a 2024 reference year."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "85036d692c63",
+          "_type": "link",
+          "href": "https://www23.statcan.gc.ca/imdb/p2sv.pl?Function=getSurvey&Id=1544691"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "60236b77858d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1965db59febc",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "18c111295365",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6f46fcfd564a",
+          "_type": "span",
+          "marks": [],
+          "text": "Three Illustrative Cases Built on the 2024 Medians"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "7f68e573067e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "34ccbb09e48b",
+          "_type": "span",
+          "marks": [],
+          "text": "Read the cases below as a demonstration of method. Each one starts with the same screening step, comparing the building's intensity against the published median, and each one ends somewhere different. That spread is the point. A median comparison works like a smoke detector: it tells you something in the building deserves attention, and it says nothing about what that something is. The diagnostic work after the screening is what converts a number into a decision."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e84a63cfbb7b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b3b324753e0c",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "A 60,000 square foot multi-unit residential building"
+        },
+        {
+          "_key": "cc348343dee0",
+          "_type": "span",
+          "marks": [],
+          "text": " reports a weather-normalized site EUI above the 20.4 ekWh per square foot median. The separated data shows the excess sits in common-area electricity overnight, which points to corridor and garage lighting plus a ventilation fan running continuously. The decision is a lighting and ventilation review, and the data that supports it is separated common-area bills with equipment run hours. The building itself is fine; the schedule isn't. An owner who skipped the separation step here would have priced a boiler or envelope upgrade when the actual fix was a timer and a lighting audit, spending capital against a problem that lives on the operations side."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "739a33d30ca9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0bf9bb05480a",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "A mixed-use building"
+        },
+        {
+          "_key": "0222db7229b8",
+          "_type": "span",
+          "marks": [],
+          "text": " with ground-floor retail initially shows a score well below expectation. Once the retail meters are pulled out of the residential total, the remaining figure lands close to the residential median. The decision is about leases and metering, not equipment, and it needs retail tenant meter records to confirm who is paying for what. This is the tenant-account trap in its most common form: the score was misleading because the building was never really one building in the data. Retail loads, residential loads and sometimes utility accounts held by tenants themselves get blended into a single intensity figure, and the blended figure describes no real building at all."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f245b9c16af6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "84b364b44397",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "A rental building"
+        },
+        {
+          "_key": "22edf8e552f6",
+          "_type": "span",
+          "marks": [],
+          "text": " shows water intensity spiking in a single quarter while energy stays flat. A quarterly jump with no occupancy change is a plumbing signal, so the decision is a leak investigation rather than a retrofit, supported by monthly water bills with suite-level usage or vacancy notes. Screening catches this only because water is benchmarked alongside energy. Owners who track energy intensity alone would never see it."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2f400843e533",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "bcf56de154cc",
+          "_type": "span",
+          "marks": [],
+          "text": "Example"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f85091be7edd",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7bd8f5a41905",
+          "_type": "span",
+          "marks": [],
+          "text": "Benchmark signal"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5330f7dcc6d4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "cf314af75dbb",
+          "_type": "span",
+          "marks": [],
+          "text": "Decision"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a8b45d16b5a8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4747a8a380d5",
+          "_type": "span",
+          "marks": [],
+          "text": "Data needed"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e83063dbe66e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "965e34327405",
+          "_type": "span",
+          "marks": [],
+          "text": "60,000 sq ft multi-unit building"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "260a56cc7c75",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3863ad3c25e4",
+          "_type": "span",
+          "marks": [],
+          "text": "Intensity above the 20.4 ekWh per sq ft residential median, driven by a large common-area electric load"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d703aa7ef392",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "557221dc2082",
+          "_type": "span",
+          "marks": [],
+          "text": "Lighting or ventilation review"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b5ee14ad1280",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "22b7aa9b01f6",
+          "_type": "span",
+          "marks": [],
+          "text": "Separated common-area electricity bills and equipment run hours"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b4d4c7f44e0a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "854511f3c267",
+          "_type": "span",
+          "marks": [],
+          "text": "Mixed-use building"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5b478248e47f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8cdff3d16522",
+          "_type": "span",
+          "marks": [],
+          "text": "Score drops once retail loads are separated"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b8e0129bd021",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4e072f56788f",
+          "_type": "span",
+          "marks": [],
+          "text": "Lease or metering change"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3c256d249679",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "349f2ae3229b",
+          "_type": "span",
+          "marks": [],
+          "text": "Retail tenant meter and billing records"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0090deca727e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ff24032326a7",
+          "_type": "span",
+          "marks": [],
+          "text": "Rental building"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2f13c61682ac",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5a250b93a0ef",
+          "_type": "span",
+          "marks": [],
+          "text": "Water intensity spikes in one quarter"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "413e35f0f1e8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e3d706274564",
+          "_type": "span",
+          "marks": [],
+          "text": "Leak investigation"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a4f3ea9abf08",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d2d48168202b",
+          "_type": "span",
+          "marks": [],
+          "text": "Monthly water bills and vacancy or suite-level usage notes"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "062d2c02e716",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e5e47d0c75ae",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Where the money usually is:"
+        },
+        {
+          "_key": "a2f0e5f487fa",
+          "_type": "span",
+          "marks": [],
+          "text": " in a multifamily building, the gap between a poor result and a fair one sits more often in common-area electricity and ventilation run hours than in the boiler."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "f650f6b6f07b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "41bc1b371f97",
+          "_type": "span",
+          "marks": [],
+          "text": "The three decisions need different evidence. A lighting review needs schedules and separated common-area consumption. A metering change needs an account-by-account map of who buys what, including any accounts tenants hold in their own names, because those kilowatt-hours never appear in the owner's data unless someone goes looking for them. A leak investigation needs water data granular enough to see a quarter move. Notice what the benchmark contributed in each case: it ranked the building, flagged the anomaly and justified spending diagnostic time. It did not diagnose anything. The work that changed the outcome happened after the score, in the meter records, the lease terms and the monthly bills."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e632d396ab9e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "83d13bbddbde",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b458cbe472f4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ecb2df3698f1",
+          "_type": "span",
+          "marks": [],
+          "text": "Confirm Your Benchmark Before You Plan Upgrades"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "71441d36232e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "321f54374003",
+          "_type": "span",
+          "marks": [],
+          "text": "Five checks decide whether your number is ready to spend against. Run all five before you commission a study or approve a retrofit."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6f3ff9787f12",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6ca0424d44c2",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Every fuel and billing period is complete."
+        },
+        {
+          "_key": "d4bcac7de915",
+          "_type": "span",
+          "marks": [],
+          "text": " Twelve months for every meter, no gaps, estimated reads noted."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "75b4c0e1a6fc",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "caf9d0860390",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Weather normalization is applied"
+        },
+        {
+          "_key": "7ab1f8ec15f9",
+          "_type": "span",
+          "marks": [],
+          "text": " against the long-term heating and cooling degree-day average, not against last year alone."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "4b33eaa0295b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "77f114cf4b17",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Common-area and non-residential loads are separated"
+        },
+        {
+          "_key": "e8b2e9cfb693",
+          "_type": "span",
+          "marks": [],
+          "text": " from tenant loads, so an outlier can be traced to a source."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "816e906efde7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c26fead14ef9",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "The building is in the right peer group"
+        },
+        {
+          "_key": "2f5464f6f737",
+          "_type": "span",
+          "marks": [],
+          "text": ", or you have chosen a median reference deliberately and can say why."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e4e6599b25ef",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "da573bdc94b7",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "The result repeats across two consecutive years."
+        },
+        {
+          "_key": "6bd99005716f",
+          "_type": "span",
+          "marks": [],
+          "text": " A one-year movement is noise until it happens twice."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "bcc3164d7545",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ec3d99cb7166",
+          "_type": "span",
+          "marks": [],
+          "text": "If all five pass, the benchmark justifies a diagnostic study or a targeted retrofit. If any fail, go back to the data gaps rather than forward to a contractor. Then rank candidate projects by three things: the size of the gap against the reference, the cost of the diagnostic needed to confirm the cause, and the likelihood that a fix will close the gap. Owners of older low-rise stock face the same physics on a smaller scale, and SuperiorPRO's guide to "
+        },
+        {
+          "_key": "d3d9a80f5677",
+          "_type": "span",
+          "marks": [
+            "0151418c2666"
+          ],
+          "text": "improve older home energy efficiency"
+        },
+        {
+          "_key": "f0649ec9661b",
+          "_type": "span",
+          "marks": [],
+          "text": " covers the envelope basics that appear in small rental buildings too."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "0151418c2666",
+          "_type": "link",
+          "href": "https://superiorpro.com/blog/how-can-i-reduce-my-energy-bill-in-an-older-home/"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "53495c7cec23",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "427078adb28d",
+          "_type": "span",
+          "marks": [],
+          "text": "Where tenant-level data is the missing piece, submetering is often the answer. Submetering gives precise data on individual tenant utility usage, which supports fair billing and reduces disputes over charges, and it supplies the unit-level figures a whole-building benchmark can't see. Axis Meter Solutions offers a free consultation with a submetering specialist about your property, with no obligation, to work out whether that's the right fix for your building. Once a diagnostic confirms where the load sits, "
+        },
+        {
+          "_key": "a05f3936d950",
+          "_type": "span",
+          "marks": [
+            "371b7a068723"
+          ],
+          "text": "electricity consumption reduction"
+        },
+        {
+          "_key": "6e5b9a21364e",
+          "_type": "span",
+          "marks": [],
+          "text": " measures are usually cheaper than replacing equipment."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "371b7a068723",
+          "_type": "link",
+          "href": "https://www.axismeter.com/blog/electricity-consumption-reduction"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "83d40ea42e65",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "475865e707e8",
+          "_type": "span",
+          "marks": [],
+          "text": "The single action worth taking this month is simple: pull twelve months of bills for your worst-performing building and run the seven-step method on it. You'll either find money or find a data gap, and both are useful."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e8b75ab786df",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d66622e8d7f8",
+          "_type": "span",
+          "marks": [],
+          "text": "Axis Meter Solutions provides utility submetering for electricity, water, thermal and gas, plus common-area metering and leak and flood detection, so the unit-level data behind your benchmark is measured rather than estimated. If you're benchmarking a building where tenants hold the accounts and the totals don't add up, visit "
+        },
+        {
+          "_key": "4edd13a9668e",
+          "_type": "span",
+          "marks": [
+            "d9d82eceb736"
+          ],
+          "text": "Axis Meter Solutions"
+        },
+        {
+          "_key": "b4d0208f0917",
+          "_type": "span",
+          "marks": [],
+          "text": " to talk through a metering plan for your property."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "d9d82eceb736",
+          "_type": "link",
+          "href": "https://axismeter.com"
+        }
+      ],
+      "style": "normal"
+    }
+  ],
+  "category": "Insights",
+  "excerpt": "Energy benchmarking explained: learn the key metrics, a step-by-step method and how to use utility data to find savings in Canadian buildings.",
+  "featuredImageUrl": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/053db9b4-d3c3-4274-bb41-d486ea21fad1/energy-benchmarking-building-performance.jpg",
+  "noIndex": false,
+  "outrankId": "36a2998d-df8b-42ae-8b16-30b21548756c",
+  "publishedAt": "2026-12-18T09:03:03.275607+00:00",
+  "slug": {
+    "_type": "slug",
+    "current": "energy-benchmarking"
+  },
+  "source": "outrank",
+  "sourceHtml": "<p>The January utility statement lands on your desk and the total is higher than last year. You know the number. What you don&#39;t know is whether it&#39;s a bad number. Two buildings of identical size can post nearly the same bill and deserve completely different verdicts, and one of them might be performing well while the other burns money on a fan that runs all night.</p>\n<p>Energy benchmarking is how you find out which one you&#39;re looking at. It takes the bills you already pay, converts them into a figure that can be compared fairly, and sets that figure beside similar buildings and beside your own building&#39;s history. Here is the working version: what each metric means, how to produce a number you can defend, and where a score will mislead you if you treat it as an answer instead of a first question.</p>\n<h2>Table of Contents</h2>\n<ul>\n<li><a href=\"#what-energy-benchmarking-means-for-your-building\">What Energy Benchmarking Means for Your Building</a><ul>\n<li><a href=\"#what-benchmarking-measures-and-what-it-doesnt\">What Benchmarking Measures and What It Doesn&#39;t</a></li>\n</ul>\n</li>\n<li><a href=\"#the-metrics-that-matter-and-what-each-number-tells-you\">The Metrics That Matter and What Each Number Tells You</a><ul>\n<li><a href=\"#site-energy-and-source-energy-disagree-for-good-reason\">Site Energy and Source Energy Disagree for Good Reason</a></li>\n<li><a href=\"#normalizing-scoring-and-the-canadian-framework\">Normalizing, Scoring, and the Canadian Framework</a></li>\n</ul>\n</li>\n<li><a href=\"#benchmarking-when-tenants-hold-the-utility-accounts\">Benchmarking When Tenants Hold the Utility Accounts</a><ul>\n<li><a href=\"#the-three-gaps-to-close\">The Three Gaps to Close</a></li>\n<li><a href=\"#what-to-request-from-each-utility\">What to Request From Each Utility</a></li>\n</ul>\n</li>\n<li><a href=\"#how-to-benchmark-a-building-step-by-step\">How to Benchmark a Building Step by Step</a></li>\n<li><a href=\"#reading-scores-for-smaller-and-atypical-buildings\">Reading Scores for Smaller and Atypical Buildings</a></li>\n<li><a href=\"#ontario-examples-and-where-benchmarking-leads\">Ontario Examples and Where Benchmarking Leads</a><ul>\n<li><a href=\"#three-illustrative-cases-built-on-the-2024-medians\">Three Illustrative Cases Built on the 2024 Medians</a></li>\n</ul>\n</li>\n<li><a href=\"#confirm-your-benchmark-before-you-plan-upgrades\">Confirm Your Benchmark Before You Plan Upgrades</a></li>\n</ul>\n<p><a id=\"what-energy-benchmarking-means-for-your-building\"></a></p>\n<h2>What Energy Benchmarking Means for Your Building</h2>\n<p>Two six-storey rental buildings sit on the same street, built in the same decade, with the same number of suites. Nothing in the paperwork separates them except the bills. One costs noticeably more to run each heating season, and you can&#39;t tell whether the cause is a tired boiler, tenants who pay their own gas so the actual consumption never appears on your statements, or a winter that was markedly colder. Benchmarking exists to untangle exactly this kind of knot, and the tenant-held accounts in that list are a first warning: a score built on incomplete consumption data can make a healthy building look wasteful or a wasteful one look fine.</p>\n<p>The image below captures the idea: a single building held up against its peers, with the comparison doing the work.</p>\n<p><img src=\"https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/4eb7af21-7018-40e1-b94f-81c9f6e86b1a/energy-benchmarking-apartment-audit.jpg\" alt=\"A man stands between two apartment buildings holding a report card, representing energy benchmarking of residential properties.\"></p>\n<p><a id=\"what-benchmarking-measures-and-what-it-doesnt\"></a></p>\n<h3>What Benchmarking Measures and What It Doesn&#39;t</h3>\n<p><strong>Energy benchmarking</strong> is the practice of measuring a building&#39;s annual energy and water use, adjusting it for size and conditions, then comparing the result against a reference group and against the building&#39;s own past. The adjustment matters as much as the measurement. Without it, an older building with electric baseboard heat will always look worse than a newer one on a heat pump, and you&#39;ll draw the wrong conclusion.</p>\n<p>The scale of the sector is why this matters to anyone paying the bills. Natural Resources Canada&#39;s <a href=\"https://natural-resources.canada.ca/energy-efficiency/energy-star/building-energy-use-surveys\">building energy-use surveys</a> note that the commercial buildings sector expanded by 22% between 1990 and 2010 and consumed approximately 1,057 petajoules of energy annually, about 12% of Canada&#39;s total energy use. The same program records that an NRCan study in 2011 found only 38% of respondents practised energy benchmarking, while by 2021 16,400 Canadian buildings were having their energy use benchmarked through ENERGY STAR Portfolio Manager, covering 185 million square metres of floor space.</p>\n<blockquote>\n<p>A single mark tells a student nothing on its own. It means something beside the class average and beside last term&#39;s result.</p>\n</blockquote>\n<p>Your building&#39;s energy number behaves the same way. A benchmark is a measurement and comparison exercise. An <strong>energy audit</strong> is a physical investigation: someone walks the roof, tests the boiler, reads the controls and prices the fixes. Benchmarking tells you which building or which load deserves an audit. Audits tell you what to change. Owners who skip the first step often pay for the second on the wrong building, which is why the score should be read as a screening result rather than a diagnosis. A poor score tells you where to look. It cannot tell you what is broken, and in a building with atypical geometry, unusual operating hours or tenant-held meters, it may not even tell you the truth about where the problem sits.</p>\n<p>If your organisation has set a carbon target, the building baseline becomes input to a wider plan, and guidance such as <a href=\"https://esgconsulting.co.uk/services/net-zero-strategy\">credible UK net zero strategy</a> is useful for understanding how property-level consumption feeds that reporting.</p>\n<p>What you end up with is a starting number, a method you can repeat every year, and a shortlist of buildings or loads worth investigating first.</p>\n<p><a id=\"the-metrics-that-matter-and-what-each-number-tells-you\"></a></p>\n<h2>The Metrics That Matter and What Each Number Tells You</h2>\n<p>A benchmark produces a small family of figures, and each one answers a different question. Here they are together before the three that cause the most confusion get explained.</p>\n<table>\n<thead>\n<tr>\n<th>Metric</th>\n<th>What it measures</th>\n<th>Unit (Canada)</th>\n<th>Used for</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Site EUI</td>\n<td>Energy used at the building per unit of floor area</td>\n<td>kWh/m² per year</td>\n<td>Comparing one building&#39;s bills over time</td>\n</tr>\n<tr>\n<td>Source EUI</td>\n<td>Site energy plus losses at generation and transmission</td>\n<td>kWh/m² per year</td>\n<td>Comparing buildings with different fuel mixes</td>\n</tr>\n<tr>\n<td>Weather-normalized EUI</td>\n<td>Site EUI adjusted to typical heating and cooling degree days</td>\n<td>kWh/m² per year</td>\n<td>Tracking performance across different years</td>\n</tr>\n<tr>\n<td>GHG intensity</td>\n<td>Greenhouse-gas emissions per unit of floor area</td>\n<td>kgCO2e/m² per year</td>\n<td>Carbon reporting and target tracking</td>\n</tr>\n<tr>\n<td>Water use intensity</td>\n<td>Water used per unit of floor area</td>\n<td>L/m² per year</td>\n<td>Spotting leaks and water outliers</td>\n</tr>\n<tr>\n<td>ENERGY STAR score</td>\n<td>Percentile rank among comparable buildings</td>\n<td>1 to 100 (unitless)</td>\n<td>Screening; 75 or higher qualifies for certification</td>\n</tr>\n</tbody></table>\n<p><a id=\"site-energy-and-source-energy-disagree-for-good-reason\"></a></p>\n<h3>Site Energy and Source Energy Disagree for Good Reason</h3>\n<p><strong>EUI</strong>, or energy use intensity, is annual energy divided by floor area, usually gross floor area. <strong>Site EUI</strong> counts only what crosses your meter. <strong>Source EUI</strong> adds the losses burned off at a generating station and shed along a transmission line, which never appear on your bill but are real energy nonetheless.</p>\n<p>That distinction changes rankings. An electrically heated building looks efficient on site energy and less impressive on source energy, while a gas-heated neighbour moves the other way. Compare like with like, or you&#39;ll argue about the fuel mix instead of the performance.</p>\n<p><a id=\"normalizing-scoring-and-the-canadian-framework\"></a></p>\n<h3>Normalizing, Scoring, and the Canadian Framework</h3>\n<p><strong>Weather normalization</strong> adjusts your EUI to what a typical year would have produced, using heating and cooling degree days. Without it, a cold winter reads as operational failure and a mild one reads as a successful retrofit. Normalization removes the weather, not the behaviour, so run hours, occupancy and vacancy still sit in the number.</p>\n<p>Canada&#39;s national framework reached a useful milestone in 2013, when Natural Resources Canada launched the <a href=\"https://natural-resources.canada.ca/energy-efficiency/energy-star/energy-benchmarking-energy-starr-portfolio-managerr\">Canadian adaptation of ENERGY STAR Portfolio Manager</a>. The platform was customized with a bilingual interface, Canadian weather data, Canadian postal codes, metric units and performance scores based on Canadian building data. The ENERGY STAR score ranges from 1 to 100 and ranks an eligible building against comparable Canadian properties, with 75 or higher qualifying a building to apply for certification. The underlying benchmarks use Statistics Canada&#39;s Survey of Commercial and Institutional Energy Use, so climate, building type, operating conditions and regional patterns are already in the comparison.</p>\n<p>Watch the units before you compare anything. Portfolio Manager works in metric, some provincial datasets publish per square foot, and a figure copied from the wrong column makes a perfectly good building look terrible.</p>\n<blockquote>\n<p><strong>Practical rule:</strong> Choose one intensity metric for year-over-year tracking, and use the 1 to 100 score only as a screening signal that tells you where to look first.</p>\n</blockquote>\n<p>Greenhouse-gas intensity is the figure that travels furthest, since carbon targets, lender questionnaires and disclosure requests all draw on it. If you&#39;re assembling that material, this overview of <a href=\"https://www.axismeter.com/blog/esg-reporting\">ESG reporting</a> explains how building-level data fits into it.</p>\n<p><a id=\"benchmarking-when-tenants-hold-the-utility-accounts\"></a></p>\n<h2>Benchmarking When Tenants Hold the Utility Accounts</h2>\n<p>The most common reason a benchmark stalls isn&#39;t laziness. It&#39;s that the owner doesn&#39;t hold the accounts. In plenty of multifamily, mixed-use and condominium buildings, residents are billed directly, meters sit in tenants&#39; names, and the owner sees only the corridor lights, the elevators and the make-up air unit. Benchmarking, however, needs whole-building consumption across every relevant fuel.</p>\n<p>The instinct is to go and collect unit-by-unit history from every resident. That instinct is wrong twice over: it runs straight into privacy expectations, and it&#39;s operationally fragile, because accounts change hands, suites sit vacant and people move mid-winter.</p>\n<p>Canadian guidance identifies incomplete tenant-consumption data as a major barrier for multi-tenant and multifamily properties, and it recommends aggregated monthly data at the building level while explicitly avoiding disclosure of individual tenant consumption, as set out in <a href=\"https://natural-resources.canada.ca/energy-efficiency/energy-star/guidance-utilities-providing-whole-building-energy-data-enable-benchmarking-energy-starr-portfolio-managerr\">Natural Resources Canada&#39;s guidance on utilities providing whole-building energy data</a>. The practical work is aggregation and reconciliation, not surveillance.</p>\n<blockquote>\n<p>Whole-building benchmarking is possible without exposing a single resident&#39;s usage. The job is data governance, not data collection from tenants.</p>\n</blockquote>\n<p><a id=\"the-three-gaps-to-close\"></a></p>\n<h3>The Three Gaps to Close</h3>\n<ul>\n<li><strong>Missing accounts.</strong> Some units have never been enrolled, some were closed between tenants, and some meters belong to a commercial tenant whose utility contract you&#39;ve never seen.</li>\n<li><strong>Vacancy and move-in periods.</strong> An empty suite in February still gets heated, but a vacant-account gap in the dataset reads as zero consumption and drags your intensity down.</li>\n<li><strong>Common-area loads.</strong> Corridor lighting, parking ventilation, elevators, laundry and domestic hot water often sit on the owner&#39;s own meter and must be separated before you can see what&#39;s driving the number.</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>Building type</th>\n<th>Loads to separate</th>\n<th>Common data gap</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Low-rise rental (under four storeys)</td>\n<td>Common-area electricity and water</td>\n<td>Tenant bills held by residents, not the owner</td>\n</tr>\n<tr>\n<td>Mid- or high-rise multifamily</td>\n<td>Common areas, parking ventilation, domestic hot water</td>\n<td>Vacant suites and move-in periods</td>\n</tr>\n<tr>\n<td>Mixed-use with retail</td>\n<td>Retail tenant loads, residential suites, shared heating</td>\n<td>Retail accounts billed separately</td>\n</tr>\n<tr>\n<td>Condominium or strata</td>\n<td>Shared plant, amenities, residential units</td>\n<td>Unit meters owned by individual owners</td>\n</tr>\n<tr>\n<td>Student or affordable housing</td>\n<td>Common areas and shared heating</td>\n<td>Seasonal occupancy gaps</td>\n</tr>\n</tbody></table>\n<p><a id=\"what-to-request-from-each-utility\"></a></p>\n<h3>What to Request From Each Utility</h3>\n<p>Ask for <strong>twelve consecutive months of whole-building totals for every fuel</strong>, not a single annual summary, because monthly data is where vacancies and spikes become visible. Ask for the <strong>account list</strong> alongside the totals so you can count meters against suites and spot a missing unit. Record the <strong>billing period start and end dates</strong> for every read, since a 28-day cycle and a 35-day cycle should not both be treated as a month. Flag any <strong>estimated reads</strong>, and request the <strong>common-area meters separately</strong> so shared loads don&#39;t blur into tenant consumption.</p>\n<p>Once those records are flowing, a rolling <a href=\"https://www.axismeter.com/blog/energy-monitoring\">energy monitoring</a> routine keeps the picture current between annual reports, so a February anomaly surfaces in March rather than next summer. When the diagnosis eventually points at the envelope rather than operations, <a href=\"https://equityvinyl.com/689/apartment-building-window-replacement/\">Equity Building Materials on apartment retrofits</a> explains what that work involves and what it should address.</p>\n<p><a id=\"how-to-benchmark-a-building-step-by-step\"></a></p>\n<h2>How to Benchmark a Building Step by Step</h2>\n<p>The sequence below produces a benchmark you can take to a budget meeting. Follow the numbered steps even if your utility data is messy, because the messiness gets exposed at the end rather than hidden in the middle.</p>\n<p><img src=\"https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/620eb7e4-c900-4369-ac1c-69e2b85b55fa/energy-benchmarking-process-guide.jpg\" alt=\"A step-by-step infographic illustrating the process of benchmarking building energy usage and performance.\"></p>\n<ol>\n<li><strong>Collect twelve full months of utility data.</strong> Pull electricity, gas, water and thermal bills for every meter, noting the billing period for each and how many meters each bill covers. <em>Common error:</em> accepting an eleven-month year because one bill never arrived, which inflates intensity.</li>\n<li><strong>Confirm every fuel is present and convert to common units.</strong> Gas arrives in cubic metres or gigajoules, electricity in kilowatt-hours, and floor area in square metres or square feet. <em>Common error:</em> mixing units mid-calculation and publishing a figure that&#39;s wrong by a factor of ten.</li>\n<li><strong>Calculate site EUI and sanity-check it.</strong> Divide total annual energy by gross floor area, then compare that figure against your own bill totals and against last year. <em>Common error:</em> using rentable rather than gross floor area, which makes the building look better than it is.</li>\n<li><strong>Weather-normalize.</strong> Compare the year&#39;s heating and cooling degree days with the long-term average and adjust the EUI accordingly. <em>Common error:</em> normalizing only the gas and leaving electric heating untouched in an electrically heated building.</li>\n<li><strong>Separate tenant, common-area and non-residential loads.</strong> You can&#39;t trace an outlier to a cooktop, a parking fan or a retail unit until the loads are split. <em>Common error:</em> lumping retail or amenity space into the residential total and then wondering why the number won&#39;t fall.</li>\n<li><strong>Enter the whole-building totals in Portfolio Manager or an equivalent tool.</strong> Record the score, the percentile, and any data-quality warnings the platform raises rather than just the headline figure. <em>Common error:</em> ignoring the tool&#39;s warnings about incomplete periods or missing fuel types.</li>\n<li><strong>Repeat annually with the same method.</strong> The trend carries the information; a single year carries an anecdote. <em>Common error:</em> switching tools or boundaries between years and breaking the comparison without realising it.</li>\n</ol>\n<p>A valid benchmark has three marks: every fuel and billing period is complete, the method is documented well enough that a colleague could reproduce it, and the baseline can be rerun next year without renegotiating what counts. If you prefer to see the process demonstrated, this short walkthrough covers the same sequence of collection, normalization and comparison.</p>\n<iframe width=\"100%\" style=\"aspect-ratio: 16 / 9;\" src=\"https://www.youtube.com/embed/8IHLIVk3BM4\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" allowfullscreen></iframe>\n\n<p><a id=\"reading-scores-for-smaller-and-atypical-buildings\"></a></p>\n<h2>Reading Scores for Smaller and Atypical Buildings</h2>\n<p>A three-storey walk-up with a side entrance and separately metered suites can use less energy than the tower next door and still come back with no score. The peer group behind that score was built for a different kind of building. Wide coverage is not the same thing as a fair comparison.</p>\n<p>Canada now has national benchmarking based on actual Canadian commercial and institutional energy data, including median site and source energy-use intensities for more than 80 building types, as described in <a href=\"https://natural-resources.canada.ca/energy-efficiency/energy-star/buildings/natural-resources-canada-s-national-building-energy-benchmarking-initiative\">Natural Resources Canada&#39;s national building energy benchmarking initiative</a>. That catalogue is wide. A percentile still only ranks a building against others the model was built to compare.</p>\n<p>Portfolio Manager&#39;s multifamily score applies only to qualifying commercial housing with a common entrance, interior access and multiple residential units. Properties outside those criteria may need submetering, and they are excluded from certification applications. That leaves a large share of Canadian stock without a score: low-rise walk-ups, student residences, small condominium buildings, mixed-use assets and affordable housing. An atypical shape, a mixed use, or tenant-held utility accounts can pull the same trick. The figure looks precise while the comparison underneath it is incomplete.</p>\n<blockquote>\n<p><strong>When no score appears:</strong> Treat it as a data situation, not a failure. Compare a weather-normalized, area-normalized EUI against provincial or national medians instead.</p>\n</blockquote>\n<p>Where a building type has no published medians for your region, Natural Resources Canada publishes <a href=\"https://natural-resources.canada.ca/energy-efficiency/energy-star/energy-benchmarking-data-snapshots\">benchmarking data snapshots</a> by province, territory, municipality and building type. NRCan cautions that buildings registered in Portfolio Manager are not a randomly selected sample and should not automatically be treated as statistically representative. Use those distributions for patterns and screening, not as proof that a building is efficient.</p>\n<table>\n<thead>\n<tr>\n<th>Score or result</th>\n<th>What it signals</th>\n<th>Next check before spending</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>75 or higher</td>\n<td>Ranks better than about three-quarters of comparable buildings and is eligible to apply for ENERGY STAR certification</td>\n<td>Confirm all fuels and billing periods are complete</td>\n</tr>\n<tr>\n<td>50 to 74</td>\n<td>Above the median but below the certification threshold</td>\n<td>Check whether vacancy or occupancy change explains the gap</td>\n</tr>\n<tr>\n<td>1 to 49</td>\n<td>Below the median against comparable buildings</td>\n<td>Normalize for weather and heating type, then separate common-area and retail loads</td>\n</tr>\n<tr>\n<td>No score available</td>\n<td>Building falls outside the multifamily or commercial peer group</td>\n<td>Compare normalized EUI with provincial or national medians instead</td>\n</tr>\n</tbody></table>\n<p>A score works like a smoke alarm. It says something may be off. It does not name the room, the fuel, or whether the cause is the equipment or the way the building is occupied.</p>\n<p>The working approach is benchmark plus diagnosis. Use the score, or the missing score, as a screening signal, then look underneath it before you price a retrofit. A low-rise walk-up with electric baseboard heat and three vacant suites will post a high intensity with entirely sound equipment. A strong energy rank can still sit beside a leaking toilet, an uncontrolled peak, or a water bill nobody has questioned. When tenants hold their own utility accounts, the bill the owner sees can omit the largest loads, so the intensity looks tidy while the building as a whole is not. A low score is not proof of operational failure, and a high score does not show that water, peak demand or leak risk is under control.</p>\n<p><a id=\"ontario-examples-and-where-benchmarking-leads\"></a></p>\n<h2>Ontario Examples and Where Benchmarking Leads</h2>\n<p>Ontario makes the exercise concrete because it publishes the numbers. The province&#39;s <a href=\"https://data.ontario.ca/dataset/energy-and-water-usage-of-large-buildings-in-ontario\">Energy and Water Usage of Large Buildings dataset</a> covers buildings larger than 50,000 square feet for the 2024 reporting year and reports energy-use intensity, water-use intensity and greenhouse-gas-emissions intensity. The reference points are published too: in 2024, the median weather-normalized site-energy intensity was 20.9 ekWh per square foot for large Ontario office buildings and 20.4 ekWh per square foot for multi-unit residential buildings, according to an <a href=\"https://thenextlevelconsulting.ca/ontario-building-energy-benchmarks/\">analysis of Ontario&#39;s 2024 benchmarking dataset</a>.</p>\n<p><img src=\"https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/44ca2246-48d3-4488-bf65-c37630e43645/energy-benchmarking-ontario-data.jpg\" alt=\"An infographic showing Ontario&#39;s 2024 energy and water benchmarking requirements and the benefits of tracking building performance.\"></p>\n<p>The national data collection behind these comparisons, <a href=\"https://www23.statcan.gc.ca/imdb/p2sv.pl?Function=getSurvey&Id=1544691\">Statistics Canada&#39;s 2024 Survey of Commercial and Institutional Energy Use</a>, collects building-level information on energy demand, energy consumption and building characteristics with a 2024 reference year.</p>\n<p><a id=\"three-illustrative-cases-built-on-the-2024-medians\"></a></p>\n<h3>Three Illustrative Cases Built on the 2024 Medians</h3>\n<p>Read the cases below as a demonstration of method. Each one starts with the same screening step, comparing the building&#39;s intensity against the published median, and each one ends somewhere different. That spread is the point. A median comparison works like a smoke detector: it tells you something in the building deserves attention, and it says nothing about what that something is. The diagnostic work after the screening is what converts a number into a decision.</p>\n<p><strong>A 60,000 square foot multi-unit residential building</strong> reports a weather-normalized site EUI above the 20.4 ekWh per square foot median. The separated data shows the excess sits in common-area electricity overnight, which points to corridor and garage lighting plus a ventilation fan running continuously. The decision is a lighting and ventilation review, and the data that supports it is separated common-area bills with equipment run hours. The building itself is fine; the schedule isn&#39;t. An owner who skipped the separation step here would have priced a boiler or envelope upgrade when the actual fix was a timer and a lighting audit, spending capital against a problem that lives on the operations side.</p>\n<p><strong>A mixed-use building</strong> with ground-floor retail initially shows a score well below expectation. Once the retail meters are pulled out of the residential total, the remaining figure lands close to the residential median. The decision is about leases and metering, not equipment, and it needs retail tenant meter records to confirm who is paying for what. This is the tenant-account trap in its most common form: the score was misleading because the building was never really one building in the data. Retail loads, residential loads and sometimes utility accounts held by tenants themselves get blended into a single intensity figure, and the blended figure describes no real building at all.</p>\n<p><strong>A rental building</strong> shows water intensity spiking in a single quarter while energy stays flat. A quarterly jump with no occupancy change is a plumbing signal, so the decision is a leak investigation rather than a retrofit, supported by monthly water bills with suite-level usage or vacancy notes. Screening catches this only because water is benchmarked alongside energy. Owners who track energy intensity alone would never see it.</p>\n<table>\n<thead>\n<tr>\n<th>Example</th>\n<th>Benchmark signal</th>\n<th>Decision</th>\n<th>Data needed</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>60,000 sq ft multi-unit building</td>\n<td>Intensity above the 20.4 ekWh per sq ft residential median, driven by a large common-area electric load</td>\n<td>Lighting or ventilation review</td>\n<td>Separated common-area electricity bills and equipment run hours</td>\n</tr>\n<tr>\n<td>Mixed-use building</td>\n<td>Score drops once retail loads are separated</td>\n<td>Lease or metering change</td>\n<td>Retail tenant meter and billing records</td>\n</tr>\n<tr>\n<td>Rental building</td>\n<td>Water intensity spikes in one quarter</td>\n<td>Leak investigation</td>\n<td>Monthly water bills and vacancy or suite-level usage notes</td>\n</tr>\n</tbody></table>\n<blockquote>\n<p><strong>Where the money usually is:</strong> in a multifamily building, the gap between a poor result and a fair one sits more often in common-area electricity and ventilation run hours than in the boiler.</p>\n</blockquote>\n<p>The three decisions need different evidence. A lighting review needs schedules and separated common-area consumption. A metering change needs an account-by-account map of who buys what, including any accounts tenants hold in their own names, because those kilowatt-hours never appear in the owner&#39;s data unless someone goes looking for them. A leak investigation needs water data granular enough to see a quarter move. Notice what the benchmark contributed in each case: it ranked the building, flagged the anomaly and justified spending diagnostic time. It did not diagnose anything. The work that changed the outcome happened after the score, in the meter records, the lease terms and the monthly bills.</p>\n<p><a id=\"confirm-your-benchmark-before-you-plan-upgrades\"></a></p>\n<h2>Confirm Your Benchmark Before You Plan Upgrades</h2>\n<p>Five checks decide whether your number is ready to spend against. Run all five before you commission a study or approve a retrofit.</p>\n<ol>\n<li><strong>Every fuel and billing period is complete.</strong> Twelve months for every meter, no gaps, estimated reads noted.</li>\n<li><strong>Weather normalization is applied</strong> against the long-term heating and cooling degree-day average, not against last year alone.</li>\n<li><strong>Common-area and non-residential loads are separated</strong> from tenant loads, so an outlier can be traced to a source.</li>\n<li><strong>The building is in the right peer group</strong>, or you have chosen a median reference deliberately and can say why.</li>\n<li><strong>The result repeats across two consecutive years.</strong> A one-year movement is noise until it happens twice.</li>\n</ol>\n<p>If all five pass, the benchmark justifies a diagnostic study or a targeted retrofit. If any fail, go back to the data gaps rather than forward to a contractor. Then rank candidate projects by three things: the size of the gap against the reference, the cost of the diagnostic needed to confirm the cause, and the likelihood that a fix will close the gap. Owners of older low-rise stock face the same physics on a smaller scale, and SuperiorPRO&#39;s guide to <a href=\"https://superiorpro.com/blog/how-can-i-reduce-my-energy-bill-in-an-older-home/\">improve older home energy efficiency</a> covers the envelope basics that appear in small rental buildings too.</p>\n<p>Where tenant-level data is the missing piece, submetering is often the answer. Submetering gives precise data on individual tenant utility usage, which supports fair billing and reduces disputes over charges, and it supplies the unit-level figures a whole-building benchmark can&#39;t see. Axis Meter Solutions offers a free consultation with a submetering specialist about your property, with no obligation, to work out whether that&#39;s the right fix for your building. Once a diagnostic confirms where the load sits, <a href=\"https://www.axismeter.com/blog/electricity-consumption-reduction\">electricity consumption reduction</a> measures are usually cheaper than replacing equipment.</p>\n<p>The single action worth taking this month is simple: pull twelve months of bills for your worst-performing building and run the seven-step method on it. You&#39;ll either find money or find a data gap, and both are useful.</p>\n<hr>\n<p>Axis Meter Solutions provides utility submetering for electricity, water, thermal and gas, plus common-area metering and leak and flood detection, so the unit-level data behind your benchmark is measured rather than estimated. If you&#39;re benchmarking a building where tenants hold the accounts and the totals don&#39;t add up, visit <a href=\"https://axismeter.com\">Axis Meter Solutions</a> to talk through a metering plan for your property.</p>",
+  "tags": [
+    "energy benchmarking",
+    "building energy use",
+    "EUI calculation",
+    "ENERGY STAR score",
+    "utility data analysis"
+  ],
+  "title": "Energy Benchmarking: How to Measure Building Performance",
+  "updatedAt": "2026-12-18T09:03:07.245Z"
+}
