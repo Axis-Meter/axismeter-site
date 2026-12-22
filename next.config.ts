@@ -3,6 +3,9 @@ import { retiredPostRedirects } from "./src/data/retired-posts";
 
 const nextConfig: NextConfig = {
   outputFileTracingRoot: process.cwd(),
+  // `jsdom` loads ES modules with `require`, which fails on Vercel. Next leaves it
+  // external by default; bundling it avoids that.
+  transpilePackages: ["jsdom"],
   images: {
     remotePatterns: [
       {

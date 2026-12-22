@@ -174,11 +174,11 @@ export async function POST(request: NextRequest) {
     for (const document of documents) transaction.createOrReplace(document);
     await transaction.commit();
 
-    revalidateTag(SANITY_BLOG_CACHE_TAG);
+    revalidateTag(SANITY_BLOG_CACHE_TAG, { expire: 0 });
     revalidatePath("/blog");
     revalidatePath("/sitemap.xml");
     for (const document of documents) {
-      revalidateTag(`${SANITY_BLOG_CACHE_TAG}:${document.slug.current}`);
+      revalidateTag(`${SANITY_BLOG_CACHE_TAG}:${document.slug.current}`, { expire: 0 });
       revalidatePath(`/blog/${document.slug.current}`);
     }
 

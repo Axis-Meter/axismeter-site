@@ -1,7 +1,7 @@
 // Blog slugs retired on 2026-08-20. Search Console had been declining to index
 // every one of them for months (duplicate intent or off-topic 2024 posts).
 //
-// Shared by next.config.ts (301s), src/middleware.ts (410s) and src/lib/blog.ts
+// Shared by next.config.ts (301s), src/proxy.ts (410s) and src/lib/blog.ts
 // (drops them from the blog index and sitemap even if a Sanity document with the
 // slug still exists). To retire another post, add it here and nothing else.
 

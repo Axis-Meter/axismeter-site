@@ -601,6 +601,8 @@ export function PaySlipsClient() {
       const stored = window.localStorage.getItem(STORAGE_KEY);
       if (stored) {
         const parsed = JSON.parse(stored) as PayrollData;
+        // Saved data only exists in the browser, so it is read after hydration.
+        // eslint-disable-next-line react-hooks/set-state-in-effect
         if (parsed.version === 1 && parsed.months?.length) setData(parsed);
       }
       setSaveState("saved");
@@ -620,6 +622,7 @@ export function PaySlipsClient() {
 
   useEffect(() => {
     if (!hydrated) return;
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setSaveState("saving");
     const timeout = window.setTimeout(() => {
       try {
