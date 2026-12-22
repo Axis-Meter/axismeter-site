@@ -48,6 +48,28 @@ Sanity's major version. Sanity uses ZIP creation and UUID v4 APIs that remain
 compatible with these versions. Remove these overrides when the parent packages
 accept patched releases themselves; do not downgrade to their vulnerable ranges.
 
+More overrides that force a version outside the parent's declared range:
+
+- `@sanity/export` 7 replaces `tar` with `modern-tar`. Do not override `tar` to 8
+  instead: its `Pack` is no longer a pipeable stream, so `sanity dataset export`
+  crashes. Needs Node 22.12 or newer.
+- `node-html-parser` 9 brings in patched `css-what`. Sanity only uses it to add the
+  import map to the studio HTML.
+- Do not override `parse5` to 8 under `jsdom` 26. It is ESM only and `jsdom` loads it
+  with `require`, which fails on Vercel and takes down the Outrank webhook and
+  `/studio`. `html-to-portable-text.ts` guards against the `parse5` 7 surrogate crash.
+- `postcss` is scoped to `next`, the only package that pins an old version. A
+  top-level `$postcss` override makes npm fail to re-resolve the lockfile.
+
+Before merging dependency changes, also run the production build without `require` of
+ES modules, which matches how the webhook failed on Vercel. An unauthenticated POST to
+`/api/outrank/webhook` should return 401. This does not cover `/studio`, which is served
+prebuilt locally, so check that page on the Vercel preview.
+
+```bash
+NODE_OPTIONS=--no-experimental-require-module npm run start
+```
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:

@@ -61,7 +61,9 @@ const compiledSchema = Schema.compile({
 const blockContentType = compiledSchema.get("blockContent");
 
 export function htmlToPortableText(html: string): SanityBodyBlock[] {
+  // parse5 7 throws on consecutive lone surrogates (GHSA-wp8c-jm64-5g84).
   const normalizedHtml = html
+    .toWellFormed()
     .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, "")
     .replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, "")
     .replace(/<h1(\s|>)/gi, "<h2$1")
