@@ -39,7 +39,7 @@ Permanent redirects keep whatever residual signal those URLs carry.
 
 ## Technical changes
 
-- `src/data/retired-posts.ts` is the single list. `next.config.ts` generates one-hop permanent redirects for both `/blog/<slug>` and `/post/<slug>`; `src/middleware.ts` returns 410 for the gone slugs; `src/lib/blog.ts` drops every retired slug from the blog index, article route and sitemap regardless of content source.
+- `src/data/retired-posts.ts` is the single list. `next.config.ts` generates one-hop permanent redirects for both `/blog/<slug>` and `/post/<slug>`; `src/proxy.ts` returns 410 for the gone slugs; `src/lib/blog.ts` drops every retired slug from the blog index, article route and sitemap regardless of content source.
 - Static copies under `src/data/blog-content/` and their images were deleted, and `src/data/blogPosts.ts` no longer lists them.
 - Sanity still holds published documents for all 16. Run `scripts/retire-sanity-posts.mjs` with an Editor token to delete them; the nightly backup then drops their JSON files.
 

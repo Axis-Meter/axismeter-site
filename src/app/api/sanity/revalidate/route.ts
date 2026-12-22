@@ -23,12 +23,12 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ revalidated: false });
   }
 
-  revalidateTag(SANITY_BLOG_CACHE_TAG);
+  revalidateTag(SANITY_BLOG_CACHE_TAG, { expire: 0 });
   revalidatePath("/blog");
   revalidatePath("/sitemap.xml");
 
   if (body.slug) {
-    revalidateTag(`${SANITY_BLOG_CACHE_TAG}:${body.slug}`);
+    revalidateTag(`${SANITY_BLOG_CACHE_TAG}:${body.slug}`, { expire: 0 });
     revalidatePath(`/blog/${body.slug}`);
   }
 
