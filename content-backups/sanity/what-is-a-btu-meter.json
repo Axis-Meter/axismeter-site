@@ -1,0 +1,2606 @@
+{
+  "_createdAt": "2026-12-23T06:48:18Z",
+  "_id": "outrank-a8cf6610-3b3f-445a-8501-d159c4420556",
+  "_rev": "rrimNiVcixHc9ncyHJz8aq",
+  "_type": "blogPost",
+  "_updatedAt": "2026-12-23T06:48:18Z",
+  "author": "Axis Meter Solutions",
+  "body": [
+    {
+      "_key": "7f4115ae93d9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3a74fe454860",
+          "_type": "span",
+          "marks": [],
+          "text": "Who gets to put a heat reading on a tenant's bill, and which display number counts?"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b477c4ba68dd",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d4b3fab44cfc",
+          "_type": "span",
+          "marks": [],
+          "text": "A BTU meter measures the heat carried by a circulating liquid. It combines flow rate with the temperature difference between the supply and return pipes, then keeps a running total of energy delivered or removed. Used for tenant billing, that meter has to meet the legal metering and approval requirements where the building sits. The name on the face does not make the charge legitimate by itself."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d1cffc053b78",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1f2069ee4130",
+          "_type": "span",
+          "marks": [],
+          "text": "Short definitions stop once they say the device reads heat. They skip who may bill from the reading, which figure is the legal quantity, and what happens when the meter shows kilowatt-hours while the lease talks in BTUs. The energy can match and the unit labels still disagree."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f93a6af3e41d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a3251908fe36",
+          "_type": "span",
+          "marks": [],
+          "text": "An owner with a bulk gas bill already knows roughly what the building burned. That bill cannot say how much heat reached a particular loop, suite, or tenant. The meter exists to answer that question, and the answer carries money with it."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5321e2299dec",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c4adb847bf1d",
+          "_type": "span",
+          "marks": [],
+          "text": "Table of Contents"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "1dc63652d41f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "50cba2465893",
+          "_type": "span",
+          "marks": [
+            "841b1f044e94"
+          ],
+          "text": "What a BTU Meter Measures in Plain Terms"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "841b1f044e94",
+          "_type": "link",
+          "href": "#what-a-btu-meter-measures-in-plain-terms"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "d153862c2969",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c4a741f29a21",
+          "_type": "span",
+          "marks": [
+            "2be6460528d4"
+          ],
+          "text": "How the Calculation Turns Flow and Temperature into Energy"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "2be6460528d4",
+          "_type": "link",
+          "href": "#how-the-calculation-turns-flow-and-temperature-into-energy"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "7d3d4862a78e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "37d36fb9d4fd",
+          "_type": "span",
+          "marks": [
+            "6f75fc2c69de"
+          ],
+          "text": "BTU Meter Compared with Related Meters"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "6f75fc2c69de",
+          "_type": "link",
+          "href": "#btu-meter-compared-with-related-meters"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "c5e125c380ad",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a77367466d3c",
+          "_type": "span",
+          "marks": [
+            "abe6073a0894"
+          ],
+          "text": "Where BTU Meters Sit in Multi-Unit Buildings"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "abe6073a0894",
+          "_type": "link",
+          "href": "#where-btu-meters-sit-in-multi-unit-buildings"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "985683801728",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "155cb7b2644b",
+          "_type": "span",
+          "marks": [
+            "f26dfd595396"
+          ],
+          "text": "When placement decides who pays"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "f26dfd595396",
+          "_type": "link",
+          "href": "#when-placement-decides-who-pays"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "1967d32c9404",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0be20df47c01",
+          "_type": "span",
+          "marks": [
+            "6155d721c61e"
+          ],
+          "text": "Where a liquid meter can't help"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "6155d721c61e",
+          "_type": "link",
+          "href": "#where-a-liquid-meter-cant-help"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "301539ca2b50",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a2c204eac8cc",
+          "_type": "span",
+          "marks": [
+            "1a103a34bacd"
+          ],
+          "text": "Approval, Accuracy and Reporting Checks"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "1a103a34bacd",
+          "_type": "link",
+          "href": "#approval-accuracy-and-reporting-checks"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "57b20048f902",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "23de3628ca9b",
+          "_type": "span",
+          "marks": [
+            "7ee1b870f19d"
+          ],
+          "text": "Three questions to ask before you sign"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "7ee1b870f19d",
+          "_type": "link",
+          "href": "#three-questions-to-ask-before-you-sign"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "538951496a03",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7477adc7abcb",
+          "_type": "span",
+          "marks": [
+            "3d0324b2eed3"
+          ],
+          "text": "Where the readings go after billing"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "3d0324b2eed3",
+          "_type": "link",
+          "href": "#where-the-readings-go-after-billing"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "c1be0861b60e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1c9a1ccb29f6",
+          "_type": "span",
+          "marks": [
+            "6ee56840daa2"
+          ],
+          "text": "Confirm a BTU Meter Fits Your Building Before You Commit"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "6ee56840daa2",
+          "_type": "link",
+          "href": "#confirm-a-btu-meter-fits-your-building-before-you-commit"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "be449c676b22",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "22a76ca21802",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "06c2a3534173",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c3777c884868",
+          "_type": "span",
+          "marks": [],
+          "text": "What a BTU Meter Measures in Plain Terms"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "713efc750370",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f63edd11b729",
+          "_type": "span",
+          "marks": [],
+          "text": "Physically, the thing is three pieces of hardware and a calculator. A flow sensor sits on the pipe, two temperature sensors sit on the supply and return lines, and the calculator combines those signals into an energy total. It measures heat transferred through a heating or cooling circuit, not fuel volume or electricity consumed, and it can report that heat in BTU, kilowatt-hours, megawatt-hours or gigajoules ("
+        },
+        {
+          "_key": "e35fc008dc08",
+          "_type": "span",
+          "marks": [
+            "71f8e13bb75b"
+          ],
+          "text": "Measurement Canada, Bulletin T-1"
+        },
+        {
+          "_key": "0bfaab7e696e",
+          "_type": "span",
+          "marks": [],
+          "text": ")."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "71f8e13bb75b",
+          "_type": "link",
+          "href": "https://ised-isde.canada.ca/site/measurement-canada/en/laws-and-requirements/bulletin-t-1-approval-thermal-energy-meters"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "7becdc76d38a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "beeb5a40a91a",
+          "_type": "span",
+          "marks": [],
+          "text": "The quickest way to grasp it is to compare it with a water meter. A water meter counts litres, nothing more than volume passing a point. A BTU meter counts heat. It can't do that from flow alone, because 100 litres of lukewarm water carries far less energy than 100 litres of hot water, so it needs a second and third reading, the temperature on each side of the loop, and multiplies flow against the difference."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "544a049b680a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8fea1fb46357",
+          "_type": "span",
+          "marks": [],
+          "text": "The parts that feed the number are easier to picture side by side."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a6f3f6e3d40c",
+      "_type": "externalImage",
+      "alt": "A diagram illustrating how a BTU meter measures thermal energy in a heating or cooling system.",
+      "url": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/dc46738b-6921-46d9-aeca-cd4b8589d2a5/what-is-a-btu-meter-btu-meter.jpg"
+    },
+    {
+      "_key": "03de211273f0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d809bc81b068",
+          "_type": "span",
+          "marks": [],
+          "text": "A temperature gauge tells you how hot the pipe is at one point. A gas meter tells you how much fuel the boiler burned. Neither answers how much heat crossed a particular boundary, and that boundary is the whole point in a shared building. The same flow-and-difference logic works on a chilled-water loop, where 7 °C supply water returning at 13 °C is delivering measurable cooling."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2f48a0a1c5c2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e5087e92f554",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "The line worth carrying away:"
+        },
+        {
+          "_key": "a3b336d1f85a",
+          "_type": "span",
+          "marks": [],
+          "text": " flow and temperature difference go in, a running energy total comes out."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "3482d456e297",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8e01e4e87bce",
+          "_type": "span",
+          "marks": [],
+          "text": "Whether a building has anything to meter depends on its distribution as well. A central hydronic system hands a meter a pipe to sit on. Where suites instead run self-contained cooling units, it's worth taking time to "
+        },
+        {
+          "_key": "989b2ee3f6fb",
+          "_type": "span",
+          "marks": [
+            "155a31386bb1"
+          ],
+          "text": "browse single-room ductless cooling options"
+        },
+        {
+          "_key": "dfe4e0fd0734",
+          "_type": "span",
+          "marks": [],
+          "text": " before assuming a central thermal meter is even available."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "155a31386bb1",
+          "_type": "link",
+          "href": "https://minisplitreviews.com/mini-split-ac-unit/"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "1b57006c0a66",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d2089dd7d200",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ff0a5b82a4de",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e15d69830658",
+          "_type": "span",
+          "marks": [],
+          "text": "How the Calculation Turns Flow and Temperature into Energy"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "ef05f8759762",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "89cfa8eb2b87",
+          "_type": "span",
+          "marks": [],
+          "text": "The arithmetic behind the display is short enough to sketch on the back of a mechanical drawing, and once you've done it once the number on the screen stops looking arbitrary."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1e5a52b72410",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8c9d387bd572",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Measure flow."
+        },
+        {
+          "_key": "4959635e456d",
+          "_type": "span",
+          "marks": [],
+          "text": " The flow sensor reports how much liquid passes a point every minute, as volume or mass depending on the meter."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3cb56b2aff3c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "261e44e5f2a0",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Measure both temperatures."
+        },
+        {
+          "_key": "a633fe60f06a",
+          "_type": "span",
+          "marks": [],
+          "text": " One sensor reads the supply, one reads the return, and they're normally supplied as a matched pair."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9c2fc5b03d92",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "918af87ba366",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Subtract."
+        },
+        {
+          "_key": "4a5b4728b8a8",
+          "_type": "span",
+          "marks": [],
+          "text": " Supply minus return, or the reverse on a cooling loop, gives the temperature difference across the system."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "04bb80098eb8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "cd498945a318",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Multiply."
+        },
+        {
+          "_key": "7fcf916a5420",
+          "_type": "span",
+          "marks": [],
+          "text": " Flow, temperature difference and the liquid's specific heat combine into energy per minute or per hour."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b26675df6830",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "96eb4980956a",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Integrate."
+        },
+        {
+          "_key": "ac39dee26ff8",
+          "_type": "span",
+          "marks": [],
+          "text": " The meter adds those slices over time, which is why the display is cumulative and never resets by itself."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ce710709ce3a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1a40eb336315",
+          "_type": "span",
+          "marks": [],
+          "text": "A worked example makes the scale tangible. Take a loop moving 10 litres per minute, which is roughly 600 kilograms of water per hour, with an 8 °C difference between supply and return. Scaling that by the specific heat of water, 600 kilograms per hour across an 8 °C difference comes to "
+        },
+        {
+          "_key": "3cf1a81a8b02",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "19,200 kilojoules per hour"
+        },
+        {
+          "_key": "e7a23e09d73d",
+          "_type": "span",
+          "marks": [],
+          "text": ", roughly "
+        },
+        {
+          "_key": "14bdef6294db",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "18,200 BTU per hour"
+        },
+        {
+          "_key": "9741c5dc2a99",
+          "_type": "span",
+          "marks": [],
+          "text": ", or about "
+        },
+        {
+          "_key": "9da3f890878f",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "5.3 kWh per hour"
+        },
+        {
+          "_key": "26ee086c0fe2",
+          "_type": "span",
+          "marks": [],
+          "text": "."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "da81191a4e25",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3836b9baac5b",
+          "_type": "span",
+          "marks": [],
+          "text": "Unit"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1d63aff4058a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e6517b7e365c",
+          "_type": "span",
+          "marks": [],
+          "text": "Where readers meet it"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9211923f9c1d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6d282a967924",
+          "_type": "span",
+          "marks": [],
+          "text": "1 BTU"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d00b2bc312f7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "798c6e23e292",
+          "_type": "span",
+          "marks": [],
+          "text": "Heating and cooling capacity labels"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d328e43faaba",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0a875828ce54",
+          "_type": "span",
+          "marks": [],
+          "text": "1 kilowatt-hour"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "bea4f502d0ad",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "fecd812de848",
+          "_type": "span",
+          "marks": [],
+          "text": "Electricity and thermal billing"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "306e75a615e0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ec03103b25a2",
+          "_type": "span",
+          "marks": [],
+          "text": "1 megawatt-hour"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "cb5ea1980e09",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "77b4a9c065d4",
+          "_type": "span",
+          "marks": [],
+          "text": "Large building and district energy totals"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0e40a3084163",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4a6e9dd7cb5c",
+          "_type": "span",
+          "marks": [],
+          "text": "1 gigajoule"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "28f6a17f900c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "909a3a2b8f72",
+          "_type": "span",
+          "marks": [],
+          "text": "Canadian energy reporting"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d1763fd8b3b3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2ecfe6982f1c",
+          "_type": "span",
+          "marks": [],
+          "text": "1 MMBtu"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a1d1c2d4bde0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "452c9dbca6ab",
+          "_type": "span",
+          "marks": [],
+          "text": "Gas and steam billing"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "bdae13bd8a32",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "dc2bef0c3968",
+          "_type": "span",
+          "marks": [],
+          "text": "The imperial-versus-SI split shows up fast once you're converting: the BTU is an imperial unit, the joule is the SI unit, and the same quantity of heat looks like a different number depending on which unit your report uses."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "74060b7c76d1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "90218d97423c",
+          "_type": "span",
+          "marks": [],
+          "text": "Two details trip people up repeatedly. The display is cumulative, so a billing period is the difference between two readings rather than the figure on the screen today. And a glycol mix has a different specific heat from plain water, so the calculator has to be configured for the liquid in the loop. A meter set up for water on a glycol system produces errors that no amount of careful arithmetic downstream can repair."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e7889edb1014",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ae60cb5dc4ab",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Practical rule:"
+        },
+        {
+          "_key": "c2ed428deb37",
+          "_type": "span",
+          "marks": [],
+          "text": " before comparing a meter reading with a utility bill, confirm the unit on the display, confirm which loop the meter covers, and convert the reading into the bill's unit. Skip any of those three and the comparison means nothing."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "b06df408c279",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7829369c9e33",
+          "_type": "span",
+          "marks": [],
+          "text": "Where the accuracy really lives is the flow measurement. Clamp-on ultrasonic, insertion ultrasonic and full-bore electromagnetic designs differ in cost, installation and performance, and this guide to "
+        },
+        {
+          "_key": "8a9a19b23822",
+          "_type": "span",
+          "marks": [
+            "5c328a436426"
+          ],
+          "text": "ultrasonic flow meters"
+        },
+        {
+          "_key": "1e774e510239",
+          "_type": "span",
+          "marks": [],
+          "text": " sets out how they behave on real pipework."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "5c328a436426",
+          "_type": "link",
+          "href": "https://www.axismeter.com/blog/ultrasonic-flow-meters"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "b086c6c98fe1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "849ce4ca5cc1",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "81237810bc72",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "583cd856d61d",
+          "_type": "span",
+          "marks": [],
+          "text": "BTU Meter Compared with Related Meters"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "fed9b91dab13",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "92a8a348f436",
+          "_type": "span",
+          "marks": [],
+          "text": "Device"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "621166337400",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "92e3a852df3f",
+          "_type": "span",
+          "marks": [],
+          "text": "What it measures"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "87a21ae9b377",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b2835b1f9da3",
+          "_type": "span",
+          "marks": [],
+          "text": "Typical unit"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "79bb813f0b31",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "903ba6adaf93",
+          "_type": "span",
+          "marks": [],
+          "text": "Typical use"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "996a8eedff3a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3a57c32a27bb",
+          "_type": "span",
+          "marks": [],
+          "text": "BTU meter"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9f59577bc160",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b5aeb74cef13",
+          "_type": "span",
+          "marks": [],
+          "text": "Heat moved through a liquid loop, from flow and temperature difference"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8a1df713649b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "33e10f67692c",
+          "_type": "span",
+          "marks": [],
+          "text": "BTU, kWh, MWh or GJ"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "bc14a3100349",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7da5b7acd140",
+          "_type": "span",
+          "marks": [],
+          "text": "Allocating heating or cooling by suite, zone or common area"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "db9e10074ee8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "71eb174736e2",
+          "_type": "span",
+          "marks": [],
+          "text": "Basic temperature gauge"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9518ea55d6e2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "becadfd9c0bf",
+          "_type": "span",
+          "marks": [],
+          "text": "Liquid or pipe temperature at one point"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "dea1f4497888",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "416a1aaf5208",
+          "_type": "span",
+          "marks": [],
+          "text": "Degrees Celsius or Fahrenheit"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e69a00879865",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e661243594bd",
+          "_type": "span",
+          "marks": [],
+          "text": "Checking conditions, not billable energy"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a94d5eeb1af8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "061daaa2b740",
+          "_type": "span",
+          "marks": [],
+          "text": "Gas submeter"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8de334f3e06f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "542679f4d47c",
+          "_type": "span",
+          "marks": [],
+          "text": "Gas volume at an appliance or supply branch"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "bab8251c549b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2fd476ba371e",
+          "_type": "span",
+          "marks": [],
+          "text": "Volume, converted to energy"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1c7f9ae1953b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8bbf467b9d30",
+          "_type": "span",
+          "marks": [],
+          "text": "Allocating gas used by individual gas appliances"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9e8abb0c0c84",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "48b6b8653e1d",
+          "_type": "span",
+          "marks": [],
+          "text": "Electricity meter"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2f4207e1209e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e38cb6166de5",
+          "_type": "span",
+          "marks": [],
+          "text": "Electrical energy consumed"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "fe2ec49f79e7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c67322592648",
+          "_type": "span",
+          "marks": [],
+          "text": "kWh"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "597fd1236456",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "094117952ef5",
+          "_type": "span",
+          "marks": [],
+          "text": "Metering electric heat, pumps and other electrical loads"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "fb8f83aef1c8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9dd73cebefa4",
+          "_type": "span",
+          "marks": [],
+          "text": "The confusion that outlasts all the others is the BTU figure printed on a boiler, furnace or fan-coil nameplate. That number is a "
+        },
+        {
+          "_key": "43096a7aec1b",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "rated capacity"
+        },
+        {
+          "_key": "8d02e1fba924",
+          "_type": "span",
+          "marks": [],
+          "text": ", the rate of heat the equipment can deliver when it runs at full output. A BTU meter reports the energy that moved through a loop over a billing period, which is a different quantity with a different relationship to time."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2aafa7cf35ad",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "69e916e3a955",
+          "_type": "span",
+          "marks": [],
+          "text": "A single test settles the question. If a device reports energy moved through a liquid loop as a running total, it is a thermal energy meter. If it shows one temperature, a volume of fuel or an electrical load, it isn't, and no amount of label wording changes that."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1981283d8144",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "77a749ee9d4b",
+          "_type": "span",
+          "marks": [],
+          "text": "That distinction matters most where gas reaches individual appliances. A gas submeter answers a different question entirely, counting fuel at an appliance or supply branch. A building fitted with in-suite gas furnaces or gas-fired domestic hot water needs gas submetering rather than a thermal instrument watching a loop that doesn't exist."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7f000bd11ffe",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "814555a22b0c",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1d71c7e4bab9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "770b1d1ab6f3",
+          "_type": "span",
+          "marks": [],
+          "text": "Where BTU Meters Sit in Multi-Unit Buildings"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "4ca7286d9442",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "98f8e150fc95",
+          "_type": "span",
+          "marks": [],
+          "text": "A three-storey walk-up has ten suites on one hot-water loop and one central boiler. Two suites share the same floor area. One is a corner unit with three exterior walls. The other sits directly above the boiler room. Their heat use will diverge, yet a floor-area split bills them the same amount. A BTU meter on each suite's supply and return turns that disagreement into a reading. The charge follows energy that moved through the loop, not the square footage on the lease."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9da371ab40a9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3ec54fd7a8a7",
+          "_type": "span",
+          "marks": [],
+          "text": "Space heating and water heating account for most of the energy a home uses, and that cost is often the least visible line on a household budget. In a shared building the heat is usually made in one plant and then divided among many occupants. The bill is large enough to argue about, which is why the meter's location is a billing decision. An accurate instrument on the wrong branch still charges the wrong party."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "fc598f7258d4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1a72afa9d2ec",
+          "_type": "span",
+          "marks": [],
+          "text": "Placement follows the piping."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3e216443c107",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6127c8b9a335",
+          "_type": "span",
+          "marks": [],
+          "text": "Application"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1f5a60faa4ce",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7ae7da2c967f",
+          "_type": "span",
+          "marks": [],
+          "text": "Where the meter sits"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2dcf04a98315",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d7a56c6cd2b9",
+          "_type": "span",
+          "marks": [],
+          "text": "What it allocates"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3f59e4d4add9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b31471ae2312",
+          "_type": "span",
+          "marks": [],
+          "text": "Hydronic suite heating"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f7d83f2221fd",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "163317f268d3",
+          "_type": "span",
+          "marks": [],
+          "text": "Supply and return of each suite's loop"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9b9f85ae152f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2a5d3ea36c1c",
+          "_type": "span",
+          "marks": [],
+          "text": "Heating energy per suite"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9deb5c32c602",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1b65f998484f",
+          "_type": "span",
+          "marks": [],
+          "text": "Fan-coil cooling"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "418db37c53c0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5af9ac657e3b",
+          "_type": "span",
+          "marks": [],
+          "text": "Chilled-water branch serving each unit"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "94a04143adf9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1bdedc9dfdc4",
+          "_type": "span",
+          "marks": [],
+          "text": "Cooling energy per suite"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "cc769c7faaf1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f1cbd6e781a0",
+          "_type": "span",
+          "marks": [],
+          "text": "VRF systems"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "19343745e855",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "edf7338a2617",
+          "_type": "span",
+          "marks": [],
+          "text": "Branch or zone where the system design allows"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3f0af860cd42",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "935bca3e9809",
+          "_type": "span",
+          "marks": [],
+          "text": "Heating and cooling per zone"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e55e7e85a0f9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f6ef774dfd53",
+          "_type": "span",
+          "marks": [],
+          "text": "District energy"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3f280bb01524",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "41cb6a76be1e",
+          "_type": "span",
+          "marks": [],
+          "text": "Building heat exchanger or interface"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "bf4f1cdb649a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4353a9cd6dff",
+          "_type": "span",
+          "marks": [],
+          "text": "Total building thermal energy"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "942f7f6ead00",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e68d95282562",
+          "_type": "span",
+          "marks": [],
+          "text": "Common areas"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b0a6cee2fd25",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1e535ee681fe",
+          "_type": "span",
+          "marks": [],
+          "text": "Separate loop or branch for shared spaces"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b0c42ca9c05a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0de7a42a302d",
+          "_type": "span",
+          "marks": [],
+          "text": "Shared load removed from tenant totals"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "67d469bd0e11",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0673deee10b1",
+          "_type": "span",
+          "marks": [],
+          "text": "Read the last column as a billing rule. A suite meter assigns that suite's heating or cooling. A meter only at the district interface assigns the whole building, which cannot be split fairly among tenants without more meters downstream. Common-area flow has to come off the tenant total, or residents pay for lobbies and corridors they do not control. The same quantity can later be written as BTU, kWh or GJ. Mix those units from one bill to the next and the numbers look like a dispute even though the pipes never moved."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "eaf306fc878c",
+      "_type": "externalImage",
+      "alt": "A diagram of a building heating system showing natural gas central heating, water circulation, and BTU meters.",
+      "url": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/4170e1ca-cfa5-4c76-ad26-48f166861ba2/what-is-a-btu-meter-building-heating.jpg"
+    },
+    {
+      "_key": "fa24af27aae0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7f6e6bde20da",
+          "_type": "span",
+          "marks": [],
+          "text": "The drawing is easier to follow than a pipe schedule. Fuel reaches a central plant, water circulates, and each meter sits on a loop rather than on the boiler nameplate."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "af43ec694383",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6fc64ab8364f",
+          "_type": "span",
+          "marks": [],
+          "text": "For a visual walk-through of how a central plant, a circulating loop and a meter fit together, this short explainer is worth the three minutes."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "54fa5c09f0b8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c9e75532b5f6",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9e006805765a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d442e9d04c1b",
+          "_type": "span",
+          "marks": [],
+          "text": "When placement decides who pays"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "858fc53edf38",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "cbd2a9f01171",
+          "_type": "span",
+          "marks": [],
+          "text": "Commercial space carries a large load of its own. Statistics Canada's Survey of Commercial and Institutional Energy Use reports "
+        },
+        {
+          "_key": "ff926d8ef3ac",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "953.8 million gigajoules"
+        },
+        {
+          "_key": "d69a93f90520",
+          "_type": "span",
+          "marks": [],
+          "text": " consumed by Canadian commercial and institutional buildings in 2024, across 583,634 buildings and 1.1 billion square metres of floor area ("
+        },
+        {
+          "_key": "d6151eceea8b",
+          "_type": "span",
+          "marks": [
+            "d10bf5b716d2"
+          ],
+          "text": "Statistics Canada"
+        },
+        {
+          "_key": "efd0305255d3",
+          "_type": "span",
+          "marks": [],
+          "text": ")."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "d10bf5b716d2",
+          "_type": "link",
+          "href": "https://www150.statcan.gc.ca/n1/daily-quotidien/260813/dq260813a-eng.htm"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "78892ed1ec65",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1dcf285b7661",
+          "_type": "span",
+          "marks": [],
+          "text": "That scale shows up at the mixed-use line. A tower with retail at grade and apartments above can share one chilled-water plant. With the only meter at the plant, the store's cooling lands in the residential pot and the residents pay for it. A meter on the retail branch makes that boundary visible. The hardware does not change. The pipe it is bolted to decides the invoice."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "51f5a1fdd1be",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4138c6c1e8b3",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ffc8df5472dc",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c03fa3ffae3b",
+          "_type": "span",
+          "marks": [],
+          "text": "Where a liquid meter can't help"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "5942b5d18d83",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9c59f71232f0",
+          "_type": "span",
+          "marks": [],
+          "text": "Some buildings have no shared water loop. Heat from in-suite furnaces, individual gas appliances or rooftop gas equipment never passes a hydronic branch, so a BTU meter has nothing to total and cannot support a tenant energy bill. Gas submetering fits that layout because it counts fuel at the appliance or supply branch. Trace the loops before choosing instruments. The meter follows the pipe."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "bb6c99a552d5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "cebe9e00cd9b",
+          "_type": "span",
+          "marks": [],
+          "text": "Owners comparing envelope work, controls and metering often find that "
+        },
+        {
+          "_key": "b94bad77ef24",
+          "_type": "span",
+          "marks": [
+            "477654d00181"
+          ],
+          "text": "practical sustainability tips for apartment owners"
+        },
+        {
+          "_key": "178d7cb1ca19",
+          "_type": "span",
+          "marks": [],
+          "text": " work better once the loop itself is metered, because a savings claim can be checked against a reading. If the billing model is the unfamiliar part, this explanation of "
+        },
+        {
+          "_key": "dfee2410f685",
+          "_type": "span",
+          "marks": [
+            "03ed1440248f"
+          ],
+          "text": "how submetering works"
+        },
+        {
+          "_key": "a2ab0fa1fa29",
+          "_type": "span",
+          "marks": [],
+          "text": " covers the mechanics behind the meter."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "477654d00181",
+          "_type": "link",
+          "href": "https://greenlivingguy.com/2011/12/multifamily-housing-solutions-for-energy-savings/"
+        },
+        {
+          "_key": "03ed1440248f",
+          "_type": "link",
+          "href": "https://www.axismeter.com/blog/how-does-submetering-work"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "287c0e11cc87",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e2b9a5e96187",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9ef7d16cc033",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "02bfa3c50907",
+          "_type": "span",
+          "marks": [],
+          "text": "Approval, Accuracy and Reporting Checks"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "8757182b4f62",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3fdd5e67405f",
+          "_type": "span",
+          "marks": [],
+          "text": "A meter can show a sensible heat total and still be the wrong instrument for a tenant bill. Once that reading splits charges among occupants, it stops being a display and becomes a trade instrument. The rules then cover approval, the unit on the screen, and the paper trail behind the invoice, not only the pipe the meter is bolted to."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ecda3b791385",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e8e00800743f",
+          "_type": "span",
+          "marks": [],
+          "text": "It works like a grocery scale. The scale can be precise in the back room and still be unfit for the checkout if it was never approved, sealed, and set to the unit the law recognizes. A BTU meter used for billing follows the same logic. Excellent hardware with the wrong paperwork produces a number you should not put on a bill."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2854254701e3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "65877b56568f",
+          "_type": "span",
+          "marks": [],
+          "text": "When thermal energy is measured for trade, Measurement Canada requirements cover approval, examination, and certification ("
+        },
+        {
+          "_key": "247cb6620fe0",
+          "_type": "span",
+          "marks": [
+            "35353c92997a"
+          ],
+          "text": "Measurement Canada, terms and conditions for approval of thermal energy meters"
+        },
+        {
+          "_key": "4a84655a13cd",
+          "_type": "span",
+          "marks": [],
+          "text": "). Legal units sit inside that same approval framework. A meter that only shows BTUs can look familiar to a building operator and still fail the billing test if the legally displayed thermal energy unit has to be joules, watt-hours, or a decimal multiple of those units."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "35353c92997a",
+          "_type": "link",
+          "href": "https://ised-isde.canada.ca/site/measurement-canada/en/laws-and-requirements/terms-and-conditions-approval-thermal-energy-meters"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "84a0a328fd11",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "94faa52690f4",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "531c8e737666",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "bd16c5ed0252",
+          "_type": "span",
+          "marks": [],
+          "text": "Three questions to ask before you sign"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "628eca51afd1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b0c17d832902",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Is the meter approved for the intended billing use?"
+        },
+        {
+          "_key": "5a552b268419",
+          "_type": "span",
+          "marks": [],
+          "text": " Approval for heating in general is not the same thing as approval for the way you will use it, including whether the meter measures heating, cooling, or both."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5a7e0b5654a1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "70db67be2d69",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Which unit is legally displayed?"
+        },
+        {
+          "_key": "824dd9fc1800",
+          "_type": "span",
+          "marks": [],
+          "text": " If the bill says BTU and the approved register shows watt-hours, the two figures will not line up unless someone can show the conversion. That gap is a common source of tenant disputes."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "46a51d251d7a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e97442100008",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "How are heating and cooling energy separated?"
+        },
+        {
+          "_key": "711f4db11447",
+          "_type": "span",
+          "marks": [],
+          "text": " A device serving both a hot-water loop and a chilled-water loop has to keep the two streams distinguishable. Otherwise a summer cooling charge and a winter heating charge collapse into one total."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a750b585688b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d65ac329b3b9",
+          "_type": "span",
+          "marks": [],
+          "text": "Accuracy lives in the installation, not in a single line on a datasheet. The temperature sensors need to be a matched pair, with good thermal contact, on the correct side of the loop. The flow sensor has to be sized for the flow that loop sees. The calculator has to be set for the fluid in the pipe. A flawless calculator fed by mismatched sensors reports a precise, wrong number. Two thermometers that each sit one degree off in opposite directions make the temperature difference, the part the energy calculation multiplies, wrong by two degrees on every reading."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "549bf3cf6cce",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f326f7c685ab",
+          "_type": "span",
+          "marks": [],
+          "text": "A tenant audit doesn't ask how accurate the meter is on paper. It asks which approved device produced the number, in which unit, over which dates, and against which bill."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "f580f7b04bdb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1e93c113f13f",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3e55e52284ef",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d5ccee57f26e",
+          "_type": "span",
+          "marks": [],
+          "text": "Where the readings go after billing"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "f3ff2ee497e0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4ca355612765",
+          "_type": "span",
+          "marks": [],
+          "text": "Federal benchmarking guidance is explicit about scope. Building energy reporting must account for all fuel types, separate metering may be needed for each building, and accurate utility data underpins benchmarking and building-performance standards ("
+        },
+        {
+          "_key": "60725aa7ff24",
+          "_type": "span",
+          "marks": [
+            "c6abf76e9ecc"
+          ],
+          "text": "Natural Resources Canada benchmarking FAQ"
+        },
+        {
+          "_key": "090f76debefc",
+          "_type": "span",
+          "marks": [],
+          "text": "). A thermal meter is a reporting input as well as a billing one. Ask whether interval data can be exported, whether heating and cooling stay separately identifiable, how common-area loads are handled, and whether the reading reconciles with the whole-building gas, electricity, or steam bill."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "c6abf76e9ecc",
+          "_type": "link",
+          "href": "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/energy-star/buildings/benchmarking-frequently-asked-questions.html"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "67b3a2c7f49c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1336d42d547f",
+          "_type": "span",
+          "marks": [],
+          "text": "More meters do not automatically produce a better benchmark. A plant total that leaves out distribution losses, or a thermal meter that mixes domestic hot water with space heating, creates intensity comparisons that look exact and mean little. The boundary of what the meter includes has to match the boundary of the report."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "98668332d5a9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "117d51f8f7b5",
+          "_type": "span",
+          "marks": [],
+          "text": "If approval language is unfamiliar, this overview of "
+        },
+        {
+          "_key": "97d3915c00db",
+          "_type": "span",
+          "marks": [
+            "d8ab692328a5"
+          ],
+          "text": "Measurement Canada approved meters"
+        },
+        {
+          "_key": "86f2f6b2bf78",
+          "_type": "span",
+          "marks": [],
+          "text": " explains how approval, inspection, and sealing fit together. Outside Canada the rules differ, so confirm local metrology requirements rather than assuming a Canadian approval status travels with the equipment."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "d8ab692328a5",
+          "_type": "link",
+          "href": "https://www.axismeter.com/blog/measurement-canada-approved-meters"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "a7e1bccb5bda",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ed52f1e0f7bd",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "877f8ce70233",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "fcf87de767ce",
+          "_type": "span",
+          "marks": [],
+          "text": "Confirm a BTU Meter Fits Your Building Before You Commit"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "3ac581683f27",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e096b55c4134",
+          "_type": "span",
+          "marks": [],
+          "text": "Most buildings don't need a thermal meter, and the ones that do usually need it badly. Five questions sort the two groups."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "160e2c04d49d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ca1b7071e5e7",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Is heating or cooling produced centrally and shared across suites or tenants?"
+        },
+        {
+          "_key": "7191e689a5c4",
+          "_type": "span",
+          "marks": [],
+          "text": " A single boiler or chiller serving many occupants is the precondition."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6335f53f6115",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "cc27afb2d078",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Do you need to allocate energy by measured use rather than floor area?"
+        },
+        {
+          "_key": "47d92f68db96",
+          "_type": "span",
+          "marks": [],
+          "text": " If occupants already accept a square-footage split, metering adds cost without resolving a dispute."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "661fa62d4efe",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2dbf9546726c",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Can you trace each loop to a clear boundary?"
+        },
+        {
+          "_key": "81f925adfb58",
+          "_type": "span",
+          "marks": [],
+          "text": " If nobody can say which branch serves which suite, the meter has nowhere sensible to go yet."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f0dd72b42fa2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d731fc8cc306",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Do you need readings that feed benchmarking or reporting?"
+        },
+        {
+          "_key": "ba9c419ec634",
+          "_type": "span",
+          "marks": [],
+          "text": " Interval data that reconciles with whole-building bills is the point; a monthly total nobody uses isn't."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "39f7d5a50768",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "768927a74c3a",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Is the meter approved for billing in your jurisdiction?"
+        },
+        {
+          "_key": "4c92c97c9f03",
+          "_type": "span",
+          "marks": [],
+          "text": " Approval status, not price, decides whether the number survives scrutiny."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "afcabf5c0ae3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "fc5dcd12a8aa",
+          "_type": "span",
+          "marks": [],
+          "text": "The five checks map onto the installation itself."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c97afcc371d9",
+      "_type": "externalImage",
+      "alt": "A five-step checklist illustrating the requirements for installing a BTU meter in a building system.",
+      "url": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/3bbe9685-848c-4d0f-bfa9-48b82a0c6d43/what-is-a-btu-meter-building-checklist.jpg"
+    },
+    {
+      "_key": "d64997b5de63",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "714e0daf9f86",
+          "_type": "span",
+          "marks": [],
+          "text": "If most answers are yes, the next step is a "
+        },
+        {
+          "_key": "23d318828074",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "system assessment"
+        },
+        {
+          "_key": "c8a92db4a6c5",
+          "_type": "span",
+          "marks": [],
+          "text": " of the building's HVAC configuration, which produces a metering design specific to that building's piping and loops. That's how thermal submetering begins at Axis Meter Solutions: we evaluate the building's HVAC configuration, design the thermal metering solution around it, and offer a free consultation with a submetering specialist about your property, with no obligation."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e437c4e7d298",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "59fef16e60f8",
+          "_type": "span",
+          "marks": [],
+          "text": "If most answers are no, a simpler route often serves better. A temperature log, a schedule review and a well-commissioned submeter can answer the same question for far less money."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7878e37501d1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c8feb2feafc1",
+          "_type": "span",
+          "marks": [],
+          "text": "Four items make the first conversation productive:"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7e4f27adf780",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ab558832dd2c",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Heating and cooling drawings"
+        },
+        {
+          "_key": "fc381e410262",
+          "_type": "span",
+          "marks": [],
+          "text": ", so the loops and branches can be traced before anyone walks the building."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b5512609e0a6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ee023827d57b",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Twelve months of utility bills"
+        },
+        {
+          "_key": "a75138b126ca",
+          "_type": "span",
+          "marks": [],
+          "text": ", covering gas, electricity and any district energy invoices."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2b76b7cf54e7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c33b76bcc54e",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "A suite and common-area list"
+        },
+        {
+          "_key": "f46332797852",
+          "_type": "span",
+          "marks": [],
+          "text": ", showing which spaces are separately occupied."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7631ff647a85",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0f51b6f8f9ff",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Any tenant billing rules already in place"
+        },
+        {
+          "_key": "afd04ccecbf9",
+          "_type": "span",
+          "marks": [],
+          "text": ", whether in leases, bylaws or a cost-allocation policy."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "94f558ed6bb2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6f2ffaa50af9",
+          "_type": "span",
+          "marks": [],
+          "text": "Start the assessment only after the loop map and the bills are in hand, and confirm approval requirements with the relevant measurement authority before equipment is ordered."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9b3956d38011",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e53a0f77fa93",
+          "_type": "span",
+          "marks": [],
+          "text": "Axis Meter Solutions delivers thermal submetering as a complete program: certified thermal meters installed on each unit's heating and cooling lines, automated consumption data collection, tenant billing, and ongoing maintenance and compliance planning for the life of the agreement, with no upfront capital cost to the owner. If your building has a central boiler or chiller and suites are still sharing the cost by floor area, visit "
+        },
+        {
+          "_key": "c5898e81223f",
+          "_type": "span",
+          "marks": [
+            "42926fdd91a3"
+          ],
+          "text": "Axis Meter Solutions"
+        },
+        {
+          "_key": "4f03c152ec97",
+          "_type": "span",
+          "marks": [],
+          "text": " to begin with a system assessment of your piping and loops."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "42926fdd91a3",
+          "_type": "link",
+          "href": "https://axismeter.com"
+        }
+      ],
+      "style": "normal"
+    }
+  ],
+  "category": "Thermal & HVAC",
+  "excerpt": "What Is a BTU Meter? Learn how it measures heating and cooling energy and where multi-unit buildings use it.",
+  "featuredImageUrl": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/037adf6e-db8d-4775-8e41-af357579129a/what-is-a-btu-meter-thermal-meter.jpg",
+  "noIndex": false,
+  "outrankId": "a8cf6610-3b3f-445a-8501-d159c4420556",
+  "publishedAt": "2026-12-23T06:48:15.484476+00:00",
+  "slug": {
+    "_type": "slug",
+    "current": "what-is-a-btu-meter"
+  },
+  "source": "outrank",
+  "sourceHtml": "<p>Who gets to put a heat reading on a tenant&#39;s bill, and which display number counts?</p>\n<p>A BTU meter measures the heat carried by a circulating liquid. It combines flow rate with the temperature difference between the supply and return pipes, then keeps a running total of energy delivered or removed. Used for tenant billing, that meter has to meet the legal metering and approval requirements where the building sits. The name on the face does not make the charge legitimate by itself.</p>\n<p>Short definitions stop once they say the device reads heat. They skip who may bill from the reading, which figure is the legal quantity, and what happens when the meter shows kilowatt-hours while the lease talks in BTUs. The energy can match and the unit labels still disagree.</p>\n<p>An owner with a bulk gas bill already knows roughly what the building burned. That bill cannot say how much heat reached a particular loop, suite, or tenant. The meter exists to answer that question, and the answer carries money with it.</p>\n<h2>Table of Contents</h2>\n<ul>\n<li><a href=\"#what-a-btu-meter-measures-in-plain-terms\">What a BTU Meter Measures in Plain Terms</a></li>\n<li><a href=\"#how-the-calculation-turns-flow-and-temperature-into-energy\">How the Calculation Turns Flow and Temperature into Energy</a></li>\n<li><a href=\"#btu-meter-compared-with-related-meters\">BTU Meter Compared with Related Meters</a></li>\n<li><a href=\"#where-btu-meters-sit-in-multi-unit-buildings\">Where BTU Meters Sit in Multi-Unit Buildings</a><ul>\n<li><a href=\"#when-placement-decides-who-pays\">When placement decides who pays</a></li>\n<li><a href=\"#where-a-liquid-meter-cant-help\">Where a liquid meter can&#39;t help</a></li>\n</ul>\n</li>\n<li><a href=\"#approval-accuracy-and-reporting-checks\">Approval, Accuracy and Reporting Checks</a><ul>\n<li><a href=\"#three-questions-to-ask-before-you-sign\">Three questions to ask before you sign</a></li>\n<li><a href=\"#where-the-readings-go-after-billing\">Where the readings go after billing</a></li>\n</ul>\n</li>\n<li><a href=\"#confirm-a-btu-meter-fits-your-building-before-you-commit\">Confirm a BTU Meter Fits Your Building Before You Commit</a></li>\n</ul>\n<p><a id=\"what-a-btu-meter-measures-in-plain-terms\"></a></p>\n<h2>What a BTU Meter Measures in Plain Terms</h2>\n<p>Physically, the thing is three pieces of hardware and a calculator. A flow sensor sits on the pipe, two temperature sensors sit on the supply and return lines, and the calculator combines those signals into an energy total. It measures heat transferred through a heating or cooling circuit, not fuel volume or electricity consumed, and it can report that heat in BTU, kilowatt-hours, megawatt-hours or gigajoules (<a href=\"https://ised-isde.canada.ca/site/measurement-canada/en/laws-and-requirements/bulletin-t-1-approval-thermal-energy-meters\">Measurement Canada, Bulletin T-1</a>).</p>\n<p>The quickest way to grasp it is to compare it with a water meter. A water meter counts litres, nothing more than volume passing a point. A BTU meter counts heat. It can&#39;t do that from flow alone, because 100 litres of lukewarm water carries far less energy than 100 litres of hot water, so it needs a second and third reading, the temperature on each side of the loop, and multiplies flow against the difference.</p>\n<p>The parts that feed the number are easier to picture side by side.</p>\n<p><img src=\"https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/dc46738b-6921-46d9-aeca-cd4b8589d2a5/what-is-a-btu-meter-btu-meter.jpg\" alt=\"A diagram illustrating how a BTU meter measures thermal energy in a heating or cooling system.\"></p>\n<p>A temperature gauge tells you how hot the pipe is at one point. A gas meter tells you how much fuel the boiler burned. Neither answers how much heat crossed a particular boundary, and that boundary is the whole point in a shared building. The same flow-and-difference logic works on a chilled-water loop, where 7 °C supply water returning at 13 °C is delivering measurable cooling.</p>\n<blockquote>\n<p><strong>The line worth carrying away:</strong> flow and temperature difference go in, a running energy total comes out.</p>\n</blockquote>\n<p>Whether a building has anything to meter depends on its distribution as well. A central hydronic system hands a meter a pipe to sit on. Where suites instead run self-contained cooling units, it&#39;s worth taking time to <a href=\"https://minisplitreviews.com/mini-split-ac-unit/\">browse single-room ductless cooling options</a> before assuming a central thermal meter is even available.</p>\n<p><a id=\"how-the-calculation-turns-flow-and-temperature-into-energy\"></a></p>\n<h2>How the Calculation Turns Flow and Temperature into Energy</h2>\n<p>The arithmetic behind the display is short enough to sketch on the back of a mechanical drawing, and once you&#39;ve done it once the number on the screen stops looking arbitrary.</p>\n<ol>\n<li><strong>Measure flow.</strong> The flow sensor reports how much liquid passes a point every minute, as volume or mass depending on the meter.</li>\n<li><strong>Measure both temperatures.</strong> One sensor reads the supply, one reads the return, and they&#39;re normally supplied as a matched pair.</li>\n<li><strong>Subtract.</strong> Supply minus return, or the reverse on a cooling loop, gives the temperature difference across the system.</li>\n<li><strong>Multiply.</strong> Flow, temperature difference and the liquid&#39;s specific heat combine into energy per minute or per hour.</li>\n<li><strong>Integrate.</strong> The meter adds those slices over time, which is why the display is cumulative and never resets by itself.</li>\n</ol>\n<p>A worked example makes the scale tangible. Take a loop moving 10 litres per minute, which is roughly 600 kilograms of water per hour, with an 8 °C difference between supply and return. Scaling that by the specific heat of water, 600 kilograms per hour across an 8 °C difference comes to <strong>19,200 kilojoules per hour</strong>, roughly <strong>18,200 BTU per hour</strong>, or about <strong>5.3 kWh per hour</strong>.</p>\n<table>\n<thead>\n<tr>\n<th>Unit</th>\n<th>Where readers meet it</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1 BTU</td>\n<td>Heating and cooling capacity labels</td>\n</tr>\n<tr>\n<td>1 kilowatt-hour</td>\n<td>Electricity and thermal billing</td>\n</tr>\n<tr>\n<td>1 megawatt-hour</td>\n<td>Large building and district energy totals</td>\n</tr>\n<tr>\n<td>1 gigajoule</td>\n<td>Canadian energy reporting</td>\n</tr>\n<tr>\n<td>1 MMBtu</td>\n<td>Gas and steam billing</td>\n</tr>\n</tbody></table>\n<p>The imperial-versus-SI split shows up fast once you&#39;re converting: the BTU is an imperial unit, the joule is the SI unit, and the same quantity of heat looks like a different number depending on which unit your report uses.</p>\n<p>Two details trip people up repeatedly. The display is cumulative, so a billing period is the difference between two readings rather than the figure on the screen today. And a glycol mix has a different specific heat from plain water, so the calculator has to be configured for the liquid in the loop. A meter set up for water on a glycol system produces errors that no amount of careful arithmetic downstream can repair.</p>\n<blockquote>\n<p><strong>Practical rule:</strong> before comparing a meter reading with a utility bill, confirm the unit on the display, confirm which loop the meter covers, and convert the reading into the bill&#39;s unit. Skip any of those three and the comparison means nothing.</p>\n</blockquote>\n<p>Where the accuracy really lives is the flow measurement. Clamp-on ultrasonic, insertion ultrasonic and full-bore electromagnetic designs differ in cost, installation and performance, and this guide to <a href=\"https://www.axismeter.com/blog/ultrasonic-flow-meters\">ultrasonic flow meters</a> sets out how they behave on real pipework.</p>\n<p><a id=\"btu-meter-compared-with-related-meters\"></a></p>\n<h2>BTU Meter Compared with Related Meters</h2>\n<table>\n<thead>\n<tr>\n<th>Device</th>\n<th>What it measures</th>\n<th>Typical unit</th>\n<th>Typical use</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>BTU meter</td>\n<td>Heat moved through a liquid loop, from flow and temperature difference</td>\n<td>BTU, kWh, MWh or GJ</td>\n<td>Allocating heating or cooling by suite, zone or common area</td>\n</tr>\n<tr>\n<td>Basic temperature gauge</td>\n<td>Liquid or pipe temperature at one point</td>\n<td>Degrees Celsius or Fahrenheit</td>\n<td>Checking conditions, not billable energy</td>\n</tr>\n<tr>\n<td>Gas submeter</td>\n<td>Gas volume at an appliance or supply branch</td>\n<td>Volume, converted to energy</td>\n<td>Allocating gas used by individual gas appliances</td>\n</tr>\n<tr>\n<td>Electricity meter</td>\n<td>Electrical energy consumed</td>\n<td>kWh</td>\n<td>Metering electric heat, pumps and other electrical loads</td>\n</tr>\n</tbody></table>\n<p>The confusion that outlasts all the others is the BTU figure printed on a boiler, furnace or fan-coil nameplate. That number is a <strong>rated capacity</strong>, the rate of heat the equipment can deliver when it runs at full output. A BTU meter reports the energy that moved through a loop over a billing period, which is a different quantity with a different relationship to time.</p>\n<p>A single test settles the question. If a device reports energy moved through a liquid loop as a running total, it is a thermal energy meter. If it shows one temperature, a volume of fuel or an electrical load, it isn&#39;t, and no amount of label wording changes that.</p>\n<p>That distinction matters most where gas reaches individual appliances. A gas submeter answers a different question entirely, counting fuel at an appliance or supply branch. A building fitted with in-suite gas furnaces or gas-fired domestic hot water needs gas submetering rather than a thermal instrument watching a loop that doesn&#39;t exist.</p>\n<p><a id=\"where-btu-meters-sit-in-multi-unit-buildings\"></a></p>\n<h2>Where BTU Meters Sit in Multi-Unit Buildings</h2>\n<p>A three-storey walk-up has ten suites on one hot-water loop and one central boiler. Two suites share the same floor area. One is a corner unit with three exterior walls. The other sits directly above the boiler room. Their heat use will diverge, yet a floor-area split bills them the same amount. A BTU meter on each suite&#39;s supply and return turns that disagreement into a reading. The charge follows energy that moved through the loop, not the square footage on the lease.</p>\n<p>Space heating and water heating account for most of the energy a home uses, and that cost is often the least visible line on a household budget. In a shared building the heat is usually made in one plant and then divided among many occupants. The bill is large enough to argue about, which is why the meter&#39;s location is a billing decision. An accurate instrument on the wrong branch still charges the wrong party.</p>\n<p>Placement follows the piping.</p>\n<table>\n<thead>\n<tr>\n<th>Application</th>\n<th>Where the meter sits</th>\n<th>What it allocates</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Hydronic suite heating</td>\n<td>Supply and return of each suite&#39;s loop</td>\n<td>Heating energy per suite</td>\n</tr>\n<tr>\n<td>Fan-coil cooling</td>\n<td>Chilled-water branch serving each unit</td>\n<td>Cooling energy per suite</td>\n</tr>\n<tr>\n<td>VRF systems</td>\n<td>Branch or zone where the system design allows</td>\n<td>Heating and cooling per zone</td>\n</tr>\n<tr>\n<td>District energy</td>\n<td>Building heat exchanger or interface</td>\n<td>Total building thermal energy</td>\n</tr>\n<tr>\n<td>Common areas</td>\n<td>Separate loop or branch for shared spaces</td>\n<td>Shared load removed from tenant totals</td>\n</tr>\n</tbody></table>\n<p>Read the last column as a billing rule. A suite meter assigns that suite&#39;s heating or cooling. A meter only at the district interface assigns the whole building, which cannot be split fairly among tenants without more meters downstream. Common-area flow has to come off the tenant total, or residents pay for lobbies and corridors they do not control. The same quantity can later be written as BTU, kWh or GJ. Mix those units from one bill to the next and the numbers look like a dispute even though the pipes never moved.</p>\n<p><img src=\"https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/4170e1ca-cfa5-4c76-ad26-48f166861ba2/what-is-a-btu-meter-building-heating.jpg\" alt=\"A diagram of a building heating system showing natural gas central heating, water circulation, and BTU meters.\"></p>\n<p>The drawing is easier to follow than a pipe schedule. Fuel reaches a central plant, water circulates, and each meter sits on a loop rather than on the boiler nameplate.</p>\n<p>For a visual walk-through of how a central plant, a circulating loop and a meter fit together, this short explainer is worth the three minutes.</p>\n<iframe width=\"100%\" style=\"aspect-ratio: 16 / 9;\" src=\"https://www.youtube.com/embed/keD50bX1mec\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" allowfullscreen></iframe>\n\n<p><a id=\"when-placement-decides-who-pays\"></a></p>\n<h3>When placement decides who pays</h3>\n<p>Commercial space carries a large load of its own. Statistics Canada&#39;s Survey of Commercial and Institutional Energy Use reports <strong>953.8 million gigajoules</strong> consumed by Canadian commercial and institutional buildings in 2024, across 583,634 buildings and 1.1 billion square metres of floor area (<a href=\"https://www150.statcan.gc.ca/n1/daily-quotidien/260813/dq260813a-eng.htm\">Statistics Canada</a>).</p>\n<p>That scale shows up at the mixed-use line. A tower with retail at grade and apartments above can share one chilled-water plant. With the only meter at the plant, the store&#39;s cooling lands in the residential pot and the residents pay for it. A meter on the retail branch makes that boundary visible. The hardware does not change. The pipe it is bolted to decides the invoice.</p>\n<p><a id=\"where-a-liquid-meter-cant-help\"></a></p>\n<h3>Where a liquid meter can&#39;t help</h3>\n<p>Some buildings have no shared water loop. Heat from in-suite furnaces, individual gas appliances or rooftop gas equipment never passes a hydronic branch, so a BTU meter has nothing to total and cannot support a tenant energy bill. Gas submetering fits that layout because it counts fuel at the appliance or supply branch. Trace the loops before choosing instruments. The meter follows the pipe.</p>\n<p>Owners comparing envelope work, controls and metering often find that <a href=\"https://greenlivingguy.com/2011/12/multifamily-housing-solutions-for-energy-savings/\">practical sustainability tips for apartment owners</a> work better once the loop itself is metered, because a savings claim can be checked against a reading. If the billing model is the unfamiliar part, this explanation of <a href=\"https://www.axismeter.com/blog/how-does-submetering-work\">how submetering works</a> covers the mechanics behind the meter.</p>\n<p><a id=\"approval-accuracy-and-reporting-checks\"></a></p>\n<h2>Approval, Accuracy and Reporting Checks</h2>\n<p>A meter can show a sensible heat total and still be the wrong instrument for a tenant bill. Once that reading splits charges among occupants, it stops being a display and becomes a trade instrument. The rules then cover approval, the unit on the screen, and the paper trail behind the invoice, not only the pipe the meter is bolted to.</p>\n<p>It works like a grocery scale. The scale can be precise in the back room and still be unfit for the checkout if it was never approved, sealed, and set to the unit the law recognizes. A BTU meter used for billing follows the same logic. Excellent hardware with the wrong paperwork produces a number you should not put on a bill.</p>\n<p>When thermal energy is measured for trade, Measurement Canada requirements cover approval, examination, and certification (<a href=\"https://ised-isde.canada.ca/site/measurement-canada/en/laws-and-requirements/terms-and-conditions-approval-thermal-energy-meters\">Measurement Canada, terms and conditions for approval of thermal energy meters</a>). Legal units sit inside that same approval framework. A meter that only shows BTUs can look familiar to a building operator and still fail the billing test if the legally displayed thermal energy unit has to be joules, watt-hours, or a decimal multiple of those units.</p>\n<p><a id=\"three-questions-to-ask-before-you-sign\"></a></p>\n<h3>Three questions to ask before you sign</h3>\n<ul>\n<li><strong>Is the meter approved for the intended billing use?</strong> Approval for heating in general is not the same thing as approval for the way you will use it, including whether the meter measures heating, cooling, or both.</li>\n<li><strong>Which unit is legally displayed?</strong> If the bill says BTU and the approved register shows watt-hours, the two figures will not line up unless someone can show the conversion. That gap is a common source of tenant disputes.</li>\n<li><strong>How are heating and cooling energy separated?</strong> A device serving both a hot-water loop and a chilled-water loop has to keep the two streams distinguishable. Otherwise a summer cooling charge and a winter heating charge collapse into one total.</li>\n</ul>\n<p>Accuracy lives in the installation, not in a single line on a datasheet. The temperature sensors need to be a matched pair, with good thermal contact, on the correct side of the loop. The flow sensor has to be sized for the flow that loop sees. The calculator has to be set for the fluid in the pipe. A flawless calculator fed by mismatched sensors reports a precise, wrong number. Two thermometers that each sit one degree off in opposite directions make the temperature difference, the part the energy calculation multiplies, wrong by two degrees on every reading.</p>\n<blockquote>\n<p>A tenant audit doesn&#39;t ask how accurate the meter is on paper. It asks which approved device produced the number, in which unit, over which dates, and against which bill.</p>\n</blockquote>\n<p><a id=\"where-the-readings-go-after-billing\"></a></p>\n<h3>Where the readings go after billing</h3>\n<p>Federal benchmarking guidance is explicit about scope. Building energy reporting must account for all fuel types, separate metering may be needed for each building, and accurate utility data underpins benchmarking and building-performance standards (<a href=\"https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/energy-star/buildings/benchmarking-frequently-asked-questions.html\">Natural Resources Canada benchmarking FAQ</a>). A thermal meter is a reporting input as well as a billing one. Ask whether interval data can be exported, whether heating and cooling stay separately identifiable, how common-area loads are handled, and whether the reading reconciles with the whole-building gas, electricity, or steam bill.</p>\n<p>More meters do not automatically produce a better benchmark. A plant total that leaves out distribution losses, or a thermal meter that mixes domestic hot water with space heating, creates intensity comparisons that look exact and mean little. The boundary of what the meter includes has to match the boundary of the report.</p>\n<p>If approval language is unfamiliar, this overview of <a href=\"https://www.axismeter.com/blog/measurement-canada-approved-meters\">Measurement Canada approved meters</a> explains how approval, inspection, and sealing fit together. Outside Canada the rules differ, so confirm local metrology requirements rather than assuming a Canadian approval status travels with the equipment.</p>\n<p><a id=\"confirm-a-btu-meter-fits-your-building-before-you-commit\"></a></p>\n<h2>Confirm a BTU Meter Fits Your Building Before You Commit</h2>\n<p>Most buildings don&#39;t need a thermal meter, and the ones that do usually need it badly. Five questions sort the two groups.</p>\n<ol>\n<li><strong>Is heating or cooling produced centrally and shared across suites or tenants?</strong> A single boiler or chiller serving many occupants is the precondition.</li>\n<li><strong>Do you need to allocate energy by measured use rather than floor area?</strong> If occupants already accept a square-footage split, metering adds cost without resolving a dispute.</li>\n<li><strong>Can you trace each loop to a clear boundary?</strong> If nobody can say which branch serves which suite, the meter has nowhere sensible to go yet.</li>\n<li><strong>Do you need readings that feed benchmarking or reporting?</strong> Interval data that reconciles with whole-building bills is the point; a monthly total nobody uses isn&#39;t.</li>\n<li><strong>Is the meter approved for billing in your jurisdiction?</strong> Approval status, not price, decides whether the number survives scrutiny.</li>\n</ol>\n<p>The five checks map onto the installation itself.</p>\n<p><img src=\"https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/3bbe9685-848c-4d0f-bfa9-48b82a0c6d43/what-is-a-btu-meter-building-checklist.jpg\" alt=\"A five-step checklist illustrating the requirements for installing a BTU meter in a building system.\"></p>\n<p>If most answers are yes, the next step is a <strong>system assessment</strong> of the building&#39;s HVAC configuration, which produces a metering design specific to that building&#39;s piping and loops. That&#39;s how thermal submetering begins at Axis Meter Solutions: we evaluate the building&#39;s HVAC configuration, design the thermal metering solution around it, and offer a free consultation with a submetering specialist about your property, with no obligation.</p>\n<p>If most answers are no, a simpler route often serves better. A temperature log, a schedule review and a well-commissioned submeter can answer the same question for far less money.</p>\n<p>Four items make the first conversation productive:</p>\n<ul>\n<li><strong>Heating and cooling drawings</strong>, so the loops and branches can be traced before anyone walks the building.</li>\n<li><strong>Twelve months of utility bills</strong>, covering gas, electricity and any district energy invoices.</li>\n<li><strong>A suite and common-area list</strong>, showing which spaces are separately occupied.</li>\n<li><strong>Any tenant billing rules already in place</strong>, whether in leases, bylaws or a cost-allocation policy.</li>\n</ul>\n<p>Start the assessment only after the loop map and the bills are in hand, and confirm approval requirements with the relevant measurement authority before equipment is ordered.</p>\n<hr>\n<p>Axis Meter Solutions delivers thermal submetering as a complete program: certified thermal meters installed on each unit&#39;s heating and cooling lines, automated consumption data collection, tenant billing, and ongoing maintenance and compliance planning for the life of the agreement, with no upfront capital cost to the owner. If your building has a central boiler or chiller and suites are still sharing the cost by floor area, visit <a href=\"https://axismeter.com\">Axis Meter Solutions</a> to begin with a system assessment of your piping and loops.</p>",
+  "tags": [
+    "BTU meter",
+    "thermal energy meter",
+    "heat metering",
+    "submetering",
+    "multi-unit buildings"
+  ],
+  "title": "What Is a BTU Meter? How It Measures Heat in Buildings",
+  "updatedAt": "2026-12-23T06:48:18.498Z"
+}
