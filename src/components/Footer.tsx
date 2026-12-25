@@ -24,7 +24,7 @@ const residentLinks = [
   { name: "Help Centre", href: "/help" },
   { name: "Resident Information", href: "/residents" },
   { name: "Frequently Asked Questions", href: "/faq" },
-  { name: "My Account Login", href: "https://myaccount.axismeter.com", external: true },
+  { name: "My Account Login", href: "/account" },
 ];
 
 const legalLinks = [
@@ -92,13 +92,7 @@ export function Footer() {
             <ul className="space-y-2">
               {residentLinks.map((link) => (
                 <li key={link.href}>
-                  {"external" in link ? (
-                    <a href={link.href} target="_blank" rel="noopener noreferrer" className="hover:text-accent transition-colors text-sm">
-                      {link.name} ↗
-                    </a>
-                  ) : (
-                    <Link href={link.href} className="hover:text-accent transition-colors text-sm">{link.name}</Link>
-                  )}
+                  <Link href={link.href} className="hover:text-accent transition-colors text-sm">{link.name}</Link>
                 </li>
               ))}
             </ul>
