@@ -83,14 +83,12 @@ export function Navbar() {
             <a href="tel:+12267025500" className="text-gray-300 hover:text-white transition-colors text-sm">
               📞 226-702-5500
             </a>
-            <a
-              href="https://myaccount.axismeter.com"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              href="/account"
               className="border border-accent text-accent hover:bg-accent hover:text-navy font-semibold px-5 py-2 rounded-lg transition-colors"
             >
               Log In
-            </a>
+            </Link>
             <Link
               href="/contact"
               className="bg-accent hover:bg-accent-dark text-navy font-semibold px-6 py-2.5 rounded-lg transition-colors"
@@ -148,15 +146,13 @@ export function Navbar() {
             <Link href="/how-it-works" className="block py-2 text-gray-300 hover:text-white" onClick={() => setMobileOpen(false)}>How It Works</Link>
             <Link href="/about" className="block py-2 text-gray-300 hover:text-white" onClick={() => setMobileOpen(false)}>About</Link>
 
-            <a
-              href="https://myaccount.axismeter.com"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              href="/account"
               className="block py-2 text-gray-300 hover:text-white"
               onClick={() => setMobileOpen(false)}
             >
-              Log In → My Account
-            </a>
+              Log In
+            </Link>
             <a href="tel:+12267025500" className="block py-2 text-accent hover:text-white">
               📞 226-702-5500
             </a>
