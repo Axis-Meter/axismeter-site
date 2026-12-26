@@ -1,0 +1,2168 @@
+{
+  "_createdAt": "2026-12-26T06:43:40Z",
+  "_id": "outrank-1304c1d5-ea60-42b0-89d1-a5a17d4ad7f7",
+  "_rev": "rrimNiVcixHc9ncyHW7kOh",
+  "_type": "blogPost",
+  "_updatedAt": "2026-12-26T06:43:40Z",
+  "author": "Axis Meter Solutions",
+  "body": [
+    {
+      "_key": "071b6a8dc14b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "799cb8386372",
+          "_type": "span",
+          "marks": [],
+          "text": "The bill arrives and the number is wrong. Not slightly wrong: a jump big enough that you check the account number twice and then the service address. Your first thought is a leak, or a broken meter, or the neighbour's irrigation somehow landing on your account."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a06a9645e771",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "adc0999dd199",
+          "_type": "span",
+          "marks": [],
+          "text": "People often skip the arithmetic and go straight to the tap. A "
+        },
+        {
+          "_key": "5807b4bbaa8a",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "high water bill"
+        },
+        {
+          "_key": "c20e9efa769b",
+          "_type": "span",
+          "marks": [],
+          "text": " has four possible parents, and they look identical on the summary line. You used more water. Your utility charges more per unit than it did last quarter. A fixed charge, sewer charge or billing period moved. Or the reading itself is wrong. Until you know which of those happened, calling a plumber is a guess and halving your shower time is a distraction."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a4849971ea08",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0e8652abf4ec",
+          "_type": "span",
+          "marks": [],
+          "text": "Table of Contents"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "665e22582a91",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a659680e3b63",
+          "_type": "span",
+          "marks": [
+            "30cc070fe1c7"
+          ],
+          "text": "Start With a High Water Bill Triage"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "30cc070fe1c7",
+          "_type": "link",
+          "href": "#start-with-a-high-water-bill-triage"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "5f408ece7877",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4ca1c5530eb4",
+          "_type": "span",
+          "marks": [
+            "1b2de0ac083f"
+          ],
+          "text": "Audit the Bill Before Blaming a Leak"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "1b2de0ac083f",
+          "_type": "link",
+          "href": "#audit-the-bill-before-blaming-a-leak"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "cb0233b6771f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "fb5ff1ea16a4",
+          "_type": "span",
+          "marks": [
+            "d3269558e565"
+          ],
+          "text": "Find Hidden Leaks With a Meter Test"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "d3269558e565",
+          "_type": "link",
+          "href": "#find-hidden-leaks-with-a-meter-test"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "442f7a7bcba1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "24098cd178eb",
+          "_type": "span",
+          "marks": [
+            "8b73d231bc08"
+          ],
+          "text": "Handle Multifamily and Shared-Meter Bills"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "8b73d231bc08",
+          "_type": "link",
+          "href": "#handle-multifamily-and-shared-meter-bills"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "330dade1b69d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6462b0d3747a",
+          "_type": "span",
+          "marks": [
+            "82283bbdf13e"
+          ],
+          "text": "Build the baseline before you look for a culprit"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "82283bbdf13e",
+          "_type": "link",
+          "href": "#build-the-baseline-before-you-look-for-a-culprit"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "1d564795961c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e99df178ee3c",
+          "_type": "span",
+          "marks": [
+            "d8560f2d3487"
+          ],
+          "text": "List the allocation method before you accuse anyone"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "d8560f2d3487",
+          "_type": "link",
+          "href": "#list-the-allocation-method-before-you-accuse-anyone"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "0f26c429b287",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1d55f1264407",
+          "_type": "span",
+          "marks": [
+            "b7bf80a393f5"
+          ],
+          "text": "Close the case only when consumption returns to baseline"
+        }
+      ],
+      "level": 2,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "b7bf80a393f5",
+          "_type": "link",
+          "href": "#close-the-case-only-when-consumption-returns-to-baseline"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "fd7f9a57b03a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6d3b710b843c",
+          "_type": "span",
+          "marks": [
+            "8dbcea43c174"
+          ],
+          "text": "Choose the Next Action for Your High Water Bill"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [
+        {
+          "_key": "8dbcea43c174",
+          "_type": "link",
+          "href": "#choose-the-next-action-for-your-high-water-bill"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "69333f93317b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ee977557e7c1",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "82e27535e788",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e7d6b6deb75d",
+          "_type": "span",
+          "marks": [],
+          "text": "Start With a High Water Bill Triage"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "11c001d1846b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "bcc4399bdb75",
+          "_type": "span",
+          "marks": [],
+          "text": "Pull out your last three bills and put them side by side. On each one you need two figures: the "
+        },
+        {
+          "_key": "ce1c629666f5",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "consumption in gallons or CCF"
+        },
+        {
+          "_key": "45c96fede0d5",
+          "_type": "span",
+          "marks": [],
+          "text": " and the "
+        },
+        {
+          "_key": "6258862bc6fd",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "number of days in the billing period"
+        },
+        {
+          "_key": "9ce870e6654c",
+          "_type": "span",
+          "marks": [],
+          "text": ". Everything else follows from that comparison."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "80cb74379e0a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7f65d2b8052c",
+          "_type": "span",
+          "marks": [],
+          "text": "Compare against your own history, not a state average. Averages conceal enormous variation between suppliers: the California State Water Resources Control Board reported that "
+        },
+        {
+          "_key": "ec79a179f727",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "1,024 systems charged more than the state average"
+        },
+        {
+          "_key": "59382db952f5",
+          "_type": "span",
+          "marks": [],
+          "text": " for the same 6-CCF monthly usage in 2015, including 16 systems that charged at least twice the average. A number that reads normal statewide can be high on your system, and the reverse is just as common. Your prior actual reads are the only honest benchmark you have."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a0c517ad5b67",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0558ba83f9d0",
+          "_type": "span",
+          "marks": [],
+          "text": "Observed pattern"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9ccfa70e53df",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b03721f2fe97",
+          "_type": "span",
+          "marks": [],
+          "text": "Likely cause"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8c2a6bee32cd",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a8c4a6358584",
+          "_type": "span",
+          "marks": [],
+          "text": "First action"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "964f181e7646",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "9ef75aea3af1",
+          "_type": "span",
+          "marks": [],
+          "text": "Usage in gallons rose while rates stayed unchanged"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "44da0ababc05",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a985cce27521",
+          "_type": "span",
+          "marks": [],
+          "text": "Likely leak or extra consumption"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "873db3cb329b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ca6aef1ab572",
+          "_type": "span",
+          "marks": [],
+          "text": "Compare interval reads, then run the meter test"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f441533a3674",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "cfed0d3e94e7",
+          "_type": "span",
+          "marks": [],
+          "text": "Gallons stayed flat but the bill increased"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1ae8736bc0fd",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ac33cb6572f2",
+          "_type": "span",
+          "marks": [],
+          "text": "Rate, fixed charge, sewer charge or billing-period change"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "88639edf43cd",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "93cc622bb79f",
+          "_type": "span",
+          "marks": [],
+          "text": "Ask the utility to itemize charges"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2743e043e8d2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "13dc6ddab0e3",
+          "_type": "span",
+          "marks": [],
+          "text": "Prior reads were estimated"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "34d811037ff9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "af60eb0a0fe9",
+          "_type": "span",
+          "marks": [],
+          "text": "Read or billing-period error"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "22572a663bde",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c16a485d9fb9",
+          "_type": "span",
+          "marks": [],
+          "text": "Request actual-read history and reconciliation"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a32b5f200a62",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5ac477150f54",
+          "_type": "span",
+          "marks": [],
+          "text": "Unit charge rose without a matching master-meter spike"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a13add3d787d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2d04fad78043",
+          "_type": "span",
+          "marks": [],
+          "text": "Allocation or occupancy change"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3ed452a52bd6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c63512994b4b",
+          "_type": "span",
+          "marks": [],
+          "text": "Request the formula and start and end readings"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6ac1d4465e7e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "402ce46de96e",
+          "_type": "span",
+          "marks": [],
+          "text": "Continuous meter movement with every fixture off"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "18cab7040d61",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "811dc9ab65dd",
+          "_type": "span",
+          "marks": [],
+          "text": "Customer-side leak"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2b57daaef265",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d9f2865d7691",
+          "_type": "span",
+          "marks": [],
+          "text": "Isolate plumbing and arrange a repair"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a3f375b80ff8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d73921e4c52a",
+          "_type": "span",
+          "marks": [],
+          "text": "Two situations skip this table entirely. If water is visibly pooling in a unit, a stairwell or a parking garage, shut off the main supply and get urgent help; a billing question can wait until the floor is dry. And if the meter sits in a locked vault, behind dense landscaping or under a grate you can't lift safely, arrange a utility reading rather than guessing at the dial."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e05da3737a3c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "592fda27f730",
+          "_type": "span",
+          "marks": [],
+          "text": "By the end of the comparison you should know which of four jobs you're doing: a usage review, a meter leak test, a bill challenge or an allocation review. Pick the one the evidence points to and leave the others alone for now."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3849eb464e24",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3f6042ccafd6",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c909fff577fd",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "51a1a5b99ec0",
+          "_type": "span",
+          "marks": [],
+          "text": "Audit the Bill Before Blaming a Leak"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "76cdcdf2229e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "77de8515b929",
+          "_type": "span",
+          "marks": [],
+          "text": "Identical consumption does not guarantee an identical bill. Rates, fixed charges and billing days can move the total without any change in water use. That is why the bill audit comes before any leak repair."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b8deb10cbfd6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4ebc9359f69f",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Put both bills and the applicable rate schedule side by side."
+        },
+        {
+          "_key": "10c6d77357c0",
+          "_type": "span",
+          "marks": [],
+          "text": " Record the start and end dates, the number of billing days, and whether each read is actual or estimated. Two estimated reads can either hide a real spike or manufacture one, so do not treat their difference as verified consumption."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c03f5edbe936",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ef8790bfcd2d",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Recalculate consumption yourself."
+        },
+        {
+          "_key": "5a1f4ad334ec",
+          "_type": "span",
+          "marks": [],
+          "text": " Subtract the prior read from the current read and compare the result with the billed CCF. If your utility bills in CCF, "
+        },
+        {
+          "_key": "c46e7a540986",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "1 CCF = 748 gallons"
+        },
+        {
+          "_key": "d3138736e1de",
+          "_type": "span",
+          "marks": [],
+          "text": ", so a 6-CCF reading equals "
+        },
+        {
+          "_key": "a0ca3936799b",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "4,488 gallons"
+        },
+        {
+          "_key": "4199258a0319",
+          "_type": "span",
+          "marks": [],
+          "text": ". Use the "
+        },
+        {
+          "_key": "f9252617787b",
+          "_type": "span",
+          "marks": [
+            "de978bffc888"
+          ],
+          "text": "guide to reading a water meter"
+        },
+        {
+          "_key": "1321d255dbfe",
+          "_type": "span",
+          "marks": [],
+          "text": " to confirm the register values before challenging the arithmetic."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [
+        {
+          "_key": "de978bffc888",
+          "_type": "link",
+          "href": "https://www.axismeter.com/blog/how-to-read-a-water-meter"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "f3339b2f7d05",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0b4de9c62d17",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Rebuild each charge line."
+        },
+        {
+          "_key": "a0db73d6f2d3",
+          "_type": "span",
+          "marks": [],
+          "text": " Use the current rate schedule to recompute volumetric water, the fixed service charge, sewer, taxes and fees. A higher total with unchanged CCF points to the rate or charge lines rather than household use."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "4663763a8c65",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6015ac8f724b",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Normalize for the calendar."
+        },
+        {
+          "_key": "323d564de942",
+          "_type": "span",
+          "marks": [],
+          "text": " Divide total gallons by billing days before judging the result. A 35-day cycle can look like a spike beside a 28-day cycle even when daily use is normal."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c01ff65ca7ed",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6def30bf1358",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Ask for the explanation in writing."
+        },
+        {
+          "_key": "23b28e4564b4",
+          "_type": "span",
+          "marks": [],
+          "text": " Request an itemization of rate changes, estimated-read true-ups and carried-forward balances, plus the actual-read history if either read was estimated. A summarized answer over the phone gives you no lines to recalculate."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6658001b79b4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0203ffb2adba",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Practical rule:"
+        },
+        {
+          "_key": "708220c590d5",
+          "_type": "span",
+          "marks": [],
+          "text": " flat gallons send the audit to the rate schedule and charge lines. A leak test cannot explain a higher total."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "f78a35115b6d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3b4aedb2ef6b",
+          "_type": "span",
+          "marks": [],
+          "text": "In a worked case, the total jumps while the consumption column shows the same CCF on both bills. With no change in household use, a leak test would spend an afternoon without explaining the increase. Recalculating the charge lines isolates the movement to the pricing or billing side."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d217b0ab097d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6857f2f7122e",
+          "_type": "span",
+          "marks": [],
+          "text": "Rate increases are a genuine driver, not a footnote. The "
+        },
+        {
+          "_key": "cbcf7c18a1fd",
+          "_type": "span",
+          "marks": [
+            "1e0b181ec676"
+          ],
+          "text": "2026 Drinking Water Needs Assessment"
+        },
+        {
+          "_key": "006e6c177903",
+          "_type": "span",
+          "marks": [],
+          "text": " from the State Water Resources Control Board identified "
+        },
+        {
+          "_key": "68f949ccd87b",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "91 community water systems, 3.2%, with a high drinking-water affordability burden in 2025"
+        },
+        {
+          "_key": "b0455b9a27d5",
+          "_type": "span",
+          "marks": [],
+          "text": ", and "
+        },
+        {
+          "_key": "03879b0c88a5",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "372 systems, 13.2%, with a medium burden"
+        },
+        {
+          "_key": "4611947b00ff",
+          "_type": "span",
+          "marks": [],
+          "text": ", while warning that households facing high housing costs and poverty may have little disposable income to absorb future customer-charge increases. Local water rates have also been rising in many systems, so compare the current rate schedule with the one used on the prior bill."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "1e0b181ec676",
+          "_type": "link",
+          "href": "https://water.waterboards.ca.gov/drinking_water/certlic/drinkingwater/documents/needs/2026needsassessment.pdf"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "75f935c367d6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5e0850391d59",
+          "_type": "span",
+          "marks": [],
+          "text": "Reducing water use cannot offset a rate-driven increase when consumption is flat. Correcting a billing error and obtaining assistance with higher rates are separate requests, each with its own documentation. A usage target alone will miss the problem."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6155d00c00a0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "782485a3f177",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1c425d19266b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0fad6fc385cc",
+          "_type": "span",
+          "marks": [],
+          "text": "Find Hidden Leaks With a Meter Test"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "898a00afa090",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ba575a876915",
+          "_type": "span",
+          "marks": [],
+          "text": "A stationary meter narrows the problem; it does not explain the bill. Run this test to separate active usage from a reading or rate issue before scheduling repairs. It measures flow, not the price per unit or a shared-meter allocation, so it cannot explain every high bill on its own."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b7ac4dbd4c2e",
+      "_type": "externalImage",
+      "alt": "An infographic detailing a five-step process for homeowners to detect hidden water leaks using a meter test.",
+      "url": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/65c0f3ee-6f7b-45e2-8e68-c0eb1aa5ac79/high-water-bill-leak-detection.jpg"
+    },
+    {
+      "_key": "4fa028c8683d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1f43079855df",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Photograph the register and note the time."
+        },
+        {
+          "_key": "8f9e89fae1e7",
+          "_type": "span",
+          "marks": [],
+          "text": " Capture the whole face, including the numbers you cannot parse yet. Record the date, hour, and starting reading so the later comparison has a clear baseline."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2ee02217e33e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ba01b1385601",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Shut off every fixture, not just the taps."
+        },
+        {
+          "_key": "93544bc08e79",
+          "_type": "span",
+          "marks": [],
+          "text": " Turn off irrigation controllers, hose bibs, the dishwasher, the washing machine, and any water softener mid-cycle. A softener regenerating at 2 a.m. can produce the same flow pattern as a leak."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "094bce90716b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "07e963cdc978",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Watch the low-flow indicator, then come back."
+        },
+        {
+          "_key": "2ce5579358c1",
+          "_type": "span",
+          "marks": [],
+          "text": " The small triangle or star moves before the drum numbers do. Check it immediately, wait two hours, and check again while recording both readings. A quick glance at the total can miss early movement."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "85adb0c54404",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c374f91c3c52",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Isolate one appliance at a time."
+        },
+        {
+          "_key": "3f4dfe6ee6dd",
+          "_type": "span",
+          "marks": [],
+          "text": " Start with toilets, since a flapper that fails to seal can cause a silent leak. Drop in a dye tablet, watch for colour in the bowl, and listen for the fill valve between flushes. Then close each irrigation zone and check the water heater and accessible customer-side piping."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c4c5bbd67a63",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4309c150eb0f",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Go after what fixture checks cannot reach."
+        },
+        {
+          "_key": "94af820074d4",
+          "_type": "span",
+          "marks": [],
+          "text": " Slab leaks, buried service lines, and intermittent softener cycles can keep running after every visible fixture is off. If the meter still moves, bring in a specialist in "
+        },
+        {
+          "_key": "b5e515a8d376",
+          "_type": "span",
+          "marks": [
+            "b210cd6ed565"
+          ],
+          "text": "home leak detection and repair"
+        },
+        {
+          "_key": "ad72a3e26185",
+          "_type": "span",
+          "marks": [],
+          "text": " who can use acoustic listening equipment on the buried line instead of opening a floor speculatively. For interior piping, the guidance on "
+        },
+        {
+          "_key": "00338986f50a",
+          "_type": "span",
+          "marks": [
+            "fffbb1d23e0b"
+          ],
+          "text": "water leak detection in walls"
+        },
+        {
+          "_key": "4c087ec22072",
+          "_type": "span",
+          "marks": [],
+          "text": " explains where moisture meters and thermal imaging earn their keep."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [
+        {
+          "_key": "b210cd6ed565",
+          "_type": "link",
+          "href": "https://jmjplumbing.com/residential/leak-detection-repair/"
+        },
+        {
+          "_key": "fffbb1d23e0b",
+          "_type": "link",
+          "href": "https://www.axismeter.com/blog/water-leak-detection-in-walls"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "a809c948d1cb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "97ef33b93b06",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Retest after the repair and keep the paperwork."
+        },
+        {
+          "_key": "30e7119c28d2",
+          "_type": "span",
+          "marks": [],
+          "text": " Photograph the meter again, save the plumber's invoice, and review one clean billing cycle of readings. That confirmation separates a fixed leak from one that merely paused during the test."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5b995af78d89",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "83e23bc4c625",
+          "_type": "span",
+          "marks": [],
+          "text": "A meter that sits still during a ten-minute visit proves almost nothing. The two-hour recheck catches slow leaks, and the next interval read gives you another checkpoint before you commit to a repair."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "51effb665df0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "60c5270bfe4a",
+          "_type": "span",
+          "marks": [],
+          "text": "Low-flow leaks can escape a short test, so a stationary dial and a quiet house do not close the case. Compare interval readings before deciding there is nothing to repair."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "70689448e9e2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7123530c8a05",
+          "_type": "span",
+          "marks": [],
+          "text": "Meter result"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "96e830259725",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "96c54cab4c40",
+          "_type": "span",
+          "marks": [],
+          "text": "Likely source"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "3923d8d344a3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4ce6385c6a73",
+          "_type": "span",
+          "marks": [],
+          "text": "Next step"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ee09f13a3e92",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5daf5d5eea51",
+          "_type": "span",
+          "marks": [],
+          "text": "Dial still moves after two hours"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a7e9beb6d71e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8e6b98abfb39",
+          "_type": "span",
+          "marks": [],
+          "text": "Customer-side leak"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d8aed38baa62",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6f4ee4cfb31e",
+          "_type": "span",
+          "marks": [],
+          "text": "Isolate toilets, irrigation and water heater one at a time"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e94f49400860",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ee1ca1f9c870",
+          "_type": "span",
+          "marks": [],
+          "text": "Movement stops after one toilet is isolated"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "f2ce16d25b33",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "02b6705cddf9",
+          "_type": "span",
+          "marks": [],
+          "text": "Running toilet flapper"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "7ce2f246c5e6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b0910f854e4d",
+          "_type": "span",
+          "marks": [],
+          "text": "Replace the flapper, then retest"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "955bcb91fcbe",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f7b52c032fa8",
+          "_type": "span",
+          "marks": [],
+          "text": "Movement continues with irrigation valves closed"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "18e9c102fe0f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0796a2578344",
+          "_type": "span",
+          "marks": [],
+          "text": "Buried service line, slab or softener cycle"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ee5c27ebae7d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7ebf974d06ed",
+          "_type": "span",
+          "marks": [],
+          "text": "Call a plumber or the utility rather than digging blindly"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "70a612c1a2fa",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "850666c6c2d0",
+          "_type": "span",
+          "marks": [],
+          "text": "Dial stays still for two hours"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a9b6b2c33bfd",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "66b7813f07e6",
+          "_type": "span",
+          "marks": [],
+          "text": "No flow during the test interval; a low-flow leak can still be missed"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6b692a3e670d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "2f7ff26329d5",
+          "_type": "span",
+          "marks": [],
+          "text": "Compare the next interval read before closing the case"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "fecd7fb15737",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "cb307a369fa6",
+          "_type": "span",
+          "marks": [],
+          "text": "Bill is high but dial is still with all use off"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "816cb47ffabd",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "63fba1205d04",
+          "_type": "span",
+          "marks": [],
+          "text": "No flow during the test; the read may be wrong or usage may fall outside the test window"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0a81a638b331",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5fa7ca403ab3",
+          "_type": "span",
+          "marks": [],
+          "text": "Ask the utility to verify the meter and the reading"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "546e2643040c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ae90639d189f",
+          "_type": "span",
+          "marks": [],
+          "text": "The walkthrough shows the same fixture-off test and isolation order."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ea5e9fb82282",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ba2c6a971698",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b450b58aca0b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "fc385e21f3c6",
+          "_type": "span",
+          "marks": [],
+          "text": "Handle Multifamily and Shared-Meter Bills"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "d3b0dbb68be4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "627275b361d6",
+          "_type": "span",
+          "marks": [],
+          "text": "One master meter feeding a dozen suites can make a high charge look like a leak when the cause sits elsewhere. Separate three questions before ordering a repair: how much water the building used, what rates applied, and how the master bill was divided among units."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "9c0f55dc886e",
+      "_type": "externalImage",
+      "alt": "An infographic showing how to manage and allocate shared utility costs for Canadian multifamily property buildings.",
+      "url": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/3f895399-cd36-4543-95b1-6b98b3c326a3/high-water-bill-utility-management.jpg"
+    },
+    {
+      "_key": "8c2611ba12a3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "bbb75989e24c",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ee45616bc7ca",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "36197d96fbe9",
+          "_type": "span",
+          "marks": [],
+          "text": "Build the baseline before you look for a culprit"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "88a2a5c63d53",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a16623821982",
+          "_type": "span",
+          "marks": [],
+          "text": "Start with at least the prior billing history, then normalize for billing days, occupancy and vacancy, and the seasonal irrigation load. Split whole-property consumption into dwelling or tenant meters, irrigation, common areas, and any unmetered process loads. Rank anomalies by both absolute gallons and percentage change. A small percentage shift in a large building can still represent a large volume, while a 15% jump in one small unit can be dismissed as only a few hundred gallons."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "71be86cb4fd7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "bf7be6d01989",
+          "_type": "span",
+          "marks": [],
+          "text": "Context decides the diagnosis. A rise in dry weather that tracks the watering schedule points to irrigation; the same rise with no weather or vacancy change needs a unit-level consumption check. Axis Meter's "
+        },
+        {
+          "_key": "280f82d4066b",
+          "_type": "span",
+          "marks": [
+            "9a53cd145913"
+          ],
+          "text": "submetering program for apartment buildings"
+        },
+        {
+          "_key": "a18d7b275d6a",
+          "_type": "span",
+          "marks": [],
+          "text": " collects water meter readings remotely, without entering every suite, and can provide unit-level consumption data when local rules and lease terms permit usage-based billing."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "9a53cd145913",
+          "_type": "link",
+          "href": "https://www.axismeter.com/blog/submetering-water-apartments"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "03860be01cf7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b4885208a39e",
+          "_type": "span",
+          "marks": [],
+          "text": "Stable gallons with a higher charge call for a rate or allocation check before recommending a leak repair. Rising gallons without matching irrigation or occupancy changes point to a possible usage increase. A mismatch between master and unit reads points to a read or allocation error."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "b5b52aac3fc7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "c495886d1aec",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2d4bebbbd116",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7e015774b67e",
+          "_type": "span",
+          "marks": [],
+          "text": "List the allocation method before you accuse anyone"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "a5b49cb60900",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e81bda3a8feb",
+          "_type": "span",
+          "marks": [],
+          "text": "With shared meters, a high charge can reflect the allocation method rather than an unusually thirsty household. California's "
+        },
+        {
+          "_key": "7ac2e48f4bc0",
+          "_type": "span",
+          "marks": [
+            "f5c79feed696"
+          ],
+          "text": "2026 landlord and tenant guide"
+        },
+        {
+          "_key": "9280733987c7",
+          "_type": "span",
+          "marks": [],
+          "text": " notes that older buildings may lack separate water meters or submeters, leaving tenants uncertain how landlords calculate shared water and sewer charges."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "f5c79feed696",
+          "_type": "link",
+          "href": "https://www.dre.ca.gov/Publications/ResourceGuidebook/2026_Landlord_Tenant_Guide.pdf"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "f5031cbe9851",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "37e8f2a068c2",
+          "_type": "span",
+          "marks": [],
+          "text": "Ask for these documents in writing, in this order:"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e236ce1866dc",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "11d215b6414e",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Meter structure:"
+        },
+        {
+          "_key": "fc1a915d96b2",
+          "_type": "span",
+          "marks": [],
+          "text": " how many meters serve the property, what each one feeds, and whether any unit is unmetered."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5c876cdc113a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "54db49572fc3",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Allocation formula:"
+        },
+        {
+          "_key": "b516f2734a65",
+          "_type": "span",
+          "marks": [],
+          "text": " actual consumption, a ratio utility billing system, square footage, an occupancy estimate or a straight split."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5603df23424f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "218f957f233c",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "The provider invoice and rate schedule:"
+        },
+        {
+          "_key": "99b74831596f",
+          "_type": "span",
+          "marks": [],
+          "text": " the utility's own bill, the rates applied and the billing days, not just the property's summary."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0efbc28cc229",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "defa1d50e137",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Start and end readings:"
+        },
+        {
+          "_key": "9ed3c0359b39",
+          "_type": "span",
+          "marks": [],
+          "text": " for both the master meter and any unit meters."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d7c5b2f59d58",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "59bbddbcba2b",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Common-area and administrative charges:"
+        },
+        {
+          "_key": "100d158ff282",
+          "_type": "span",
+          "marks": [],
+          "text": " what is included and how it is apportioned."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "076536dd7967",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "887b6d5567a8",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "The dispute process:"
+        },
+        {
+          "_key": "6aad61e654a7",
+          "_type": "span",
+          "marks": [],
+          "text": " who reviews a challenge and by when."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "e330d951fbd6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1c2b64d85d34",
+          "_type": "span",
+          "marks": [],
+          "text": "Transparent allocation defuses a dispute even when total building consumption is completely normal."
+        }
+      ],
+      "markDefs": [],
+      "style": "blockquote"
+    },
+    {
+      "_key": "7e20fb1532b0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "b0c722176649",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ec96e4aea86a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "bcf7284eff3a",
+          "_type": "span",
+          "marks": [],
+          "text": "Close the case only when consumption returns to baseline"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "d1fb842756f8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "04ed78099d31",
+          "_type": "span",
+          "marks": [],
+          "text": "A defensible investigation compares the abnormal interval with prior consumption, actual reads, occupancy and irrigation, then checks the bill's rates and allocation formula. Four errors can lead to a bad conclusion: charging common-area irrigation to tenants, accepting estimated reads without validation, overlooking reverse flow or an incorrectly sized meter, and closing a file before post-repair consumption drops back to baseline. The closeout should record the abnormal interval, the verified reads, the probable source, the corrective action, and at least one later billing period or interval-data check. Verification has to come before anyone's charge is changed."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5e9e774d8736",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6b764ac14fcf",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "6401d13dcf50",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "cadd6d0e6752",
+          "_type": "span",
+          "marks": [],
+          "text": "Choose the Next Action for Your High Water Bill"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "8215f5a41318",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "730ec61fdcc7",
+          "_type": "span",
+          "marks": [],
+          "text": "Once the cause is confirmed, one action follows. Here is which one, and what it needs."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "d04f2f62f66c",
+      "_type": "externalImage",
+      "alt": "A helpful checklist providing actionable steps to address and reduce a high water bill.",
+      "url": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/12569a42-6b0f-47e0-bc5c-95372f504c0c/high-water-bill-checklist.jpg"
+    },
+    {
+      "_key": "c4e468c9ed52",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "e64bfbacbdf8",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Confirmed leak."
+        },
+        {
+          "_key": "1e828e1000dc",
+          "_type": "span",
+          "marks": [],
+          "text": " Book the repair, keep the invoice and the pre-repair photographs, and retest over one billing cycle. Ask the utility about a leak adjustment once the drop is documented."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ac77d37b9c37",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d2b4ed3574b6",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Estimated read or arithmetic error."
+        },
+        {
+          "_key": "92e1dbf458b7",
+          "_type": "span",
+          "marks": [],
+          "text": " Request a corrected bill plus the reconciliation showing how the total changed. Give the utility the actual read and the date you took it."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "4b5eaccde03f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "f3e723baeabe",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Rate-driven increase with stable gallons."
+        },
+        {
+          "_key": "fdbaa584e0dc",
+          "_type": "span",
+          "marks": [],
+          "text": " Ask for the rate details and any assistance or payment-plan options before changing habits. The stakes vary enormously by system: a peer-reviewed analysis of California water systems found 2015 monthly bills for 6 HCF ranged from "
+        },
+        {
+          "_key": "0c6fc4508e1d",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "$3.06 to $466"
+        },
+        {
+          "_key": "752431beeda7",
+          "_type": "span",
+          "marks": [],
+          "text": " across systems, a spread of more than 150 to 1, and concluded that water was generally affordable for median-income households but highly unaffordable for households living in poverty across a large share of water systems ("
+        },
+        {
+          "_key": "72b57d5e3385",
+          "_type": "span",
+          "marks": [
+            "a9511833d6c7"
+          ],
+          "text": "JAWRA analysis of California water affordability"
+        },
+        {
+          "_key": "9a629aadc0e3",
+          "_type": "span",
+          "marks": [],
+          "text": "). A household with stable consumption and a rising charge is facing a rate problem, not a conservation problem."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [
+        {
+          "_key": "a9511833d6c7",
+          "_type": "link",
+          "href": "https://efsa.onlinelibrary.wiley.com/doi/full/10.1111/1752-1688.70127"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "b17cbc9259cf",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "059c6890f29c",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Shared-meter dispute."
+        },
+        {
+          "_key": "721a0e28059f",
+          "_type": "span",
+          "marks": [],
+          "text": " Send the allocation document list from the previous step and ask for a written response with a date on it. Unresolved disputes go to the utility, the property manager or a qualified billing professional."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a3213343deb8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3c9e5b704ad4",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Repeated high-consumption alerts."
+        },
+        {
+          "_key": "a76f0f2b3b18",
+          "_type": "span",
+          "marks": [],
+          "text": " Review unit and common-area data before blaming occupants. Our water meters can flag units with unusually high consumption, and we install leak detection sensors in high-risk areas during metering installation; those sensors monitor 24/7 and alert the customer immediately if water is detected where it should not be. To request a property assessment, share the property location, unit count, piping configuration, current billing method, and whether remote readings, leak alerts or resident billing are needed."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c6f2a276750b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "cc7b8e6a9c99",
+          "_type": "span",
+          "marks": [],
+          "text": "If water is flooding a building, or flow continues with every fixture shut off, stop reading and shut the main supply, then call for help. That case does not wait for the next bill. In every other case, the smallest effective next step taken on verified reads and itemized charges beats a full conservation overhaul aimed at the wrong cause."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0cd15fc6cd42",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "5daaaee36b85",
+          "_type": "span",
+          "marks": [],
+          "text": "Axis Meter Solutions designs water submetering programs that separate unit consumption from common-area loads, with leak and flood detection included at every installation, so a bill spike has a number behind it instead of a guess. We work with multifamily, condominium and mixed-use owners across Canada and the United States, from assessment through installation and ongoing billing. Visit "
+        },
+        {
+          "_key": "51056c379799",
+          "_type": "span",
+          "marks": [
+            "e15ccd295508"
+          ],
+          "text": "Axis Meter Solutions"
+        },
+        {
+          "_key": "f1c0c4a6a68e",
+          "_type": "span",
+          "marks": [],
+          "text": " to request a property assessment and see what unit-level data would look like in your building."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "e15ccd295508",
+          "_type": "link",
+          "href": "https://axismeter.com"
+        }
+      ],
+      "style": "normal"
+    }
+  ],
+  "category": "Water",
+  "excerpt": "A high water bill? Follow a step-by-step triage, leak test and usage review to find the cause and choose your next action.",
+  "featuredImageUrl": "https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/55d40834-58c3-42e3-b757-33f7824f09e2/high-water-bill-plumbing-tools.jpg",
+  "noIndex": false,
+  "outrankId": "1304c1d5-ea60-42b0-89d1-a5a17d4ad7f7",
+  "publishedAt": "2026-12-26T06:43:37.485985+00:00",
+  "slug": {
+    "_type": "slug",
+    "current": "high-water-bill"
+  },
+  "source": "outrank",
+  "sourceHtml": "<p>The bill arrives and the number is wrong. Not slightly wrong: a jump big enough that you check the account number twice and then the service address. Your first thought is a leak, or a broken meter, or the neighbour&#39;s irrigation somehow landing on your account.</p>\n<p>People often skip the arithmetic and go straight to the tap. A <strong>high water bill</strong> has four possible parents, and they look identical on the summary line. You used more water. Your utility charges more per unit than it did last quarter. A fixed charge, sewer charge or billing period moved. Or the reading itself is wrong. Until you know which of those happened, calling a plumber is a guess and halving your shower time is a distraction.</p>\n<h2>Table of Contents</h2>\n<ul>\n<li><a href=\"#start-with-a-high-water-bill-triage\">Start With a High Water Bill Triage</a></li>\n<li><a href=\"#audit-the-bill-before-blaming-a-leak\">Audit the Bill Before Blaming a Leak</a></li>\n<li><a href=\"#find-hidden-leaks-with-a-meter-test\">Find Hidden Leaks With a Meter Test</a></li>\n<li><a href=\"#handle-multifamily-and-shared-meter-bills\">Handle Multifamily and Shared-Meter Bills</a><ul>\n<li><a href=\"#build-the-baseline-before-you-look-for-a-culprit\">Build the baseline before you look for a culprit</a></li>\n<li><a href=\"#list-the-allocation-method-before-you-accuse-anyone\">List the allocation method before you accuse anyone</a></li>\n<li><a href=\"#close-the-case-only-when-consumption-returns-to-baseline\">Close the case only when consumption returns to baseline</a></li>\n</ul>\n</li>\n<li><a href=\"#choose-the-next-action-for-your-high-water-bill\">Choose the Next Action for Your High Water Bill</a></li>\n</ul>\n<p><a id=\"start-with-a-high-water-bill-triage\"></a></p>\n<h2>Start With a High Water Bill Triage</h2>\n<p>Pull out your last three bills and put them side by side. On each one you need two figures: the <strong>consumption in gallons or CCF</strong> and the <strong>number of days in the billing period</strong>. Everything else follows from that comparison.</p>\n<p>Compare against your own history, not a state average. Averages conceal enormous variation between suppliers: the California State Water Resources Control Board reported that <strong>1,024 systems charged more than the state average</strong> for the same 6-CCF monthly usage in 2015, including 16 systems that charged at least twice the average. A number that reads normal statewide can be high on your system, and the reverse is just as common. Your prior actual reads are the only honest benchmark you have.</p>\n<table>\n<thead>\n<tr>\n<th>Observed pattern</th>\n<th>Likely cause</th>\n<th>First action</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Usage in gallons rose while rates stayed unchanged</td>\n<td>Likely leak or extra consumption</td>\n<td>Compare interval reads, then run the meter test</td>\n</tr>\n<tr>\n<td>Gallons stayed flat but the bill increased</td>\n<td>Rate, fixed charge, sewer charge or billing-period change</td>\n<td>Ask the utility to itemize charges</td>\n</tr>\n<tr>\n<td>Prior reads were estimated</td>\n<td>Read or billing-period error</td>\n<td>Request actual-read history and reconciliation</td>\n</tr>\n<tr>\n<td>Unit charge rose without a matching master-meter spike</td>\n<td>Allocation or occupancy change</td>\n<td>Request the formula and start and end readings</td>\n</tr>\n<tr>\n<td>Continuous meter movement with every fixture off</td>\n<td>Customer-side leak</td>\n<td>Isolate plumbing and arrange a repair</td>\n</tr>\n</tbody></table>\n<p>Two situations skip this table entirely. If water is visibly pooling in a unit, a stairwell or a parking garage, shut off the main supply and get urgent help; a billing question can wait until the floor is dry. And if the meter sits in a locked vault, behind dense landscaping or under a grate you can&#39;t lift safely, arrange a utility reading rather than guessing at the dial.</p>\n<p>By the end of the comparison you should know which of four jobs you&#39;re doing: a usage review, a meter leak test, a bill challenge or an allocation review. Pick the one the evidence points to and leave the others alone for now.</p>\n<p><a id=\"audit-the-bill-before-blaming-a-leak\"></a></p>\n<h2>Audit the Bill Before Blaming a Leak</h2>\n<p>Identical consumption does not guarantee an identical bill. Rates, fixed charges and billing days can move the total without any change in water use. That is why the bill audit comes before any leak repair.</p>\n<ol>\n<li><strong>Put both bills and the applicable rate schedule side by side.</strong> Record the start and end dates, the number of billing days, and whether each read is actual or estimated. Two estimated reads can either hide a real spike or manufacture one, so do not treat their difference as verified consumption.</li>\n<li><strong>Recalculate consumption yourself.</strong> Subtract the prior read from the current read and compare the result with the billed CCF. If your utility bills in CCF, <strong>1 CCF = 748 gallons</strong>, so a 6-CCF reading equals <strong>4,488 gallons</strong>. Use the <a href=\"https://www.axismeter.com/blog/how-to-read-a-water-meter\">guide to reading a water meter</a> to confirm the register values before challenging the arithmetic.</li>\n<li><strong>Rebuild each charge line.</strong> Use the current rate schedule to recompute volumetric water, the fixed service charge, sewer, taxes and fees. A higher total with unchanged CCF points to the rate or charge lines rather than household use.</li>\n<li><strong>Normalize for the calendar.</strong> Divide total gallons by billing days before judging the result. A 35-day cycle can look like a spike beside a 28-day cycle even when daily use is normal.</li>\n<li><strong>Ask for the explanation in writing.</strong> Request an itemization of rate changes, estimated-read true-ups and carried-forward balances, plus the actual-read history if either read was estimated. A summarized answer over the phone gives you no lines to recalculate.</li>\n</ol>\n<blockquote>\n<p><strong>Practical rule:</strong> flat gallons send the audit to the rate schedule and charge lines. A leak test cannot explain a higher total.</p>\n</blockquote>\n<p>In a worked case, the total jumps while the consumption column shows the same CCF on both bills. With no change in household use, a leak test would spend an afternoon without explaining the increase. Recalculating the charge lines isolates the movement to the pricing or billing side.</p>\n<p>Rate increases are a genuine driver, not a footnote. The <a href=\"https://water.waterboards.ca.gov/drinking_water/certlic/drinkingwater/documents/needs/2026needsassessment.pdf\">2026 Drinking Water Needs Assessment</a> from the State Water Resources Control Board identified <strong>91 community water systems, 3.2%, with a high drinking-water affordability burden in 2025</strong>, and <strong>372 systems, 13.2%, with a medium burden</strong>, while warning that households facing high housing costs and poverty may have little disposable income to absorb future customer-charge increases. Local water rates have also been rising in many systems, so compare the current rate schedule with the one used on the prior bill.</p>\n<p>Reducing water use cannot offset a rate-driven increase when consumption is flat. Correcting a billing error and obtaining assistance with higher rates are separate requests, each with its own documentation. A usage target alone will miss the problem.</p>\n<p><a id=\"find-hidden-leaks-with-a-meter-test\"></a></p>\n<h2>Find Hidden Leaks With a Meter Test</h2>\n<p>A stationary meter narrows the problem; it does not explain the bill. Run this test to separate active usage from a reading or rate issue before scheduling repairs. It measures flow, not the price per unit or a shared-meter allocation, so it cannot explain every high bill on its own.</p>\n<p><img src=\"https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/65c0f3ee-6f7b-45e2-8e68-c0eb1aa5ac79/high-water-bill-leak-detection.jpg\" alt=\"An infographic detailing a five-step process for homeowners to detect hidden water leaks using a meter test.\"></p>\n<ol>\n<li><strong>Photograph the register and note the time.</strong> Capture the whole face, including the numbers you cannot parse yet. Record the date, hour, and starting reading so the later comparison has a clear baseline.</li>\n<li><strong>Shut off every fixture, not just the taps.</strong> Turn off irrigation controllers, hose bibs, the dishwasher, the washing machine, and any water softener mid-cycle. A softener regenerating at 2 a.m. can produce the same flow pattern as a leak.</li>\n<li><strong>Watch the low-flow indicator, then come back.</strong> The small triangle or star moves before the drum numbers do. Check it immediately, wait two hours, and check again while recording both readings. A quick glance at the total can miss early movement.</li>\n<li><strong>Isolate one appliance at a time.</strong> Start with toilets, since a flapper that fails to seal can cause a silent leak. Drop in a dye tablet, watch for colour in the bowl, and listen for the fill valve between flushes. Then close each irrigation zone and check the water heater and accessible customer-side piping.</li>\n<li><strong>Go after what fixture checks cannot reach.</strong> Slab leaks, buried service lines, and intermittent softener cycles can keep running after every visible fixture is off. If the meter still moves, bring in a specialist in <a href=\"https://jmjplumbing.com/residential/leak-detection-repair/\">home leak detection and repair</a> who can use acoustic listening equipment on the buried line instead of opening a floor speculatively. For interior piping, the guidance on <a href=\"https://www.axismeter.com/blog/water-leak-detection-in-walls\">water leak detection in walls</a> explains where moisture meters and thermal imaging earn their keep.</li>\n<li><strong>Retest after the repair and keep the paperwork.</strong> Photograph the meter again, save the plumber&#39;s invoice, and review one clean billing cycle of readings. That confirmation separates a fixed leak from one that merely paused during the test.</li>\n</ol>\n<blockquote>\n<p>A meter that sits still during a ten-minute visit proves almost nothing. The two-hour recheck catches slow leaks, and the next interval read gives you another checkpoint before you commit to a repair.</p>\n</blockquote>\n<p>Low-flow leaks can escape a short test, so a stationary dial and a quiet house do not close the case. Compare interval readings before deciding there is nothing to repair.</p>\n<table>\n<thead>\n<tr>\n<th>Meter result</th>\n<th>Likely source</th>\n<th>Next step</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Dial still moves after two hours</td>\n<td>Customer-side leak</td>\n<td>Isolate toilets, irrigation and water heater one at a time</td>\n</tr>\n<tr>\n<td>Movement stops after one toilet is isolated</td>\n<td>Running toilet flapper</td>\n<td>Replace the flapper, then retest</td>\n</tr>\n<tr>\n<td>Movement continues with irrigation valves closed</td>\n<td>Buried service line, slab or softener cycle</td>\n<td>Call a plumber or the utility rather than digging blindly</td>\n</tr>\n<tr>\n<td>Dial stays still for two hours</td>\n<td>No flow during the test interval; a low-flow leak can still be missed</td>\n<td>Compare the next interval read before closing the case</td>\n</tr>\n<tr>\n<td>Bill is high but dial is still with all use off</td>\n<td>No flow during the test; the read may be wrong or usage may fall outside the test window</td>\n<td>Ask the utility to verify the meter and the reading</td>\n</tr>\n</tbody></table>\n<p>The walkthrough shows the same fixture-off test and isolation order.</p>\n<iframe width=\"100%\" style=\"aspect-ratio: 16 / 9;\" src=\"https://www.youtube.com/embed/ONLpos1e7yQ\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" allowfullscreen></iframe>\n\n<p><a id=\"handle-multifamily-and-shared-meter-bills\"></a></p>\n<h2>Handle Multifamily and Shared-Meter Bills</h2>\n<p>One master meter feeding a dozen suites can make a high charge look like a leak when the cause sits elsewhere. Separate three questions before ordering a repair: how much water the building used, what rates applied, and how the master bill was divided among units.</p>\n<p><img src=\"https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/3f895399-cd36-4543-95b1-6b98b3c326a3/high-water-bill-utility-management.jpg\" alt=\"An infographic showing how to manage and allocate shared utility costs for Canadian multifamily property buildings.\"></p>\n<p><a id=\"build-the-baseline-before-you-look-for-a-culprit\"></a></p>\n<h3>Build the baseline before you look for a culprit</h3>\n<p>Start with at least the prior billing history, then normalize for billing days, occupancy and vacancy, and the seasonal irrigation load. Split whole-property consumption into dwelling or tenant meters, irrigation, common areas, and any unmetered process loads. Rank anomalies by both absolute gallons and percentage change. A small percentage shift in a large building can still represent a large volume, while a 15% jump in one small unit can be dismissed as only a few hundred gallons.</p>\n<p>Context decides the diagnosis. A rise in dry weather that tracks the watering schedule points to irrigation; the same rise with no weather or vacancy change needs a unit-level consumption check. Axis Meter&#39;s <a href=\"https://www.axismeter.com/blog/submetering-water-apartments\">submetering program for apartment buildings</a> collects water meter readings remotely, without entering every suite, and can provide unit-level consumption data when local rules and lease terms permit usage-based billing.</p>\n<p>Stable gallons with a higher charge call for a rate or allocation check before recommending a leak repair. Rising gallons without matching irrigation or occupancy changes point to a possible usage increase. A mismatch between master and unit reads points to a read or allocation error.</p>\n<p><a id=\"list-the-allocation-method-before-you-accuse-anyone\"></a></p>\n<h3>List the allocation method before you accuse anyone</h3>\n<p>With shared meters, a high charge can reflect the allocation method rather than an unusually thirsty household. California&#39;s <a href=\"https://www.dre.ca.gov/Publications/ResourceGuidebook/2026_Landlord_Tenant_Guide.pdf\">2026 landlord and tenant guide</a> notes that older buildings may lack separate water meters or submeters, leaving tenants uncertain how landlords calculate shared water and sewer charges.</p>\n<p>Ask for these documents in writing, in this order:</p>\n<ul>\n<li><strong>Meter structure:</strong> how many meters serve the property, what each one feeds, and whether any unit is unmetered.</li>\n<li><strong>Allocation formula:</strong> actual consumption, a ratio utility billing system, square footage, an occupancy estimate or a straight split.</li>\n<li><strong>The provider invoice and rate schedule:</strong> the utility&#39;s own bill, the rates applied and the billing days, not just the property&#39;s summary.</li>\n<li><strong>Start and end readings:</strong> for both the master meter and any unit meters.</li>\n<li><strong>Common-area and administrative charges:</strong> what is included and how it is apportioned.</li>\n<li><strong>The dispute process:</strong> who reviews a challenge and by when.</li>\n</ul>\n<blockquote>\n<p>Transparent allocation defuses a dispute even when total building consumption is completely normal.</p>\n</blockquote>\n<p><a id=\"close-the-case-only-when-consumption-returns-to-baseline\"></a></p>\n<h3>Close the case only when consumption returns to baseline</h3>\n<p>A defensible investigation compares the abnormal interval with prior consumption, actual reads, occupancy and irrigation, then checks the bill&#39;s rates and allocation formula. Four errors can lead to a bad conclusion: charging common-area irrigation to tenants, accepting estimated reads without validation, overlooking reverse flow or an incorrectly sized meter, and closing a file before post-repair consumption drops back to baseline. The closeout should record the abnormal interval, the verified reads, the probable source, the corrective action, and at least one later billing period or interval-data check. Verification has to come before anyone&#39;s charge is changed.</p>\n<p><a id=\"choose-the-next-action-for-your-high-water-bill\"></a></p>\n<h2>Choose the Next Action for Your High Water Bill</h2>\n<p>Once the cause is confirmed, one action follows. Here is which one, and what it needs.</p>\n<p><img src=\"https://cdnimg.co/8279d253-4c1b-495f-bec8-b311552e2968/12569a42-6b0f-47e0-bc5c-95372f504c0c/high-water-bill-checklist.jpg\" alt=\"A helpful checklist providing actionable steps to address and reduce a high water bill.\"></p>\n<ol>\n<li><strong>Confirmed leak.</strong> Book the repair, keep the invoice and the pre-repair photographs, and retest over one billing cycle. Ask the utility about a leak adjustment once the drop is documented.</li>\n<li><strong>Estimated read or arithmetic error.</strong> Request a corrected bill plus the reconciliation showing how the total changed. Give the utility the actual read and the date you took it.</li>\n<li><strong>Rate-driven increase with stable gallons.</strong> Ask for the rate details and any assistance or payment-plan options before changing habits. The stakes vary enormously by system: a peer-reviewed analysis of California water systems found 2015 monthly bills for 6 HCF ranged from <strong>$3.06 to $466</strong> across systems, a spread of more than 150 to 1, and concluded that water was generally affordable for median-income households but highly unaffordable for households living in poverty across a large share of water systems (<a href=\"https://efsa.onlinelibrary.wiley.com/doi/full/10.1111/1752-1688.70127\">JAWRA analysis of California water affordability</a>). A household with stable consumption and a rising charge is facing a rate problem, not a conservation problem.</li>\n<li><strong>Shared-meter dispute.</strong> Send the allocation document list from the previous step and ask for a written response with a date on it. Unresolved disputes go to the utility, the property manager or a qualified billing professional.</li>\n<li><strong>Repeated high-consumption alerts.</strong> Review unit and common-area data before blaming occupants. Our water meters can flag units with unusually high consumption, and we install leak detection sensors in high-risk areas during metering installation; those sensors monitor 24/7 and alert the customer immediately if water is detected where it should not be. To request a property assessment, share the property location, unit count, piping configuration, current billing method, and whether remote readings, leak alerts or resident billing are needed.</li>\n</ol>\n<p>If water is flooding a building, or flow continues with every fixture shut off, stop reading and shut the main supply, then call for help. That case does not wait for the next bill. In every other case, the smallest effective next step taken on verified reads and itemized charges beats a full conservation overhaul aimed at the wrong cause.</p>\n<hr>\n<p>Axis Meter Solutions designs water submetering programs that separate unit consumption from common-area loads, with leak and flood detection included at every installation, so a bill spike has a number behind it instead of a guess. We work with multifamily, condominium and mixed-use owners across Canada and the United States, from assessment through installation and ongoing billing. Visit <a href=\"https://axismeter.com\">Axis Meter Solutions</a> to request a property assessment and see what unit-level data would look like in your building.</p>",
+  "tags": [
+    "high water bill",
+    "water leak",
+    "water usage",
+    "utility bill",
+    "leak detection"
+  ],
+  "title": "High Water Bill? Find the Leak and Fix It",
+  "updatedAt": "2026-12-26T06:43:40.007Z"
+}
