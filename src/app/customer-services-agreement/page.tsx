@@ -13,7 +13,7 @@ export default function CustomerServicesAgreementPage() {
       <section className="bg-navy py-16 sm:py-20">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <h1 className="text-3xl sm:text-4xl font-bold text-white">Customer Services Agreement</h1>
-          <p className="mt-2 text-gray-400 text-sm">Last updated: February 2026</p>
+          <p className="mt-2 text-gray-400 text-sm">Last updated: December 2026</p>
         </div>
       </section>
 
@@ -142,16 +142,30 @@ export default function CustomerServicesAgreementPage() {
             are based on rates which may change at any time in accordance with applicable laws.
           </p>
 
-          <h2 className="text-xl font-bold text-gray-900 mt-10 mb-4">11. Payment Terms</h2>
+          <h2 className="text-xl font-bold text-gray-900 mt-10 mb-4">11. Payment Terms and Credit Reporting</h2>
           <p className="text-gray-600">
             The Customer agrees to pay on or before the due date the amounts owing under this Agreement in the manner
-            specified on each invoice. Interest will be charged on any amount not received by the due date at the rate of
-            1.5% compounded monthly (19.56% per annum) from the due date until receipt of such amount and all accrued
-            interest. The Customer will be responsible for any collection costs. All dollar amounts referred to in this
-            Agreement are in lawful money of Canada and are exclusive of applicable taxes, such as the Goods and Services
-            Tax and the Provincial Sales Tax (which shall be paid by the Customer). Axis Meter shall have the right to
-            report payment history about the Customer&apos;s account to credit reporting agencies to manage collections and
-            business risks.
+            specified on each invoice. Interest will be charged on any amount not received by the due date at the late
+            payment rate set out in the schedule of fees provided to the Customer when the account was opened, as updated
+            from time to time in accordance with applicable laws, from the due date until receipt of such amount and all
+            accrued interest. The Customer will be responsible for any collection costs. All dollar amounts referred to in
+            this Agreement are in lawful money of Canada and are exclusive of applicable taxes, such as the Goods and
+            Services Tax and the Provincial Sales Tax (which shall be paid by the Customer).
+          </p>
+          <p className="text-gray-600 mt-3">
+            Axis Meter reports account information to credit reporting agencies, including Equifax Canada Co., to manage
+            collections and business risks. By opening an account, the Customer consents to Axis Meter giving those
+            agencies the Customer&apos;s name, current and past addresses, and date of birth, together with information about
+            the Customer&apos;s account: the dates it was opened and closed, its balance, any amount past due, and the
+            Customer&apos;s payment history, including payments made on time, late, or missed. The Customer understands that
+            this information may become part of the Customer&apos;s credit file, may raise or lower the Customer&apos;s credit
+            score, and may be shared by the agency with lenders, landlords, and others permitted by law to receive it. The
+            account will appear on the Customer&apos;s credit file under the name AXIS METER SOLUTIONS. This consent continues
+            while the Customer has an account and afterwards for as long as an amount remains owing or the law permits the
+            information to remain on the Customer&apos;s credit file. If the Customer believes that information reported is
+            inaccurate, the Customer may write to{" "}
+            <a href="mailto:info@axismeter.com" className="text-accent hover:underline">info@axismeter.com</a>, and Axis
+            Meter will investigate and correct any error with the agency.
           </p>
 
           <h2 className="text-xl font-bold text-gray-900 mt-10 mb-4">12. Non-Payment and Disconnection</h2>
