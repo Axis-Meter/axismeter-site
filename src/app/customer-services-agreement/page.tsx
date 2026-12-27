@@ -31,6 +31,16 @@ export default function CustomerServicesAgreementPage() {
             <Link href="/privacy-policy" className="text-accent hover:underline">Privacy Policy</Link> for more information
             about how we process your personal information and your data privacy rights.
           </p>
+          <p className="text-gray-600 mt-3">
+            Axis Meter&apos;s Conditions of Service, as amended from time to time, form part of this Agreement and are
+            available at{" "}
+            <a href="https://myaccount.axismeter.com/conditions-of-service" className="text-accent hover:underline">
+              myaccount.axismeter.com/conditions-of-service
+            </a>
+            . They set out Axis Meter&apos;s standard service charges, its security deposit policy, and its billing,
+            disconnection, and dispute procedures. In the event of a conflict between this Agreement and the Conditions
+            of Service, the Conditions of Service shall prevail.
+          </p>
 
           <div className="bg-gray-50 rounded-xl p-6 my-8 text-sm text-gray-600">
             <strong>Definitions:</strong>
