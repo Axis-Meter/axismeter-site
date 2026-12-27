@@ -12,7 +12,7 @@ export default function PrivacyPolicyPage() {
       <section className="bg-navy py-16 sm:py-20">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <h1 className="text-3xl sm:text-4xl font-bold text-white">Privacy Policy</h1>
-          <p className="mt-2 text-gray-400 text-sm">Last reviewed: February 2026</p>
+          <p className="mt-2 text-gray-400 text-sm">Last reviewed: December 2026</p>
         </div>
       </section>
 
@@ -125,7 +125,8 @@ export default function PrivacyPolicyPage() {
           </p>
           <p className="text-gray-600 mt-3 mb-3">In the normal course of doing business, we use Personal Information for various purposes, including:</p>
           <ul className="space-y-2 text-gray-600">
-            <li>Establishing, managing, and terminating business relations with you, including billing and collecting overdue amounts. We may also report payment history about accounts to credit reporting agencies to manage collections and business risks.</li>
+            <li>Establishing, managing, and terminating business relations with you, including billing and collecting overdue amounts.</li>
+            <li>Reporting to credit reporting agencies, including Equifax Canada Co., to manage collections and business risks. We report your name, current and past addresses, date of birth, and information about your account: the dates it was opened and closed, its balance, any amount past due, and your payment history, including payments made on time, late, or missed. This information may become part of your credit file, may raise or lower your credit score, and may be shared by the agency with lenders, landlords, and others permitted by law to receive it. Your account appears on your credit file under the name AXIS METER SOLUTIONS. If you believe information we reported is inaccurate, write to us at <a href="mailto:info@axismeter.com" className="text-accent hover:underline">info@axismeter.com</a> and we will investigate and correct any error with the agency.</li>
             <li>Maintaining and improving our products and services and otherwise running and managing our business in the ordinary course, and keeping our records up to date.</li>
             <li>Fulfilling service agreements for submetering installation, billing, and utility management services.</li>
             <li>Reading meters, calculating consumption, generating tenant utility bills, and managing tenant accounts on behalf of property owners.</li>
@@ -150,6 +151,7 @@ export default function PrivacyPolicyPage() {
             <li>During an emergency situation or where necessary to protect the safety of a person or group of persons.</li>
             <li>To employees, contractors, consultants, and other parties who require the information to assist us in managing the business relationship or providing services, including for billing, account administration, servicing and installations, collections, and reporting.</li>
             <li>To property owners and property managers as necessary to fulfill our submetering service agreements. This sharing is limited to utility consumption data and account information required for billing, account management, and property operations.</li>
+            <li>To credit reporting agencies, including Equifax Canada Co., as described in section 4 of this Privacy Policy.</li>
             <li>At the request of government regulators, including Measurement Canada.</li>
             <li>In response to a search warrant or other legally valid inquiry or order, or to an investigative body in the case of a breach of an agreement or contravention of law.</li>
             <li>Where necessary for the establishment, exercise, or defence of legal claims; or as otherwise required or permitted by law.</li>
