@@ -97,6 +97,23 @@ const nextConfig: NextConfig = {
         destination: "/blog/what-is-a-submeter-and-how-does-it-work",
         permanent: true,
       },
+      // Printed on customer invoices.
+      {
+        source: "/customer-care",
+        destination: "/residents",
+        permanent: true,
+      },
+      // Mistyped slugs linked from published articles.
+      {
+        source: "/blog/sub-metering-electric",
+        destination: "/blog/sub-metering-electricity",
+        permanent: true,
+      },
+      {
+        source: "/blog/a-submeter-for-electricity",
+        destination: "/blog/submeter-for-electricity",
+        permanent: true,
+      },
       // Posts retired on 2026-08-20 (see src/data/retired-posts.ts). Both the
       // current and the legacy Webflow URL go to the replacement in one hop.
       ...Object.entries(retiredPostRedirects).flatMap(([slug, destination]) => [
