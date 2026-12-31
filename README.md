@@ -51,6 +51,7 @@ release:
 - `@tailwindcss/typography` > `postcss-selector-parser`
 - `@oclif/core` > `minimatch` (Sanity CLI)
 - `@vercel/frameworks` > `js-yaml` and `smol-toml` (Sanity CLI)
+- `@module-federation/dts-plugin` > `ws` (Sanity CLI)
 
 `jsdom` loads ES modules with `require`, which fails on Vercel. Two things keep it from
 taking down the site, so do not remove them:
